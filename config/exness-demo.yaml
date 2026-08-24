@@ -178,12 +178,38 @@ engines:
       # BTCUSDm spread before trusting it — crypto quotes wider than the
       # 6.9bp that EURUSDm quotes.
       - BTC_USD
-      # ETH_USD removed 2026-08-22 on walk-forward evidence, which supersedes the
-      # spread-robustness argument that put it back earlier the same day. Across
-      # four sequential windows trend_pullback on ETH was positive in only 2,
-      # lost 10.7% in one, and was NEGATIVE (-3.05%, -0.085R) in the most recent.
-      # BTC was positive in 3 of 4, never worse than -2.05%, and made +9.42% in
-      # that same recent window while BTC itself fell 41.63%.
+      # RESTORED 2026-08-24 on the user's instruction: wire every currency whose
+      # testing came out positive. ETH clears that bar on net — regime+trend
+      # made +$84,419 across the five held-out windows of backtests/percoin —
+      # and it is one of only two coins this account can trade at all.
+      #
+      # It is the weaker of the two and the record should say so. Against BTC's
+      # +$141,649 on the same windows and the same strategy, ETH beat
+      # buy-and-hold in the same 2 of 5, made 40% less, and has a far worse
+      # failure mode: in window f18000 it lost 26.63% while simply holding ETH
+      # returned +60.76%, giving up 87 points. The 2026-08-22 removal stands on
+      # its own evidence (positive in 2 of 4 sequential windows, -3.05% in the
+      # most recent while BTC made +9.42%); this restores it on a different
+      # criterion, not because that evidence was wrong.
+      #
+      # NOTE WHAT THIS DOES NOT DO. `max_concurrent_positions` is 1 and
+      # `target_exposure` is 1.0, so a second instrument adds no diversification
+      # and no exposure: it adds a race for the one slot, won by whichever
+      # symbol signals first, between two assets that move together. Making ETH
+      # a genuine second book means 2 concurrent positions at 0.5 exposure each
+      # — a real risk change, not made here.
+      - ETH_USD
+      #
+      # NOT WIRED, and not a judgement about their backtests: SOL, BNB, XRP and
+      # BCH all report `trade_mode: DISABLED` on this account (checked
+      # 2026-08-24 against the live terminal — of 21 crypto symbols published,
+      # only BTCUSDm, ETHUSDm, BTCUSDTm and ETHBTCm accept orders). Exness
+      # rejects the order before any of this code runs, so wiring them would
+      # produce a stream of venue rejections rather than trades. SOL was the
+      # strongest of them and still failed its own pre-registered 8-window
+      # retest at 6/8. LTC fails on net regardless: 4 of 5 windows, -$12,244.
+      # XRP additionally carries a minimum lot of 20.0, which on a $10k account
+      # is a sizing problem before it is a strategy one.
 
 
     max_spread_ratio: 0.25
