@@ -1,0 +1,21 @@
+
+  AAPL · 510 H1 bars (stored) · donchian
+  ────────────────────────────────────────────────────────────
+  2 trades over 361 days
+return 7.31%, max drawdown 11.54%
+net 7308.17 USD, costs 0 USD
+win rate 50.0%
+expectancy 0.969R per trade
+  buy & hold  return 33.83%, max drawdown 28.51%
+  ! buy & hold returned 33.83% against the strategy's 7.31% — this run did not beat owning the instrument
+  cycles run          250
+  signals generated   16
+  2 trades were taken
+  refused by risk control:
+    duplicate_position           14
+  ! only 2 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 361 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

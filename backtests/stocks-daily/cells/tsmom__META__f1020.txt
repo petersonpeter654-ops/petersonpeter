@@ -1,0 +1,21 @@
+
+  META · 510 H1 bars (stored) · tsmom
+  ────────────────────────────────────────────────────────────
+  2 trades over 360 days
+return -26.41%, max drawdown 32.27%
+net -26414.68 USD, costs 0 USD
+win rate 0.0%
+expectancy -1.236R per trade
+  buy & hold  return -33.63%, max drawdown 59.26%
+  cycles run          250
+  signals generated   128
+  2 trades were taken
+  refused by risk control:
+    duplicate_position           126
+  ! only 2 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 360 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 32.3%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

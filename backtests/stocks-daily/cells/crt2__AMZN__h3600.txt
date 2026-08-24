@@ -1,0 +1,19 @@
+
+  AMZN · 1800 H1 bars (stored) · crt2
+  ────────────────────────────────────────────────────────────
+  6 trades over 134 days
+return 4.53%, max drawdown 0.97%
+net 4525.56 USD, costs 0 USD
+win rate 50.0%
+expectancy 0.766R per trade
+  buy & hold  return 6.79%, max drawdown 23.37%
+  ! buy & hold returned 6.79% against the strategy's 4.53% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   6
+  6 trades were taken
+  ! only 6 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 134 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
