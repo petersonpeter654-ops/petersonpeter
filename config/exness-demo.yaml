@@ -241,6 +241,35 @@ engines:
       pdt_max_day_trades: 3
       min_reward_risk: 1.5
 
+      # Set explicitly, 2026-08-24, with the user's approval. Unset it takes the
+      # schema default of 55, and every backtest that put these two strategies on
+      # this book ran at --min-score 0 — so the live engine was gating on a number
+      # nothing had tested it under.
+      #
+      # It was not a mild filter. Of 3,879 regime_trend signals recorded on this
+      # account, exactly ONE cleared 55 (59.2), and that one signal is the only
+      # trade this book has ever taken. The strategy cannot reach the gate by
+      # design: its scorecard tops out at 65 raw points and `structure` scores 0
+      # on essentially every regime long ("ranging", or "downtrend, against the
+      # trade"), so a rule validated on "close above the average, hold" was being
+      # admitted only on high-volume momentum bars that no backtest selected for.
+      #
+      # Measured before changing it (backtests/gate55, the five held-out BTC
+      # windows from backtests/percoin, one variable changed):
+      #
+      #   regime        gate 0: 2/5 vs B&H, +$86,690, 186 trades
+      #                 gate 55: 2/5 vs B&H, +$65,793,  85 trades
+      #   regime+trend  gate 0: 2/5 vs B&H, +$141,649, 216 trades
+      #                 gate 55: 2/5 vs B&H, +$115,124, 104 trades
+      #
+      # The gate halves trade count, costs ~20% of net, and flips no window —
+      # it cuts volume, not losing trades, which is what the 128-cell matrix
+      # found about the score gate generally. Note what this does NOT claim:
+      # 2/5 is weak evidence for the strategy itself. This change makes the
+      # forward test run the rule that was validated; it does not make the rule
+      # proven.
+      min_score: 0.0
+
     # Only the strategies the live factory can actually build. The five
     # research strategies are backtest-only and would be rejected at startup.
     strategies:

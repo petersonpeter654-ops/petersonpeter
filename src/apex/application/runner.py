@@ -29,7 +29,7 @@ venue hiccups, and the positions it was managing are then unmanaged.
 from __future__ import annotations
 
 import asyncio
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import datetime, timedelta
 from decimal import Decimal
 from functools import partial
@@ -525,7 +525,33 @@ class EngineRunner:
             for position in self.engine.portfolio.positions:
                 existing = positions.get(position.position_id)
                 if existing is None:
-                    positions.add(position_to_row(position, engine=self.name))
+                    # Resolved here rather than taken from the broker. A venue
+                    # position carries no author, so a row written straight from
+                    # it is the reason a strategy-managed exit matched nothing:
+                    # the runner read the author back from the row each cycle
+                    # and the row had never had one written to it.
+                    positions.add(
+                        position_to_row(
+                            replace(position, strategy=self.engine.author_of(position)),
+                            engine=self.name,
+                        )
+                    )
+                elif not existing.strategy and self.engine.author_of(position):
+                    # A row written before the author was known — by an older
+                    # build, or by a cycle that saw the position before the
+                    # submit that opened it was remembered.
+                    existing.strategy = self.engine.author_of(position)
+                    existing.stop_loss = position.stop_loss
+                    existing.take_profit = position.take_profit
+                    existing.quantity = position.quantity
+                    existing.save(
+                        update_fields=[
+                            "strategy",
+                            "stop_loss",
+                            "take_profit",
+                            "quantity",
+                        ]
+                    )
                 else:
                     # Saved explicitly: Django does not flush a mutated instance
                     # on the way out of anything, so the assignment alone would

@@ -54,6 +54,11 @@ __all__ = ["CycleResult", "Engine", "EngineConfig"]
 
 log = get_logger(__name__)
 
+# How many submitted orders to remember an author for. One book holds a handful
+# of positions at a time, so this is generous by two orders of magnitude and
+# exists only so a process that runs for months cannot grow a map without end.
+_AUTHORSHIP_LIMIT = 256
+
 
 @dataclass(frozen=True, slots=True)
 class EngineConfig:
@@ -157,11 +162,18 @@ class Engine:
         # market that genuinely has none, so the decision is visible.
         self.event_filter = event_filter
         # Who opened each open position, keyed by the venue's id. A broker
-        # cannot answer this — MT5 returns a ticket and a comment already spoken
-        # for by the order id — so it comes from our own records, refreshed by
-        # the runner each cycle. Empty is safe: nothing is attributed and
-        # positions are managed exactly as they were before.
+        # cannot answer this — MT5 returns a ticket and the comment we sent — so
+        # it comes from our own records, refreshed by the runner each cycle.
+        # Empty is safe: nothing is attributed and positions are managed exactly
+        # as they were before.
         self.position_attribution: dict[str, str] = {}
+        # Who proposed each order this process has submitted, keyed by the
+        # client order id. MT5 echoes that id back in the position's comment,
+        # which makes it the one field on a venue position that leads back to a
+        # strategy — and therefore what seeds the map above. Our own records
+        # cannot seed it alone: nothing writes an author onto a position row
+        # until something has resolved one, and the broker never does.
+        self.order_authorship: dict[str, str] = {}
         self.portfolio = Portfolio(
             broker=broker, rates=rates, account_currency=config.account_currency
         )
@@ -348,6 +360,37 @@ class Engine:
                     applied.append(action)
         return applied
 
+    def _remember_author(self, order: OrderRequest) -> None:
+        """Note which strategy proposed an order, by the id the venue echoes.
+
+        Bounded, because a long-lived process submits without limit and this is
+        a convenience for positions currently held, not a history. The oldest
+        entries go first; anything old enough to be dropped has either been
+        attributed on a position row already or belongs to an order that never
+        became a position.
+        """
+        if not order.tag:
+            return
+        self.order_authorship[order.client_order_id] = order.tag
+        while len(self.order_authorship) > _AUTHORSHIP_LIMIT:
+            self.order_authorship.pop(next(iter(self.order_authorship)))
+
+    def author_of(self, position: Position) -> str:
+        """Which strategy opened this position, by the best evidence available.
+
+        In order: what the broker itself reports (simulated fills carry it),
+        then our own persisted records, then this process's memory of what it
+        submitted. Empty when nothing knows, which leaves the position managed
+        exactly as an unattributed one — held to its stop.
+        """
+        return (
+            position.strategy
+            or self.position_attribution.get(
+                position.broker_position_id or position.position_id, ""
+            )
+            or self.order_authorship.get(position.client_order_id, "")
+        )
+
     def _strategy_exit(self, position: Position, view: MarketView) -> str | None:
         """Ask the strategy that opened this position whether it still wants it.
 
@@ -356,9 +399,7 @@ class Engine:
         strategy is not allowed to take the cycle down with it — the position is
         simply held, which is what would have happened without the hook.
         """
-        owner = position.strategy or self.position_attribution.get(
-            position.broker_position_id or position.position_id, ""
-        )
+        owner = self.author_of(position)
         if not owner:
             return None
         for strategy in self.strategies:
@@ -495,6 +536,7 @@ class Engine:
                 continue
 
             order = self._build_order(signal, decision)
+            self._remember_author(order)
             if not self.config.dry_run:
                 try:
                     await self.broker.submit(order)

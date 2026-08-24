@@ -1170,3 +1170,105 @@ class TestDomainInvariantsSurvive:
         with pytest.raises(DomainError):
             await broker.recent(EURUSD, Timeframe.H1, 5)
 
+
+class TestMt5DealIdentity:
+    """Every deal on an MT5 position shares that position's id.
+
+    Observed live on 2026-08-24. A BTC position was opened on 2026-08-23 and
+    closed the same day; the opening deal was recorded and the closing one never
+    was, so no trade was ever written, `day_realised_pnl` stayed at zero and the
+    consecutive-loss throttle had nothing to count. The cause is here: the
+    adapter reported a deal's identity as its *position* id, which the fill
+    repository uses as a uniqueness key — so the closing deal looked like a
+    second copy of the opening one and was discarded in silence.
+    """
+
+    def _broker(self, module: Any) -> Any:
+        from apex.adapters.brokers.mt5 import Mt5Broker
+        from apex.adapters.brokers.symbols import SymbolMap
+
+        broker = Mt5Broker(
+            login=1,
+            password="never-logged",
+            server="Exness-MT5Trial9",
+            registry=REGISTRY,
+            clock=CLOCK,
+            module=module,
+        )
+        # What connect() would have built from what the terminal publishes.
+        broker._symbol_map = SymbolMap({"BTC_USD": "BTCUSDm"}, suffix="m")
+        return broker
+
+    @staticmethod
+    def _module() -> Any:
+        class Deal:
+            """One row of MT5 deal history, with the fields a live one carries."""
+
+            def __init__(self, ticket: int, deal_type: int, price: float) -> None:
+                self.ticket = ticket
+                self.order = ticket
+                # The shared field: MT5 reports both deals under the position
+                # they belong to, which is what makes them look like duplicates.
+                self.position_id = 3123401838
+                self.symbol = "BTCUSDm"
+                self.type = deal_type
+                self.volume = 0.13
+                self.price = price
+                self.time = 1_787_000_000
+                self.comment = "apex-abc"
+                self.commission = 0.0
+                self.swap = 0.0
+
+        class SymbolInfo:
+            trade_contract_size = 1.0
+            volume_step = 0.01
+            volume_min = 0.01
+            volume_max = 200.0
+            currency_base = "BTC"
+            currency_profit = "USD"
+
+        class Account:
+            currency = "USD"
+            balance = 10_186.48
+            equity = 10_186.48
+            margin = 0.0
+            margin_free = 10_186.48
+
+        class FakeModule:
+            def history_deals_get(self, *args: Any) -> list[Any]:
+                # DEAL_TYPE_BUY opened it; DEAL_TYPE_SELL closed it.
+                return [Deal(3123401838, 0, 76_022.98), Deal(3123402911, 1, 77_500.00)]
+
+            def symbol_info(self, symbol: str) -> Any:
+                return SymbolInfo()
+
+            def account_info(self) -> Any:
+                return Account()
+
+        return FakeModule()
+
+    async def test_the_closing_deal_is_not_mistaken_for_the_opening_one(self) -> None:
+        fills = await self._broker(self._module()).fills_since(NOW)
+
+        assert len(fills) == 2
+        # The uniqueness key the fill repository deduplicates on. Equal keys
+        # here mean the close is dropped and no trade is ever recorded.
+        assert fills[0].broker_fill_id != fills[1].broker_fill_id
+
+    async def test_both_deals_still_point_at_the_position_they_belong_to(
+        self,
+    ) -> None:
+        # The position id is what reconciliation matches a fill to a holding on,
+        # so separating identity from ownership must not cost that link.
+        fills = await self._broker(self._module()).fills_since(NOW)
+
+        assert {fill.broker_trade_id for fill in fills} == {"3123401838"}
+
+    async def test_the_row_written_for_each_deal_is_distinct(self) -> None:
+        from apex.storage.mappers import fill_to_row
+
+        fills = await self._broker(self._module()).fills_since(NOW)
+        rows = [fill_to_row(fill, engine="crypto") for fill in fills]
+
+        assert rows[0].broker_fill_id != rows[1].broker_fill_id
+        assert all(row.broker_position_id == "3123401838" for row in rows)

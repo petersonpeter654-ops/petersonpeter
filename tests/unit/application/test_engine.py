@@ -28,9 +28,10 @@ from apex.domain.bar import Bar, BarSeries, Quote
 from apex.domain.instrument import Instrument, default_registry
 from apex.domain.market import MarketView
 from apex.domain.money import Money
+from apex.domain.order import OrderRequest, Position
 from apex.domain.risk import RiskLimits, RiskManager, VetoReason
 from apex.domain.signal import Score, ScoreComponent, Signal, TakeProfit
-from apex.domain.types import Direction, Timeframe
+from apex.domain.types import Direction, OrderSide, Timeframe
 from apex.errors import DataUnavailableError, ReconciliationError
 from apex.infra.clock import SimulatedClock
 from apex.ports.broker import QuantityGrid
@@ -524,3 +525,91 @@ class TestLostAcknowledgement:
         order = SimpleNamespace(client_order_id="apex-boom")
         assert await engine._reached_the_venue(order) is False  # type: ignore[arg-type]
 
+
+class TestAuthorship:
+    """A venue position carries no author; the strategy exit needs one.
+
+    MT5 reports a ticket and the comment we sent, and nothing else that leads
+    back to a strategy. Observed live on 2026-08-24: a `regime_trend` position
+    was opened, stored with an empty ``strategy``, and its exit — a close below
+    the average, which is the entire rule — matched nothing and would have let
+    the position ride to a stop 17% away.
+    """
+
+    async def test_an_order_is_remembered_by_the_id_the_venue_echoes(self) -> None:
+        engine, _, _ = build()
+        await engine.run_cycle(session())
+
+        assert list(engine.order_authorship.values()) == ["always_buys"]
+
+    async def test_a_position_with_no_author_is_recovered_from_the_order(self) -> None:
+        engine, _, _ = build()
+        await engine.run_cycle(session())
+        client_order_id = next(iter(engine.order_authorship))
+
+        # What MT5 hands back: a ticket, a comment, and no author.
+        anonymous = Position(
+            position_id="3126705439",
+            instrument=BTC,
+            direction=Direction.LONG,
+            quantity=Decimal("0.13"),
+            entry_price=Decimal("77649.13"),
+            opened_at=START,
+            broker_position_id="3126705439",
+            client_order_id=client_order_id,
+        )
+
+        assert engine.author_of(anonymous) == "always_buys"
+
+    async def test_a_position_nothing_knows_about_stays_unattributed(self) -> None:
+        # Empty is the safe answer: the position is managed exactly as it was
+        # before any of this existed, rather than attributed to a guess.
+        engine, _, _ = build()
+        orphan = Position(
+            position_id="999",
+            instrument=BTC,
+            direction=Direction.LONG,
+            quantity=Decimal("0.13"),
+            entry_price=Decimal("77649.13"),
+            opened_at=START,
+            broker_position_id="999",
+            client_order_id="apex-not-ours",
+        )
+
+        assert engine.author_of(orphan) == ""
+
+    async def test_what_the_broker_reports_wins_over_this_processs_memory(self) -> None:
+        engine, _, _ = build()
+        await engine.run_cycle(session())
+        client_order_id = next(iter(engine.order_authorship))
+        held = Position(
+            position_id="1",
+            instrument=BTC,
+            direction=Direction.LONG,
+            quantity=Decimal("0.13"),
+            entry_price=Decimal("77649.13"),
+            opened_at=START,
+            strategy="from_the_broker",
+            broker_position_id="1",
+            client_order_id=client_order_id,
+        )
+
+        assert engine.author_of(held) == "from_the_broker"
+
+    async def test_the_map_does_not_grow_without_end(self) -> None:
+        engine, _, _ = build()
+        for index in range(300):
+            engine._remember_author(
+                OrderRequest(
+                    instrument=BTC,
+                    side=OrderSide.BUY,
+                    quantity=Decimal("0.01"),
+                    client_order_id=f"apex-{index:04d}",
+                    tag="always_buys",
+                )
+            )
+
+        assert len(engine.order_authorship) == 256
+        # The newest survive: those are the ones a live position can still need.
+        assert "apex-0299" in engine.order_authorship
+        assert "apex-0000" not in engine.order_authorship

@@ -597,6 +597,13 @@ class Mt5Broker:
                     stop_loss=_positive_or_none(getattr(entry, "sl", 0)),
                     take_profit=_positive_or_none(getattr(entry, "tp", 0)),
                     broker_position_id=str(getattr(entry, "ticket", "")),
+                    # MT5 knows nothing about strategies, so a position read
+                    # back from it has no author — and a strategy that manages
+                    # its own exit is inert without one. The comment is where
+                    # our client order id was sent, and it is the only field on
+                    # the position that survives the round trip, so it is what
+                    # the engine matches on to recover authorship.
+                    client_order_id=str(getattr(entry, "comment", "") or ""),
                 )
             )
         return found
@@ -900,6 +907,11 @@ class Mt5Broker:
                 else Money(abs(charged), currency)
             ),
             broker_trade_id=str(getattr(deal, "position_id", "") or ""),
+            # The deal's own ticket, which is unique per execution. The position
+            # id above is not: MT5 reports the open and the close of one
+            # position under the same one, and using it as the uniqueness key
+            # discarded every closing deal as a duplicate of its own open.
+            broker_fill_id=str(getattr(deal, "ticket", "") or ""),
         )
 
     # ── Market data ─────────────────────────────────────────────────────────

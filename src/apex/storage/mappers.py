@@ -330,9 +330,20 @@ def fill_to_row(fill: Fill, *, engine: str, position_id: str | None = None) -> F
     us nothing at all is handled by the caller, which refuses the fill rather
     than inventing an id — a synthesised key would be different on the next
     fetch and duplicate the trade it produced.
+
+    The execution's own id comes first, and the position id is the *last*
+    resort rather than the first. Every execution against one position shares a
+    position id, so preferring it made a closing deal indistinguishable from the
+    opening deal it closed — the close was dropped as already-seen and no trade
+    was ever written.
     """
     return FillRow(
-        broker_fill_id=fill.broker_trade_id or fill.order_id or fill.client_order_id,
+        broker_fill_id=(
+            fill.broker_fill_id
+            or fill.order_id
+            or fill.client_order_id
+            or fill.broker_trade_id
+        ),
         engine=engine,
         order_id=fill.order_id,
         client_order_id=fill.client_order_id,
@@ -357,6 +368,7 @@ def row_to_fill(row: FillRow, registry: InstrumentRegistry) -> Fill:
         quantity=row.quantity,
         price=row.price,
         timestamp=row.executed_at,
+        broker_fill_id=row.broker_fill_id,
         commission=_money(row.commission, row.currency),
         broker_trade_id=row.broker_position_id,
     )

@@ -237,7 +237,12 @@ class TradeLedger:
         second trade from it. Refusing to record is the lesser failure, and it is
         logged rather than silent.
         """
-        if fill.broker_trade_id or fill.order_id or fill.client_order_id:
+        if (
+            fill.broker_fill_id
+            or fill.order_id
+            or fill.client_order_id
+            or fill.broker_trade_id
+        ):
             return True
         log.warning(
             "fill_without_identifier",
@@ -335,16 +340,25 @@ class TradeLedger:
         unmatched, the fill is still recorded and the position still disagrees
         with the broker — which reconciliation halts on a moment later, and a
         halt is the right outcome for a contradiction nobody can resolve here.
+
+        **And on the side.** Every deal on an MT5 position carries that
+        position's id, the opening one included, so an id match alone will
+        happily hand back the position a fill *opened* — and booking that as a
+        close writes a trade that never happened, from a buy, against the
+        position it created. A fill on the same side as the position it names is
+        an addition to it, and this returns nothing rather than pretending
+        otherwise.
         """
         rows = list(candidates)
+        opposing = Direction.SHORT if row.side is OrderSide.BUY else Direction.LONG
         if row.broker_position_id:
             for candidate in rows:
                 if (
                     candidate.broker_position_id == row.broker_position_id
                     and candidate.symbol == row.symbol
+                    and candidate.direction is opposing
                 ):
                     return candidate
-        opposing = Direction.SHORT if row.side is OrderSide.BUY else Direction.LONG
         for candidate in rows:
             if candidate.symbol == row.symbol and candidate.direction is opposing:
                 return candidate
@@ -366,7 +380,14 @@ class TradeLedger:
         )
         currency = position.instrument.quote_currency
         return Trade(
-            trade_id=f"{position.position_id}:{fill.broker_trade_id or fill.order_id}",
+            # Keyed on the execution, never on the position: this is a row's
+            # primary key, and two partial closes of one MT5 position report the
+            # same position id — so keying on that made the second one collide
+            # with the first inside the transaction that wrote them both.
+            trade_id=(
+                f"{position.position_id}:"
+                f"{fill.broker_fill_id or fill.broker_trade_id or fill.order_id}"
+            ),
             position_id=position.position_id,
             instrument=position.instrument,
             direction=position.direction,

@@ -70,6 +70,7 @@ class _OpenPosition:
     """
 
     __slots__ = (
+        "client_order_id",
         "commission",
         "direction",
         "entry_price",
@@ -103,6 +104,7 @@ class _OpenPosition:
         commission: Money,
         strategy: str,
         tag: str,
+        client_order_id: str = "",
     ) -> None:
         self.position_id = position_id
         self.instrument = instrument
@@ -117,6 +119,7 @@ class _OpenPosition:
         self.financed_through = opened_at
         self.strategy = strategy
         self.tag = tag
+        self.client_order_id = client_order_id
         self.signal_score: float | None = None
         # Excursions separate a bad entry from bad management: a trade that ran
         # 2R in profit before stopping out at breakeven is a management problem,
@@ -142,6 +145,7 @@ class _OpenPosition:
             strategy=self.strategy,
             broker_position_id=self.position_id,
             initial_risk=self.initial_risk,
+            client_order_id=self.client_order_id,
         )
 
 
@@ -522,6 +526,7 @@ class SimulatedBroker:
             # attribution — silently matched nothing and did nothing.
             strategy=order.tag or "",
             tag=order.tag,
+            client_order_id=client_id,
         )
         if order.stop_loss is not None:
             risk_per_unit = abs(price - order.stop_loss)

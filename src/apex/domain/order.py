@@ -239,8 +239,15 @@ class Fill:
         commission: Explicit fee, in the currency the broker charged it in.
             Kept as :class:`Money` because equity commissions are charged in the
             listing currency while an account may settle in another.
-        broker_trade_id: The venue's own position/deal identifier, when it has
-            one. Reconciliation matches on this.
+        broker_trade_id: The venue's identifier for the *position* this
+            execution belongs to, when it has one. Reconciliation matches a fill
+            to a holding on this, so it is deliberately shared by every
+            execution against the same position.
+        broker_fill_id: The venue's identifier for *this execution alone*. It is
+            what deduplicates a re-fetched fill, and it must not be confused
+            with ``broker_trade_id``: on MT5 the opening and closing deals of
+            one position share a position id, so keying uniqueness on that made
+            every close look like a duplicate of its own open and vanish.
     """
 
     order_id: str
@@ -252,6 +259,7 @@ class Fill:
     timestamp: datetime
     commission: Money | None = None
     broker_trade_id: str = ""
+    broker_fill_id: str = ""
 
     def __post_init__(self) -> None:
         quantity = to_decimal(self.quantity, field="fill.quantity")
@@ -293,8 +301,14 @@ class Position:
         opened_at: Timestamp of the first opening fill.
         stop_loss: Current protective stop.
         take_profit: Current target, where a single fixed one applies.
-        strategy: Which strategy opened this.
+        strategy: Which strategy opened this. Populated by brokers that know
+            the author; empty on venues that only report a ticket, where
+            ``client_order_id`` is what links the position back to one.
         broker_position_id: The venue's identifier, for reconciliation.
+        client_order_id: The id we sent with the opening order, echoed back by
+            the venue. Empty where the venue carries no such field. This is the
+            only thing an MT5 position holds that ties it to the order that
+            opened it, and therefore to the strategy that proposed it.
         initial_risk: Money at risk at entry, in the account currency, recorded
             once. Kept because "R" must be measured against the risk originally
             taken — recomputing it after the stop moves to breakeven would make
@@ -314,6 +328,7 @@ class Position:
     broker_position_id: str = ""
     initial_risk: Money | None = None
     realised_pnl: Money | None = None
+    client_order_id: str = ""
 
     def __post_init__(self) -> None:
         quantity = to_decimal(self.quantity, field="position.quantity")

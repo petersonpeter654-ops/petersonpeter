@@ -89,6 +89,7 @@ def position(
     target: str | None = None,
     instrument: object = EURUSD,
     position_id: str = "pos-1",
+    broker_position_id: str = "deal-1",
 ) -> Position:
     return Position(
         position_id=position_id,
@@ -100,7 +101,7 @@ def position(
         stop_loss=None if stop is None else Decimal(stop),
         take_profit=None if target is None else Decimal(target),
         strategy="trend_pullback",
-        broker_position_id="deal-1",
+        broker_position_id=broker_position_id,
     )
 
 
@@ -544,3 +545,210 @@ class TestAgainstTheRealSimulatedBroker:
         assert len(trades) == 1
         assert still_open == []
 
+
+class TestOneVenueIdPerPositionNotPerExecution:
+    """MT5 reports every deal on a position under that position's id.
+
+    Observed live on 2026-08-24. A BTC position opened on 2026-08-23 and closed
+    the same day produced two deals; only the opening one was ever stored. The
+    close carried the same position id, the fill repository deduplicates on the
+    identifier the adapter reports, and so the close was dropped in silence — no
+    trade record, `day_realised_pnl` stuck at zero, and the consecutive-loss
+    throttle counting nothing. The fix separates an execution's own id from the
+    position it belongs to; these hold that line.
+    """
+
+    @staticmethod
+    def _deal(
+        *, execution: str, side: OrderSide, price: str, at: datetime
+    ) -> Fill:
+        """One deal as MT5 reports it: its own ticket, a shared position id."""
+        return Fill(
+            order_id=execution,
+            client_order_id="apex-abc",
+            instrument=EURUSD,
+            side=side,
+            quantity=Decimal("10000"),
+            price=Decimal(price),
+            timestamp=at,
+            broker_trade_id="3123401838",   # the position — shared by both
+            broker_fill_id=execution,       # the deal — unique to each
+        )
+
+    async def test_a_close_sharing_its_opens_position_id_still_writes_a_trade(
+        self, database: Database
+    ) -> None:
+        """Fetched on separate cycles, which is how it happened live.
+
+        The open is stored first and the close arrives hours later, so the
+        deduplication that dropped it was against the *database*, not against
+        its own batch. A test that hands over both at once does not reproduce
+        this: the batch keeps one row and reads the other's prices through it,
+        which looks almost right.
+        """
+        await store(
+            database,
+            position(position_id="3123401838", broker_position_id="3123401838"),
+        )
+        opening = self._deal(
+            execution="3123401838",
+            side=OrderSide.BUY,
+            price="1.10000",
+            at=NOW - timedelta(hours=4),
+        )
+        closing = self._deal(
+            execution="3123402911", side=OrderSide.SELL, price="1.10500", at=NOW
+        )
+        book = ledger(database)
+
+        await book.record(StubBroker([opening]))
+        result = await book.record(StubBroker([opening, closing]))
+
+        assert result.trades_closed == 1
+        trades = await database.run(lambda: TradeRepository().recent(engine="forex"))
+        assert len(trades) == 1
+        assert trades[0].exit_price == Decimal("1.10500")
+        assert trades[0].entry_price == Decimal("1.10000")
+
+    async def test_both_deals_are_kept_as_evidence(self, database: Database) -> None:
+        await store(
+            database,
+            position(position_id="3123401838", broker_position_id="3123401838"),
+        )
+        opening = self._deal(
+            execution="3123401838",
+            side=OrderSide.BUY,
+            price="1.10000",
+            at=NOW - timedelta(hours=4),
+        )
+        closing = self._deal(
+            execution="3123402911", side=OrderSide.SELL, price="1.10500", at=NOW
+        )
+
+        book = ledger(database)
+        await book.record(StubBroker([opening]))
+        await book.record(StubBroker([opening, closing]))
+
+        stored = await database.run(lambda: list(FillRow.objects.all()))
+        assert {row.broker_fill_id for row in stored} == {"3123401838", "3123402911"}
+        # Ownership survives the split: both still point at the same position.
+        assert {row.broker_position_id for row in stored} == {"3123401838"}
+
+    async def test_the_close_is_still_only_recorded_once(
+        self, database: Database
+    ) -> None:
+        # The property everything rests on: the overlapping re-fetch sees this
+        # pair again every cycle and the second sighting must cost nothing.
+        await store(
+            database,
+            position(position_id="3123401838", broker_position_id="3123401838"),
+        )
+        deals = [
+            self._deal(
+                execution="3123401838",
+                side=OrderSide.BUY,
+                price="1.10000",
+                at=NOW - timedelta(hours=4),
+            ),
+            self._deal(
+                execution="3123402911", side=OrderSide.SELL, price="1.10500", at=NOW
+            ),
+        ]
+        book = ledger(database)
+
+        await book.record(StubBroker(deals))
+        again = await book.record(StubBroker(deals))
+
+        assert again.trades_closed == 0
+        trades = await database.run(lambda: TradeRepository().recent(engine="forex"))
+        assert len(trades) == 1
+
+
+class TestAnOpeningDealIsNotAClose:
+    """An id match is not enough when the id belongs to the position.
+
+    Every MT5 deal carries its position's id, so the opening deal names the
+    position it created. Matching on that alone books the buy that opened a long
+    as the sell that closed it: a trade that never happened, and a live position
+    marked closed while the venue still holds it.
+    """
+
+    @staticmethod
+    def _opening_deal() -> Fill:
+        return Fill(
+            order_id="2573890818",
+            client_order_id="apex-abc",
+            instrument=EURUSD,
+            side=OrderSide.BUY,          # same side as the position it opened
+            quantity=Decimal("10000"),
+            price=Decimal("1.10000"),
+            timestamp=NOW,
+            broker_trade_id="3123401838",
+            broker_fill_id="2573890818",
+        )
+
+    async def test_it_does_not_close_the_position_it_opened(
+        self, database: Database
+    ) -> None:
+        await store(
+            database,
+            position(position_id="3123401838", broker_position_id="3123401838"),
+        )
+
+        result = await ledger(database).record(StubBroker([self._opening_deal()]))
+
+        assert result.trades_closed == 0
+        still_open = await database.run(
+            lambda: PositionRepository().open_positions("forex")
+        )
+        assert len(still_open) == 1
+
+    async def test_it_is_still_recorded_as_evidence(self, database: Database) -> None:
+        # Unmatched is not discarded: an execution nobody can explain is still
+        # the only proof it happened.
+        await store(
+            database,
+            position(position_id="3123401838", broker_position_id="3123401838"),
+        )
+
+        result = await ledger(database).record(StubBroker([self._opening_deal()]))
+
+        assert result.fills_recorded == 1
+        assert result.unmatched == ("2573890818",)
+
+    async def test_two_partial_closes_do_not_collide(
+        self, database: Database
+    ) -> None:
+        """Both report the same position id, and the trade id is a primary key.
+
+        Keyed on the position, the second insert collided with the first inside
+        the transaction that wrote them.
+        """
+        await store(
+            database,
+            position(
+                position_id="3123401838",
+                quantity="10000",
+                broker_position_id="3123401838",
+            ),
+        )
+        halves = [
+            Fill(
+                order_id=execution,
+                client_order_id="apex-abc",
+                instrument=EURUSD,
+                side=OrderSide.SELL,
+                quantity=Decimal("5000"),
+                price=Decimal("1.10500"),
+                timestamp=NOW,
+                broker_trade_id="3123401838",
+                broker_fill_id=execution,
+            )
+            for execution in ("2574384937", "2574384999")
+        ]
+
+        result = await ledger(database).record(StubBroker(halves))
+
+        assert result.trades_closed == 2
+        trades = await database.run(lambda: TradeRepository().recent(engine="forex"))
+        assert len({trade.id for trade in trades}) == 2
