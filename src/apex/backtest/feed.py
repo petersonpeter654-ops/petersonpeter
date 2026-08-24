@@ -66,18 +66,30 @@ def resample(series: BarSeries, target: Timeframe) -> BarSeries:
             "resulting bars would cover inconsistent intervals"
         )
 
-    per_bucket = target.seconds // series.timeframe.seconds
     buckets: dict[datetime, list[Bar]] = {}
     for bar in series:
         buckets.setdefault(target.floor(bar.timestamp), []).append(bar)
 
+    # A bucket is judged by whether its INTERVAL has elapsed, not by how many
+    # bars the venue published inside it. Requiring a full count instead meant
+    # a D1 bar needed exactly 24 H1 bars, and almost nothing trades 24 hours:
+    # gold breaks for an hour a day, equities trade six and a half. Every D1
+    # bucket therefore failed the count, `resample` returned an EMPTY series,
+    # and every strategy declaring a daily timeframe read nothing and found no
+    # setups — indistinguishable, in a backtest report, from a strategy with no
+    # edge. Only crypto escaped it, by trading around the clock.
+    #
+    # Two buckets are still dropped, for the reason the count was guarding:
+    # the first if history begins part-way into it, and the last if it has not
+    # finished. Both would misstate their range; a short session would not.
+    ordered = sorted(buckets)
+    last_seen = series.last.timestamp + series.timeframe.duration
     aggregated: list[Bar] = []
-    for opens_at in sorted(buckets):
+    for index, opens_at in enumerate(ordered):
         group = buckets[opens_at]
-        # A bucket missing bars is a bucket that did not fully happen — a
-        # market closure inside it, or history that starts mid-interval. Either
-        # way the aggregate would misstate the range.
-        if len(group) != per_bucket:
+        if index == 0 and group[0].timestamp != opens_at:
+            continue
+        if opens_at + target.duration > last_seen:
             continue
         aggregated.append(
             Bar(

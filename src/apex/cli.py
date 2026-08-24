@@ -165,7 +165,7 @@ async def cmd_smoke_test(args: argparse.Namespace) -> int:
         return 1
 
     clock = LiveClock()
-    registry = default_registry()
+    default_registry()
     database = Database(database_url())
     broker: Any | None = None
     failures = 0
@@ -530,6 +530,27 @@ async def cmd_reconcile(args: argparse.Namespace) -> int:
         await database.close()
 
 
+def _history_needed(strategies: list[Any]) -> int:
+    """How many H1 bars to hand a strategy so its own timeframe is populated.
+
+    The feed stores H1 and resamples upward, but ``warmup_bars`` is expressed in
+    the strategy's OWN timeframe — so a daily strategy asking for 253 bars was
+    given 303 hourly ones, which resample to about thirteen days. It then found
+    no setups, across every cycle, and looked exactly like a strategy with no
+    edge. Scaling by the timeframe is the difference between testing a rule and
+    testing nothing.
+    """
+    from apex.domain.types import Timeframe
+
+    hour = Timeframe.H1.duration
+    needed = 400
+    for strategy in strategies:
+        for timeframe in strategy.timeframes:
+            ratio = max(1, int(timeframe.duration / hour))
+            needed = max(needed, strategy.warmup_bars * ratio + 50)
+    return needed
+
+
 async def cmd_backtest(args: argparse.Namespace) -> int:
     """Replay a strategy over generated data.
 
@@ -566,6 +587,10 @@ async def cmd_backtest(args: argparse.Namespace) -> int:
     from apex.domain.strategies.rsi_pullback import Rsi2Pullback
     from apex.domain.strategies.smc import SmartMoneyReversal
     from apex.domain.strategies.smc_v2 import SmcV2
+    from apex.domain.strategies.time_series_momentum import (
+        DonchianBreakout,
+        TimeSeriesMomentum,
+    )
     from apex.domain.types import Timeframe
     from apex.errors import InvalidInstrumentError
     from apex.infra.clock import SimulatedClock
@@ -649,6 +674,11 @@ async def cmd_backtest(args: argparse.Namespace) -> int:
         "patterns": [ChartPatterns()],
         "rsi2": [Rsi2Pullback()],
         "regime": [RegimeTrend()],
+        # From the literature rather than this book: twelve-month time-series
+        # momentum (Moskowitz, Ooi & Pedersen 2012) and the classic Donchian
+        # channel. Both trade daily bars.
+        "tsmom": [TimeSeriesMomentum()],
+        "donchian": [DonchianBreakout()],
         # Priority order, and the order matters. The engine evaluates strategies
         # as listed, and only one position per symbol is allowed, so the first
         # to find a setup takes the slot. Regime is first because it is the one
@@ -672,7 +702,7 @@ async def cmd_backtest(args: argparse.Namespace) -> int:
         EngineConfig(
             name="backtest",
             instruments=(instrument,),
-            history_bars=max(400, max(s.warmup_bars for s in strategies) + 50),
+            history_bars=_history_needed(strategies),
         ),
         broker=broker,
         data=feed,
@@ -917,6 +947,8 @@ def build_parser() -> argparse.ArgumentParser:
             "smc2",
             "crt2",
             "patterns2",
+            "tsmom",
+            "donchian",
         ],
     )
     backtest.add_argument(

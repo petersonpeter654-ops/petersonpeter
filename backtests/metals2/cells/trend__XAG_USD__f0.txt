@@ -1,0 +1,22 @@
+
+  XAG_USD · 9000 H1 bars (stored) · trend
+  ────────────────────────────────────────────────────────────
+  20 trades over 173 days
+return -4.42%, max drawdown 7.11%
+net -4424.488 USD, costs 0 USD
+win rate 40.0%
+expectancy -0.220R per trade
+  buy & hold  return 112.45%, max drawdown 53.97%
+  ! buy & hold returned 112.45% against the strategy's -4.42% — this run did not beat owning the instrument
+  cycles run          2800
+  signals generated   51
+  20 trades were taken
+  refused by risk control:
+    duplicate_position           29
+    opposing_position            2
+  ! only 20 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 173 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

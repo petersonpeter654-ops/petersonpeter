@@ -1,0 +1,21 @@
+
+  ETH_USD · 9000 H1 bars (stored) · tsmom
+  ────────────────────────────────────────────────────────────
+  1 trades over 116 days
+return -0.87%, max drawdown 1.41%
+net -870.640330 USD, costs 0 USD
+win rate 0.0%
+expectancy -0.857R per trade
+  buy & hold  return 51.30%, max drawdown 30.79%
+  ! buy & hold returned 51.30% against the strategy's -0.87% — this run did not beat owning the instrument
+  cycles run          2800
+  signals generated   2800
+  1 trades were taken
+  refused by risk control:
+    duplicate_position           2799
+  ! only 1 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 116 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

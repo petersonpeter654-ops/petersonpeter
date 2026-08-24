@@ -43,6 +43,12 @@ from apex.domain.strategies.pure_price_action import PureParams, PurePriceAction
 from apex.domain.strategies.regime_trend import RegimeTrend, RegimeTrendParams
 from apex.domain.strategies.rsi_pullback import Rsi2Params, Rsi2Pullback
 from apex.domain.strategies.smc import SmartMoneyReversal, SmcParams
+from apex.domain.strategies.time_series_momentum import (
+    DonchianBreakout,
+    DonchianParams,
+    TimeSeriesMomentum,
+    TsMomParams,
+)
 from apex.domain.strategies.trend_pullback import TrendPullback, TrendPullbackParams
 
 __all__ = [
@@ -51,6 +57,8 @@ __all__ = [
     "CandleRangeTheory",
     "ChartPatterns",
     "CrtParams",
+    "DonchianBreakout",
+    "DonchianParams",
     "MeanReversion",
     "MeanReversionParams",
     "PatternParams",
@@ -63,6 +71,8 @@ __all__ = [
     "SmartMoneyReversal",
     "SmcParams",
     "Strategy",
+    "TimeSeriesMomentum",
     "TrendPullback",
     "TrendPullbackParams",
+    "TsMomParams",
 ]

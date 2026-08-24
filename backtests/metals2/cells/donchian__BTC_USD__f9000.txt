@@ -1,0 +1,21 @@
+
+  BTC_USD · 9000 H1 bars (stored) · donchian
+  ────────────────────────────────────────────────────────────
+  5 trades over 116 days
+return -1.00%, max drawdown 3.33%
+net -995.2443891 USD, costs 0 USD
+win rate 20.0%
+expectancy -0.543R per trade
+  buy & hold  return 104.25%, max drawdown 31.02%
+  ! buy & hold returned 104.25% against the strategy's -1.00% — this run did not beat owning the instrument
+  cycles run          2800
+  signals generated   259
+  5 trades were taken
+  refused by risk control:
+    duplicate_position           253
+  ! only 5 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 116 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
