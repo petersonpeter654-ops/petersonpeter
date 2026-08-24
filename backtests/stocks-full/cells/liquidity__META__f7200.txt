@@ -1,0 +1,22 @@
+
+  META · 1800 H1 bars (stored) · liquidity
+  ────────────────────────────────────────────────────────────
+  36 trades over 132 days
+return -11.44%, max drawdown 12.50%
+net -11438.65 USD, costs 0 USD
+win rate 30.6%
+expectancy -0.304R per trade
+  buy & hold  return 121.26%, max drawdown 16.02%
+  ! buy & hold returned 121.26% against the strategy's -11.44% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   73
+  36 trades were taken
+  refused by risk control:
+    duplicate_position           16
+    poor_reward_risk             14
+    opposing_position            6
+  ! the run covers 132 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

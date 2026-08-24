@@ -1,0 +1,21 @@
+
+  GOOGL · 1800 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  1 trades over 186 days
+return -1.03%, max drawdown 1.03%
+net -1033.56 USD, costs 0 USD
+win rate 0.0%
+expectancy -1.012R per trade
+  buy & hold  return 73.03%, max drawdown 21.81%
+  ! buy & hold returned 73.03% against the strategy's -1.03% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   12
+  1 trades were taken
+  refused by risk control:
+    poor_reward_risk             11
+  ! only 1 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 186 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

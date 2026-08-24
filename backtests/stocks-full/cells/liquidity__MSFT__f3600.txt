@@ -1,0 +1,21 @@
+
+  MSFT · 1800 H1 bars (stored) · liquidity
+  ────────────────────────────────────────────────────────────
+  41 trades over 134 days
+return -7.99%, max drawdown 10.89%
+net -7986.54 USD, costs 0 USD
+win rate 43.9%
+expectancy -0.132R per trade
+  buy & hold  return -13.44%, max drawdown 19.01%
+  cycles run          900
+  signals generated   89
+  41 trades were taken
+  refused by risk control:
+    duplicate_position           22
+    opposing_position            18
+    poor_reward_risk             8
+  ! the run covers 134 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

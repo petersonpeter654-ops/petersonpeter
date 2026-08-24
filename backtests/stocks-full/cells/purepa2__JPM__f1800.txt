@@ -1,0 +1,22 @@
+
+  JPM · 1800 H1 bars (stored) · purepa2
+  ────────────────────────────────────────────────────────────
+  36 trades over 187 days
+return 4.08%, max drawdown 10.77%
+net 4079.89 USD, costs 0 USD
+win rate 38.9%
+expectancy -0.222R per trade
+  buy & hold  return 38.28%, max drawdown 25.39%
+  ! buy & hold returned 38.28% against the strategy's 4.08% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   67
+  36 trades were taken
+  refused by risk control:
+    poor_reward_risk             17
+    duplicate_position           13
+    opposing_position            1
+  ! the run covers 187 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

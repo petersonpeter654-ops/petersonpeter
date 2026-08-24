@@ -1,0 +1,21 @@
+
+  AVGO · 1800 H1 bars (stored) · purepa
+  ────────────────────────────────────────────────────────────
+  10 trades over 187 days
+return -3.42%, max drawdown 4.12%
+net -3420.89 USD, costs 0 USD
+win rate 20.0%
+expectancy -0.213R per trade
+  buy & hold  return 68.62%, max drawdown 21.16%
+  ! buy & hold returned 68.62% against the strategy's -3.42% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   11
+  10 trades were taken
+  refused by risk control:
+    duplicate_position           1
+  ! only 10 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 187 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

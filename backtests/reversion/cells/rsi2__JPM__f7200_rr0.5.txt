@@ -1,0 +1,20 @@
+
+  JPM · 1800 H1 bars (stored) · rsi2
+  ────────────────────────────────────────────────────────────
+  37 trades over 188 days
+return -5.48%, max drawdown 14.98%
+net -5483.28 USD, costs 0 USD
+win rate 59.5%
+expectancy -0.094R per trade
+  buy & hold  return -26.86%, max drawdown 36.33%
+  cycles run          900
+  signals generated   94
+  37 trades were taken
+  refused by risk control:
+    duplicate_position           50
+    poor_reward_risk             7
+  ! the run covers 188 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,55 @@
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=chart_patterns symbol=AVGO ts=2026-08-24T21:15:07.185749Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 511, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/chart_patterns.py", line 225, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: AVGO long signal has stop 420.30 at or above entry 419.3; a long's stop must sit below its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=chart_patterns symbol=AVGO ts=2026-08-24T21:15:07.201114Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 511, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/chart_patterns.py", line 225, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: AVGO long signal has stop 420.32 at or above entry 419.48; a long's stop must sit below its entry
+
+  AVGO · 1800 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  1 trades over 186 days
+return 2.97%, max drawdown 1.48%
+net 2970.75 USD, costs 0 USD
+win rate 100.0%
+expectancy 1.509R per trade
+  buy & hold  return 17.27%, max drawdown 29.42%
+  ! buy & hold returned 17.27% against the strategy's 2.97% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   31
+  1 trades were taken
+  refused by risk control:
+    poor_reward_risk             29
+    duplicate_position           1
+  ! only 1 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 186 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no losing trades, which makes profit factor undefined rather than excellent; this nearly always means the sample is too small
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

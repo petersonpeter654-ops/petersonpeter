@@ -1,0 +1,23 @@
+
+  AMZN · 1800 H1 bars (stored) · regime+trend
+  ────────────────────────────────────────────────────────────
+  13 trades over 135 days
+return -9.86%, max drawdown 24.72%
+net -9857.49 USD, costs 0 USD
+win rate 30.8%
+expectancy -0.252R per trade
+  buy & hold  return 13.53%, max drawdown 20.34%
+  ! buy & hold returned 13.53% against the strategy's -9.86% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   733
+  13 trades were taken
+  refused by risk control:
+    duplicate_position           692
+    opposing_position            28
+  ! only 13 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 135 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 24.7%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

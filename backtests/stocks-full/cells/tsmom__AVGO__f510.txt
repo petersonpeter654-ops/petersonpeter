@@ -1,0 +1,23 @@
+
+  AVGO · 510 H1 bars (stored) · tsmom
+  ────────────────────────────────────────────────────────────
+  1 trades over 361 days
+return 74.39%, max drawdown 24.60%
+net 74389.25 USD, costs 0 USD
+win rate 100.0%
+expectancy 7.609R per trade
+  buy & hold  return 177.83%, max drawdown 24.57%
+  ! buy & hold returned 177.83% against the strategy's 74.39% — this run did not beat owning the instrument
+  cycles run          250
+  signals generated   250
+  1 trades were taken
+  refused by risk control:
+    duplicate_position           249
+  ! only 1 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 361 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no losing trades, which makes profit factor undefined rather than excellent; this nearly always means the sample is too small
+  ! peak-to-trough drawdown reached 24.6%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

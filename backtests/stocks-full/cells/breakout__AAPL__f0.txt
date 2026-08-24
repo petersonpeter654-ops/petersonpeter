@@ -1,0 +1,20 @@
+
+  AAPL · 1800 H1 bars (stored) · breakout
+  ────────────────────────────────────────────────────────────
+  19 trades over 130 days
+return 13.30%, max drawdown 5.96%
+net 13304.00 USD, costs 0 USD
+win rate 47.4%
+expectancy 0.354R per trade
+  buy & hold  return 9.07%, max drawdown 14.47%
+  cycles run          900
+  signals generated   23
+  19 trades were taken
+  refused by risk control:
+    duplicate_position           4
+  ! only 19 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 130 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

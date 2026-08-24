@@ -1,0 +1,21 @@
+
+  GOOGL · 1800 H1 bars (stored) · rsi2
+  ────────────────────────────────────────────────────────────
+  42 trades over 187 days
+return -11.32%, max drawdown 15.45%
+net -11318.97 USD, costs 0 USD
+win rate 61.9%
+expectancy -0.235R per trade
+  buy & hold  return 40.72%, max drawdown 14.72%
+  ! buy & hold returned 40.72% against the strategy's -11.32% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   98
+  42 trades were taken
+  refused by risk control:
+    duplicate_position           38
+    poor_reward_risk             18
+  ! the run covers 187 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,22 @@
+
+  TSLA · 1800 H1 bars (stored) · liquidity
+  ────────────────────────────────────────────────────────────
+  34 trades over 131 days
+return -25.75%, max drawdown 26.78%
+net -25754.85 USD, costs 0 USD
+win rate 26.5%
+expectancy -0.587R per trade
+  buy & hold  return -27.94%, max drawdown 47.59%
+  cycles run          900
+  signals generated   59
+  34 trades were taken
+  refused by risk control:
+    duplicate_position           14
+    poor_reward_risk             6
+    opposing_position            5
+  ! the run covers 131 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 26.8%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,22 @@
+
+  TSLA · 510 H1 bars (stored) · tsmom
+  ────────────────────────────────────────────────────────────
+  7 trades over 363 days
+return -18.58%, max drawdown 43.97%
+net -18584.74 USD, costs 0 USD
+win rate 57.1%
+expectancy -0.057R per trade
+  buy & hold  return 76.34%, max drawdown 54.49%
+  ! buy & hold returned 76.34% against the strategy's -18.58% — this run did not beat owning the instrument
+  cycles run          250
+  signals generated   240
+  7 trades were taken
+  refused by risk control:
+    duplicate_position           233
+  ! only 7 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 363 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 44.0%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,64 @@
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=tsmom symbol=NVDA ts=2026-08-24T21:21:08.994499Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 511, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/time_series_momentum.py", line 131, in evaluate
+    setup = SetupContext(
+        view=view,
+    ...<4 lines>...
+        context_timeframe=params.entry_timeframe,
+    )
+  File "<string>", line 10, in __init__
+  File "/home/peterson/newpro/src/apex/domain/scoring/evidence.py", line 75, in __post_init__
+    raise DomainError("setup prices must be positive")
+apex.errors.DomainError: setup prices must be positive
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=tsmom symbol=NVDA ts=2026-08-24T21:21:08.998305Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 511, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/time_series_momentum.py", line 131, in evaluate
+    setup = SetupContext(
+        view=view,
+    ...<4 lines>...
+        context_timeframe=params.entry_timeframe,
+    )
+  File "<string>", line 10, in __init__
+  File "/home/peterson/newpro/src/apex/domain/scoring/evidence.py", line 75, in __post_init__
+    raise DomainError("setup prices must be positive")
+apex.errors.DomainError: setup prices must be positive
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=tsmom symbol=NVDA ts=2026-08-24T21:21:09.000496Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 511, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/time_series_momentum.py", line 131, in evaluate
+    setup = SetupContext(
+        view=view,
+    ...<4 lines>...
+        context_timeframe=params.entry_timeframe,
+    )
+  File "<string>", line 10, in __init__
+  File "/home/peterson/newpro/src/apex/domain/scoring/evidence.py", line 75, in __post_init__
+    raise DomainError("setup prices must be positive")
+apex.errors.DomainError: setup prices must be positive
+
+  NVDA · 510 H1 bars (stored) · tsmom
+  ────────────────────────────────────────────────────────────
+  1 trades over 360 days
+return -17.00%, max drawdown 52.33%
+net -16999.53 USD, costs 0 USD
+win rate 0.0%
+expectancy -0.174R per trade
+  buy & hold  return 74.21%, max drawdown 80.49%
+  ! buy & hold returned 74.21% against the strategy's -17.00% — this run did not beat owning the instrument
+  cycles run          250
+  signals generated   213
+  1 trades were taken
+  refused by risk control:
+    duplicate_position           212
+  ! only 1 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 360 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 52.3%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

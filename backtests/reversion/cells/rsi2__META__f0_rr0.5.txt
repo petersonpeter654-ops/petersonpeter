@@ -1,0 +1,20 @@
+
+  META · 1800 H1 bars (stored) · rsi2
+  ────────────────────────────────────────────────────────────
+  43 trades over 130 days
+return 4.65%, max drawdown 10.30%
+net 4646.16 USD, costs 0 USD
+win rate 72.1%
+expectancy 0.046R per trade
+  buy & hold  return -13.13%, max drawdown 29.42%
+  cycles run          900
+  signals generated   101
+  43 trades were taken
+  refused by risk control:
+    duplicate_position           40
+    poor_reward_risk             18
+  ! the run covers 130 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

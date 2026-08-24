@@ -1,0 +1,21 @@
+
+  GOOGL · 1800 H1 bars (stored) · smc2
+  ────────────────────────────────────────────────────────────
+  5 trades over 191 days
+return -1.10%, max drawdown 4.05%
+net -1097.48 USD, costs 0 USD
+win rate 20.0%
+expectancy -0.681R per trade
+  buy & hold  return 5.93%, max drawdown 31.44%
+  ! buy & hold returned 5.93% against the strategy's -1.10% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   11
+  5 trades were taken
+  refused by risk control:
+    duplicate_position           6
+  ! only 5 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 191 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

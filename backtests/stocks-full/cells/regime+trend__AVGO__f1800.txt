@@ -1,0 +1,22 @@
+
+  AVGO · 1800 H1 bars (stored) · regime+trend
+  ────────────────────────────────────────────────────────────
+  10 trades over 187 days
+return -4.95%, max drawdown 39.23%
+net -4951.48 USD, costs 0 USD
+win rate 10.0%
+expectancy 1.296R per trade
+  buy & hold  return 103.98%, max drawdown 42.97%
+  ! buy & hold returned 103.98% against the strategy's -4.95% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   605
+  10 trades were taken
+  refused by risk control:
+    duplicate_position           595
+  ! only 10 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 187 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 39.2%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

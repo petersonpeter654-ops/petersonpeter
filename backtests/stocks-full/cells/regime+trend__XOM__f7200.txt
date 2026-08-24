@@ -1,0 +1,23 @@
+
+  XOM · 1800 H1 bars (stored) · regime+trend
+  ────────────────────────────────────────────────────────────
+  7 trades over 188 days
+return 13.91%, max drawdown 27.06%
+net 13914.20 USD, costs 0 USD
+win rate 14.3%
+expectancy 0.028R per trade
+  buy & hold  return 34.07%, max drawdown 22.63%
+  ! buy & hold returned 34.07% against the strategy's 13.91% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   885
+  7 trades were taken
+  refused by risk control:
+    duplicate_position           872
+    opposing_position            6
+  ! only 7 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 188 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 27.1%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

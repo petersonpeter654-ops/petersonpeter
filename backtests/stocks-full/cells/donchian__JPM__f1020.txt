@@ -1,0 +1,19 @@
+
+  JPM · 510 H1 bars (stored) · donchian
+  ────────────────────────────────────────────────────────────
+  2 trades over 360 days
+return -8.80%, max drawdown 9.51%
+net -8798.93 USD, costs 0 USD
+win rate 0.0%
+expectancy -1.003R per trade
+  buy & hold  return 17.15%, max drawdown 37.42%
+  ! buy & hold returned 17.15% against the strategy's -8.80% — this run did not beat owning the instrument
+  cycles run          250
+  signals generated   2
+  2 trades were taken
+  ! only 2 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 360 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

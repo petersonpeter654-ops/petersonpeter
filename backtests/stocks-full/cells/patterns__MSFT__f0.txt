@@ -1,0 +1,21 @@
+
+  MSFT · 1800 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  5 trades over 135 days
+return 0.48%, max drawdown 4.90%
+net 482.11 USD, costs 0 USD
+win rate 60.0%
+expectancy 0.440R per trade
+  buy & hold  return 0.03%, max drawdown 28.84%
+  cycles run          900
+  signals generated   23
+  5 trades were taken
+  refused by risk control:
+    duplicate_position           11
+    poor_reward_risk             7
+  ! only 5 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 135 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

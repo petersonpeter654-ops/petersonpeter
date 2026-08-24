@@ -1,0 +1,19 @@
+
+  XOM · 1800 H1 bars (stored) · rsi2
+  ────────────────────────────────────────────────────────────
+  0 trades over 187 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
+  buy & hold  return 10.88%, max drawdown 19.89%
+  ! buy & hold returned 10.88% against the strategy's 0.00% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   85
+  85 signals were generated and all were refused: poor_reward_risk (85)
+  refused by risk control:
+    poor_reward_risk             85
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 187 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

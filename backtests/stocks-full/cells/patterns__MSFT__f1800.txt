@@ -1,0 +1,21 @@
+
+  MSFT · 1800 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  1 trades over 128 days
+return -1.09%, max drawdown 1.10%
+net -1094.16 USD, costs 0 USD
+win rate 0.0%
+expectancy -1.011R per trade
+  buy & hold  return 27.55%, max drawdown 15.68%
+  ! buy & hold returned 27.55% against the strategy's -1.09% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   22
+  1 trades were taken
+  refused by risk control:
+    poor_reward_risk             21
+  ! only 1 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 128 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

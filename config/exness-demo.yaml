@@ -194,12 +194,24 @@ engines:
 
     # The five with the deepest stored history and the tightest spreads of the
     # names measured. Not a selection on results — every one of them failed.
+    # Ten, chosen for spread across sectors rather than for backtest results —
+    # every one of them failed. Ten is also about the practical ceiling here:
+    # each instrument costs one history fetch per declared timeframe per cycle
+    # (H1 for regime_trend, D1 for the other two, 901 bars each), over the same
+    # rpyc bridge the live crypto book needs every fifteen seconds. Twenty
+    # requests a cycle at 300s is comfortable; ninety symbols would be 180 and
+    # would hold the bridge away from the book that is actually trading.
     instruments:
       - AAPL
       - MSFT
       - AMZN
       - NVDA
       - TSLA
+      - META
+      - GOOGL
+      - AVGO
+      - JPM
+      - XOM
 
     max_spread_ratio: 0.25
 

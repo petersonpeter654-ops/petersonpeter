@@ -1,0 +1,22 @@
+
+  AAPL · 1800 H1 bars (stored) · purepa2
+  ────────────────────────────────────────────────────────────
+  34 trades over 131 days
+return -14.41%, max drawdown 17.82%
+net -14414.90 USD, costs 0 USD
+win rate 26.5%
+expectancy -0.476R per trade
+  buy & hold  return 21.58%, max drawdown 17.48%
+  ! buy & hold returned 21.58% against the strategy's -14.41% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   86
+  34 trades were taken
+  refused by risk control:
+    duplicate_position           23
+    poor_reward_risk             19
+    opposing_position            10
+  ! the run covers 131 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

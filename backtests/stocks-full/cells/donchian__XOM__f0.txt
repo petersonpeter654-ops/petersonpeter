@@ -1,0 +1,21 @@
+
+  XOM · 510 H1 bars (stored) · donchian
+  ────────────────────────────────────────────────────────────
+  4 trades over 363 days
+return 17.27%, max drawdown 13.53%
+net 17265.92 USD, costs 0 USD
+win rate 25.0%
+expectancy 0.959R per trade
+  buy & hold  return 39.12%, max drawdown 21.70%
+  ! buy & hold returned 39.12% against the strategy's 17.27% — this run did not beat owning the instrument
+  cycles run          250
+  signals generated   25
+  4 trades were taken
+  refused by risk control:
+    duplicate_position           21
+  ! only 4 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 363 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,18 @@
+
+  XOM · 1800 H1 bars (stored) · smc
+  ────────────────────────────────────────────────────────────
+  1 trades over 187 days
+return -1.33%, max drawdown 1.54%
+net -1332.00 USD, costs 0 USD
+win rate 0.0%
+expectancy -2.057R per trade
+  buy & hold  return -10.01%, max drawdown 22.21%
+  cycles run          900
+  signals generated   1
+  1 trades were taken
+  ! only 1 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 187 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

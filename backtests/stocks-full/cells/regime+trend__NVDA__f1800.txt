@@ -1,0 +1,23 @@
+
+  NVDA · 1800 H1 bars (stored) · regime+trend
+  ────────────────────────────────────────────────────────────
+  9 trades over 128 days
+return -11.10%, max drawdown 26.40%
+net -11099.46 USD, costs 0 USD
+win rate 11.1%
+expectancy -0.311R per trade
+  buy & hold  return 50.39%, max drawdown 26.78%
+  ! buy & hold returned 50.39% against the strategy's -11.10% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   832
+  9 trades were taken
+  refused by risk control:
+    duplicate_position           818
+    opposing_position            5
+  ! only 9 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 128 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 26.4%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

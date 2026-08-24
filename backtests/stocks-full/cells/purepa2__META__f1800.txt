@@ -1,0 +1,23 @@
+
+  META · 1800 H1 bars (stored) · purepa2
+  ────────────────────────────────────────────────────────────
+  28 trades over 128 days
+return -0.93%, max drawdown 5.34%
+net -926.33 USD, costs 0 USD
+win rate 46.4%
+expectancy -0.006R per trade
+  buy & hold  return 6.85%, max drawdown 26.40%
+  ! buy & hold returned 6.85% against the strategy's -0.93% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   69
+  28 trades were taken
+  refused by risk control:
+    poor_reward_risk             18
+    duplicate_position           17
+    opposing_position            6
+  ! only 28 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 128 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,22 @@
+
+  AVGO · 1800 H1 bars (stored) · breakout
+  ────────────────────────────────────────────────────────────
+  14 trades over 186 days
+return 10.23%, max drawdown 15.55%
+net 10225.88 USD, costs 0 USD
+win rate 35.7%
+expectancy -0.093R per trade
+  buy & hold  return 17.27%, max drawdown 29.42%
+  ! buy & hold returned 17.27% against the strategy's 10.23% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   28
+  14 trades were taken
+  refused by risk control:
+    duplicate_position           9
+    opposing_position            5
+  ! only 14 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 186 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

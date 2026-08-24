@@ -1,0 +1,21 @@
+
+  XOM · 1800 H1 bars (stored) · trend
+  ────────────────────────────────────────────────────────────
+  8 trades over 186 days
+return -2.23%, max drawdown 11.72%
+net -2227.49 USD, costs 0 USD
+win rate 37.5%
+expectancy 0.135R per trade
+  buy & hold  return 54.74%, max drawdown 22.62%
+  ! buy & hold returned 54.74% against the strategy's -2.23% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   27
+  8 trades were taken
+  refused by risk control:
+    duplicate_position           19
+  ! only 8 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 186 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

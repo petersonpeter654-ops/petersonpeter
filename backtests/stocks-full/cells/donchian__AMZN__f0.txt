@@ -1,0 +1,21 @@
+
+  AMZN · 510 H1 bars (stored) · donchian
+  ────────────────────────────────────────────────────────────
+  4 trades over 363 days
+return -12.07%, max drawdown 13.62%
+net -12071.96 USD, costs 0 USD
+win rate 25.0%
+expectancy -0.740R per trade
+  buy & hold  return 57.59%, max drawdown 31.09%
+  ! buy & hold returned 57.59% against the strategy's -12.07% — this run did not beat owning the instrument
+  cycles run          250
+  signals generated   6
+  4 trades were taken
+  refused by risk control:
+    duplicate_position           2
+  ! only 4 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 363 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

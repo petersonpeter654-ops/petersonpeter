@@ -1,0 +1,21 @@
+
+  TSLA · 1800 H1 bars (stored) · trend
+  ────────────────────────────────────────────────────────────
+  11 trades over 128 days
+return -11.72%, max drawdown 13.84%
+net -11718.86 USD, costs 0 USD
+win rate 45.5%
+expectancy -0.080R per trade
+  buy & hold  return 87.75%, max drawdown 24.93%
+  ! buy & hold returned 87.75% against the strategy's -11.72% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   21
+  11 trades were taken
+  refused by risk control:
+    duplicate_position           10
+  ! only 11 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 128 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

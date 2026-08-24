@@ -1,0 +1,22 @@
+
+  NVDA · 1800 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  1 trades over 132 days
+return 1.90%, max drawdown 0.71%
+net 1896.80 USD, costs 0 USD
+win rate 100.0%
+expectancy 1.739R per trade
+  buy & hold  return 149.46%, max drawdown 19.04%
+  ! buy & hold returned 149.46% against the strategy's 1.90% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   19
+  1 trades were taken
+  refused by risk control:
+    poor_reward_risk             18
+  ! only 1 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 132 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no losing trades, which makes profit factor undefined rather than excellent; this nearly always means the sample is too small
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

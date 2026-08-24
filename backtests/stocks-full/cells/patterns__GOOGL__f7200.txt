@@ -1,0 +1,21 @@
+
+  GOOGL · 1800 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  2 trades over 188 days
+return -2.06%, max drawdown 3.52%
+net -2063.16 USD, costs 0 USD
+win rate 50.0%
+expectancy -0.522R per trade
+  buy & hold  return -5.38%, max drawdown 31.70%
+  cycles run          900
+  signals generated   28
+  2 trades were taken
+  refused by risk control:
+    poor_reward_risk             18
+    duplicate_position           8
+  ! only 2 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 188 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

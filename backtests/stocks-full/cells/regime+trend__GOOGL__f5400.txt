@@ -1,0 +1,21 @@
+
+  GOOGL · 1800 H1 bars (stored) · regime+trend
+  ────────────────────────────────────────────────────────────
+  11 trades over 191 days
+return 22.05%, max drawdown 14.43%
+net 22050.34 USD, costs 0 USD
+win rate 27.3%
+expectancy 0.503R per trade
+  buy & hold  return 5.93%, max drawdown 31.44%
+  cycles run          900
+  signals generated   707
+  11 trades were taken
+  refused by risk control:
+    duplicate_position           694
+    opposing_position            2
+  ! only 11 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 191 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,22 @@
+
+  XOM · 1800 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  1 trades over 187 days
+return 1.42%, max drawdown 0.20%
+net 1415.15 USD, costs 0 USD
+win rate 100.0%
+expectancy 1.409R per trade
+  buy & hold  return -10.01%, max drawdown 22.21%
+  cycles run          900
+  signals generated   30
+  1 trades were taken
+  refused by risk control:
+    poor_reward_risk             27
+    duplicate_position           2
+  ! only 1 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 187 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no losing trades, which makes profit factor undefined rather than excellent; this nearly always means the sample is too small
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

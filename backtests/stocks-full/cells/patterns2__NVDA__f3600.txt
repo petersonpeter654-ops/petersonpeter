@@ -1,0 +1,20 @@
+
+  NVDA · 1800 H1 bars (stored) · patterns2
+  ────────────────────────────────────────────────────────────
+  12 trades over 136 days
+return 21.87%, max drawdown 7.99%
+net 21868.41 USD, costs 0 USD
+win rate 66.7%
+expectancy 0.947R per trade
+  buy & hold  return -7.10%, max drawdown 31.66%
+  cycles run          900
+  signals generated   14
+  12 trades were taken
+  refused by risk control:
+    duplicate_position           2
+  ! only 12 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 136 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

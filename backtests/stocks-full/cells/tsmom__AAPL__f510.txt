@@ -1,0 +1,21 @@
+
+  AAPL · 510 H1 bars (stored) · tsmom
+  ────────────────────────────────────────────────────────────
+  3 trades over 361 days
+return 18.71%, max drawdown 16.78%
+net 18713.99 USD, costs 0 USD
+win rate 33.3%
+expectancy 0.913R per trade
+  buy & hold  return 33.83%, max drawdown 28.51%
+  ! buy & hold returned 33.83% against the strategy's 18.71% — this run did not beat owning the instrument
+  cycles run          250
+  signals generated   248
+  3 trades were taken
+  refused by risk control:
+    duplicate_position           245
+  ! only 3 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 361 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

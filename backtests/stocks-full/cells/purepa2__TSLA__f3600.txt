@@ -1,0 +1,24 @@
+
+  TSLA · 1800 H1 bars (stored) · purepa2
+  ────────────────────────────────────────────────────────────
+  22 trades over 136 days
+return -18.23%, max drawdown 28.18%
+net -18234.33 USD, costs 0 USD
+win rate 31.8%
+expectancy -0.242R per trade
+  buy & hold  return 27.33%, max drawdown 54.44%
+  ! buy & hold returned 27.33% against the strategy's -18.23% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   61
+  22 trades were taken
+  refused by risk control:
+    poor_reward_risk             18
+    duplicate_position           13
+    opposing_position            8
+  ! only 22 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 136 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 28.2%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

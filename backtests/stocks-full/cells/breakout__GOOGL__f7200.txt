@@ -1,0 +1,21 @@
+
+  GOOGL · 1800 H1 bars (stored) · breakout
+  ────────────────────────────────────────────────────────────
+  25 trades over 188 days
+return 24.72%, max drawdown 17.66%
+net 24715.18 USD, costs 0 USD
+win rate 52.0%
+expectancy 0.545R per trade
+  buy & hold  return -5.38%, max drawdown 31.70%
+  cycles run          900
+  signals generated   34
+  25 trades were taken
+  refused by risk control:
+    duplicate_position           8
+    opposing_position            1
+  ! only 25 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 188 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

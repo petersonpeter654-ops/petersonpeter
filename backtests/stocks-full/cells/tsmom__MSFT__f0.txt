@@ -1,0 +1,22 @@
+
+  MSFT · 510 H1 bars (stored) · tsmom
+  ────────────────────────────────────────────────────────────
+  11 trades over 363 days
+return -23.17%, max drawdown 32.32%
+net -23165.99 USD, costs 0 USD
+win rate 18.2%
+expectancy -0.261R per trade
+  buy & hold  return 20.74%, max drawdown 35.12%
+  ! buy & hold returned 20.74% against the strategy's -23.17% — this run did not beat owning the instrument
+  cycles run          250
+  signals generated   142
+  11 trades were taken
+  refused by risk control:
+    duplicate_position           131
+  ! only 11 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 363 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 32.3%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
