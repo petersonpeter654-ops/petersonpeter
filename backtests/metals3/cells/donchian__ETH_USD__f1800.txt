@@ -1,0 +1,23 @@
+
+  ETH_USD · 600 H1 bars (stored) · donchian
+  ────────────────────────────────────────────────────────────
+  2 trades over 339 days
+return 564.90%, max drawdown 41.79%
+net 564899.896307 USD, costs 0 USD
+win rate 100.0%
+expectancy 18.089R per trade
+  buy & hold  return 1823.92%, max drawdown 61.57%
+  ! buy & hold returned 1823.92% against the strategy's 564.90% — this run did not beat owning the instrument
+  cycles run          340
+  signals generated   41
+  2 trades were taken
+  refused by risk control:
+    duplicate_position           39
+  ! only 2 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 339 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no losing trades, which makes profit factor undefined rather than excellent; this nearly always means the sample is too small
+  ! peak-to-trough drawdown reached 41.8%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

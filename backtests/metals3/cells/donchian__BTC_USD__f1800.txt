@@ -1,0 +1,22 @@
+
+  BTC_USD · 600 H1 bars (stored) · donchian
+  ────────────────────────────────────────────────────────────
+  3 trades over 339 days
+return 257.20%, max drawdown 34.42%
+net 257195.4786258 USD, costs 0 USD
+win rate 66.7%
+expectancy 14.677R per trade
+  buy & hold  return 409.01%, max drawdown 53.10%
+  ! buy & hold returned 409.01% against the strategy's 257.20% — this run did not beat owning the instrument
+  cycles run          340
+  signals generated   34
+  3 trades were taken
+  refused by risk control:
+    duplicate_position           31
+  ! only 3 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 339 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 34.4%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

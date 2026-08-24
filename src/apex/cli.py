@@ -530,7 +530,7 @@ async def cmd_reconcile(args: argparse.Namespace) -> int:
         await database.close()
 
 
-def _history_needed(strategies: list[Any]) -> int:
+def _history_needed(strategies: list[Any], source: Any) -> int:
     """How many H1 bars to hand a strategy so its own timeframe is populated.
 
     The feed stores H1 and resamples upward, but ``warmup_bars`` is expressed in
@@ -540,13 +540,10 @@ def _history_needed(strategies: list[Any]) -> int:
     edge. Scaling by the timeframe is the difference between testing a rule and
     testing nothing.
     """
-    from apex.domain.types import Timeframe
-
-    hour = Timeframe.H1.duration
     needed = 400
     for strategy in strategies:
         for timeframe in strategy.timeframes:
-            ratio = max(1, int(timeframe.duration / hour))
+            ratio = max(1, int(timeframe.duration / source.duration))
             needed = max(needed, strategy.warmup_bars * ratio + 50)
     return needed
 
@@ -609,6 +606,9 @@ async def cmd_backtest(args: argparse.Namespace) -> int:
         registry.register(instrument)
     database: Database | None = None
 
+    # Which stored series to replay. Everything longer is resampled from it.
+    source = Timeframe.parse(args.source_timeframe)
+
     if args.source == "db":
         from apex.storage.repositories import BarRepository
 
@@ -619,16 +619,16 @@ async def cmd_backtest(args: argparse.Namespace) -> int:
         # other, and "out of sample" is not available at any price.
         wanted = args.bars + args.skip_recent
         bars = await database.run(
-            lambda: BarRepository().recent(instrument.symbol, Timeframe.H1, wanted)
+            lambda: BarRepository().recent(instrument.symbol, source, wanted)
         )
         if args.skip_recent:
             bars = bars[: len(bars) - args.skip_recent]
         if len(bars) < args.warmup + 50:
             await database.close()
             print(
-                f"only {len(bars)} stored H1 bars for {instrument.symbol}; need at "
+                f"only {len(bars)} stored {source} bars for {instrument.symbol}; need at "
                 f"least {args.warmup + 50}. Run: apex fetch --symbol "
-                f"{instrument.symbol} --timeframe H1"
+                f"{instrument.symbol} --timeframe {source}"
             )
             return 1
     else:
@@ -639,19 +639,16 @@ async def cmd_backtest(args: argparse.Namespace) -> int:
     # Two of the three strategies read a higher timeframe for context. The feed
     # refuses to fabricate one it was not given, so it is built here — from the
     # same H1 bars, which keeps the two consistent by construction.
-    feed = ReplayFeed(
-        {
-            instrument.symbol: {
-                Timeframe.H1: bars,
-                Timeframe.H4: resample(bars, Timeframe.H4),
-                # D1 too: a strategy that declares a timeframe the feed does not
-                # carry raises rather than quietly reading nothing, and a
-                # multi-timeframe strategy is unusable without it.
-                Timeframe.D1: resample(bars, Timeframe.D1),
-            }
-        },
-        clock,
-    )
+    # The source, plus every longer timeframe resampled from it. Built from the
+    # same bars, which keeps them consistent by construction. A strategy that
+    # declares a timeframe the feed does not carry raises rather than quietly
+    # reading nothing — so replaying from D1 makes an H1 strategy fail loudly
+    # instead of silently finding no setups.
+    series = {source: bars}
+    for longer in (Timeframe.H4, Timeframe.D1):
+        if longer.seconds > source.seconds:
+            series[longer] = resample(bars, longer)
+    feed = ReplayFeed({instrument.symbol: series}, clock)
     # One rate source, shared. The engine converts risk with it and the broker
     # converts realised P&L with it; two sources would let a trade be sized
     # against one rate and settled against another.
@@ -702,7 +699,7 @@ async def cmd_backtest(args: argparse.Namespace) -> int:
         EngineConfig(
             name="backtest",
             instruments=(instrument,),
-            history_bars=_history_needed(strategies),
+            history_bars=_history_needed(strategies, source),
         ),
         broker=broker,
         data=feed,
@@ -734,7 +731,9 @@ async def cmd_backtest(args: argparse.Namespace) -> int:
             else ManagementPolicy()
         ),
     )
-    runner = BacktestRunner(engine, broker=broker, feed=feed, clock=clock)
+    runner = BacktestRunner(
+        engine, broker=broker, feed=feed, clock=clock, base_timeframe=source
+    )
     result = await runner.run(warmup_bars=args.warmup)
 
     if database is not None:
@@ -950,6 +949,15 @@ def build_parser() -> argparse.ArgumentParser:
             "tsmom",
             "donchian",
         ],
+    )
+    backtest.add_argument(
+        "--source-timeframe",
+        default="H1",
+        help=(
+            "the stored timeframe to replay. Longer timeframes are resampled "
+            "from it, so a daily strategy replayed from H1 spends a year of "
+            "hourly bars on warmup; --source-timeframe D1 spends 253 daily ones"
+        ),
     )
     backtest.add_argument(
         "--max-drawdown",

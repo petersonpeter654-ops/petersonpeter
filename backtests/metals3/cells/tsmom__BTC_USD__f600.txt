@@ -1,0 +1,23 @@
+
+  BTC_USD · 600 H1 bars (stored) · tsmom
+  ────────────────────────────────────────────────────────────
+  1 trades over 339 days
+return 124.52%, max drawdown 26.07%
+net 124523.4735556 USD, costs 0 USD
+win rate 100.0%
+expectancy 7.772R per trade
+  buy & hold  return 252.64%, max drawdown 26.04%
+  ! buy & hold returned 252.64% against the strategy's 124.52% — this run did not beat owning the instrument
+  cycles run          340
+  signals generated   340
+  1 trades were taken
+  refused by risk control:
+    duplicate_position           339
+  ! only 1 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 339 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no losing trades, which makes profit factor undefined rather than excellent; this nearly always means the sample is too small
+  ! peak-to-trough drawdown reached 26.1%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

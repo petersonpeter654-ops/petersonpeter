@@ -1,0 +1,20 @@
+
+  XAG_USD · 600 H1 bars (stored) · donchian
+  ────────────────────────────────────────────────────────────
+  3 trades over 397 days
+return -14.64%, max drawdown 14.86%
+net -14641.611 USD, costs 0 USD
+win rate 0.0%
+expectancy -1.002R per trade
+  buy & hold  return -24.57%, max drawdown 37.61%, CAGR -22.84%, Calmar -0.61
+  strategy    Calmar -0.91
+  cycles run          340
+  signals generated   6
+  3 trades were taken
+  refused by risk control:
+    duplicate_position           3
+  ! only 3 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

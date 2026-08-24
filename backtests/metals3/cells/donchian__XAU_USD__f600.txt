@@ -1,0 +1,21 @@
+
+  XAU_USD · 600 H1 bars (stored) · donchian
+  ────────────────────────────────────────────────────────────
+  5 trades over 399 days
+return 6.04%, max drawdown 7.13%
+net 6044.090 USD, costs 0 USD
+win rate 40.0%
+expectancy 0.594R per trade
+  buy & hold  return 59.16%, max drawdown 11.24%, CAGR 52.98%, Calmar 4.71
+  strategy    Calmar 0.77
+  ! buy & hold returned 59.16% against the strategy's 6.04% — this run did not beat owning the instrument
+  cycles run          340
+  signals generated   28
+  5 trades were taken
+  refused by risk control:
+    duplicate_position           23
+  ! only 5 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

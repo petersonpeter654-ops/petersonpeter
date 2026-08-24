@@ -1,0 +1,21 @@
+
+  XAU_USD · 600 H1 bars (stored) · tsmom
+  ────────────────────────────────────────────────────────────
+  5 trades over 399 days
+return 37.88%, max drawdown 6.37%
+net 37883.775 USD, costs 0 USD
+win rate 60.0%
+expectancy 2.137R per trade
+  buy & hold  return 59.16%, max drawdown 11.24%, CAGR 52.98%, Calmar 4.71
+  strategy    Calmar 5.36
+  ! buy & hold returned 59.16% against the strategy's 37.88% — this run did not beat owning the instrument
+  cycles run          340
+  signals generated   336
+  5 trades were taken
+  refused by risk control:
+    duplicate_position           331
+  ! only 5 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
