@@ -12,6 +12,7 @@ runs. If the engine and the backtest diverged, they would diverge here.
 from __future__ import annotations
 
 from collections.abc import Sequence
+from dataclasses import replace
 from datetime import UTC, datetime, timedelta
 from decimal import Decimal
 from types import SimpleNamespace
@@ -29,7 +30,7 @@ from apex.domain.instrument import Instrument, default_registry
 from apex.domain.market import MarketView
 from apex.domain.money import Money
 from apex.domain.order import OrderRequest, Position
-from apex.domain.risk import RiskLimits, RiskManager, VetoReason
+from apex.domain.risk import RiskDecision, RiskLimits, RiskManager, VetoReason
 from apex.domain.signal import Score, ScoreComponent, Signal, TakeProfit
 from apex.domain.types import Direction, OrderSide, Timeframe
 from apex.errors import DataUnavailableError, ReconciliationError
@@ -540,7 +541,11 @@ class TestAuthorship:
         engine, _, _ = build()
         await engine.run_cycle(session())
 
-        assert list(engine.order_authorship.values()) == ["always_buys"]
+        remembered = list(engine.order_authorship.values())
+        assert [item.strategy for item in remembered] == ["always_buys"]
+        # The risk manager's own figure, not one re-derived from the stop.
+        assert remembered[0].initial_risk is not None
+        assert remembered[0].initial_risk.amount > 0
 
     async def test_a_position_with_no_author_is_recovered_from_the_order(self) -> None:
         engine, _, _ = build()
@@ -606,10 +611,64 @@ class TestAuthorship:
                     quantity=Decimal("0.01"),
                     client_order_id=f"apex-{index:04d}",
                     tag="always_buys",
-                )
+                ),
+                RiskDecision(approved=True, quantity=Decimal("0.01")),
             )
 
         assert len(engine.order_authorship) == 256
         # The newest survive: those are the ones a live position can still need.
         assert "apex-0299" in engine.order_authorship
         assert "apex-0000" not in engine.order_authorship
+
+
+class TestRiskAttribution:
+    """A position read back from a venue carries no risk figure.
+
+    MT5 reports a ticket, a size and a price. What the risk manager decided was
+    at stake exists only in our own decision — and without it a closed trade has
+    no R multiple, which is the unit expectancy is measured in. The recovered
+    2026-08-23 trade shows the cost of the gap: +$186.56 recorded, 0.00R.
+    """
+
+    @staticmethod
+    def _anonymous(client_order_id: str) -> Position:
+        """A position as MT5 hands it back: no author, no risk."""
+        return Position(
+            position_id="3126705439",
+            instrument=BTC,
+            direction=Direction.LONG,
+            quantity=Decimal("0.13"),
+            entry_price=Decimal("77649.13"),
+            opened_at=START,
+            broker_position_id="3126705439",
+            client_order_id=client_order_id,
+        )
+
+    async def test_the_risk_manager_s_figure_is_recovered(self) -> None:
+        engine, _, _ = build()
+        await engine.run_cycle(session())
+        client_order_id = next(iter(engine.order_authorship))
+
+        risk = engine.risk_of(self._anonymous(client_order_id))
+
+        assert risk is not None
+        assert risk == engine.order_authorship[client_order_id].initial_risk
+
+    async def test_what_the_position_already_carries_wins(self) -> None:
+        # A broker that reports risk itself is believed over our memory of it.
+        engine, _, _ = build()
+        await engine.run_cycle(session())
+        client_order_id = next(iter(engine.order_authorship))
+        held = replace(
+            self._anonymous(client_order_id),
+            initial_risk=Money(Decimal("250"), "USD"),
+        )
+
+        assert engine.risk_of(held) == Money(Decimal("250"), "USD")
+
+    async def test_an_unknown_position_has_no_risk_rather_than_a_guess(self) -> None:
+        # None keeps R undefined. A figure derived from the current stop would
+        # make a trade whose stop has moved to breakeven look infinitely good.
+        engine, _, _ = build()
+
+        assert engine.risk_of(self._anonymous("apex-not-ours")) is None

@@ -532,7 +532,11 @@ class EngineRunner:
                     # and the row had never had one written to it.
                     positions.add(
                         position_to_row(
-                            replace(position, strategy=self.engine.author_of(position)),
+                            replace(
+                                position,
+                                strategy=self.engine.author_of(position),
+                                initial_risk=self.engine.risk_of(position),
+                            ),
                             engine=self.name,
                         )
                     )
@@ -541,12 +545,16 @@ class EngineRunner:
                     # build, or by a cycle that saw the position before the
                     # submit that opened it was remembered.
                     existing.strategy = self.engine.author_of(position)
+                    risk = self.engine.risk_of(position)
+                    if existing.initial_risk is None and risk is not None:
+                        existing.initial_risk = risk.amount
                     existing.stop_loss = position.stop_loss
                     existing.take_profit = position.take_profit
                     existing.quantity = position.quantity
                     existing.save(
                         update_fields=[
                             "strategy",
+                            "initial_risk",
                             "stop_loss",
                             "take_profit",
                             "quantity",

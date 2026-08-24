@@ -36,6 +36,7 @@ from apex.application.reconciler import Reconciler, ReconciliationReport
 from apex.application.trade_manager import ActionKind, PositionAction, TradeManager
 from apex.domain.instrument import Instrument, InstrumentRegistry, default_registry
 from apex.domain.market import MarketView
+from apex.domain.money import Money
 from apex.domain.order import OrderRequest, Position, new_client_order_id
 from apex.domain.risk import RiskDecision, RiskManager, VetoReason
 from apex.domain.signal import Signal, sort_by_score
@@ -54,10 +55,30 @@ __all__ = ["CycleResult", "Engine", "EngineConfig"]
 
 log = get_logger(__name__)
 
-# How many submitted orders to remember an author for. One book holds a handful
+# How many submitted orders to remember the context of. One book holds a handful
 # of positions at a time, so this is generous by two orders of magnitude and
 # exists only so a process that runs for months cannot grow a map without end.
-_AUTHORSHIP_LIMIT = 256
+_SUBMISSION_LIMIT = 256
+
+
+@dataclass(frozen=True, slots=True)
+class Submission:
+    """What we know about an order that the venue will not report back.
+
+    A venue answers with a ticket, a size and a price. Which strategy asked for
+    the trade, and how much money the risk manager decided was at stake, exist
+    only here — and both are needed later: the first by a strategy that manages
+    its own exit, the second by every statistic quoted in R.
+
+    Attributes:
+        strategy: The strategy that proposed the order.
+        initial_risk: Money at risk to the stop at entry, in the account
+            currency, as the risk manager sized it. ``None`` when the decision
+            carried no figure, which keeps R undefined rather than invented.
+    """
+
+    strategy: str
+    initial_risk: Money | None = None
 
 
 @dataclass(frozen=True, slots=True)
@@ -167,13 +188,14 @@ class Engine:
         # Empty is safe: nothing is attributed and positions are managed exactly
         # as they were before.
         self.position_attribution: dict[str, str] = {}
-        # Who proposed each order this process has submitted, keyed by the
-        # client order id. MT5 echoes that id back in the position's comment,
-        # which makes it the one field on a venue position that leads back to a
-        # strategy — and therefore what seeds the map above. Our own records
-        # cannot seed it alone: nothing writes an author onto a position row
-        # until something has resolved one, and the broker never does.
-        self.order_authorship: dict[str, str] = {}
+        # What this process knows about each order it has submitted, keyed by
+        # the client order id. MT5 echoes that id back in the position's
+        # comment, which makes it the one field on a venue position that leads
+        # back to what we decided — and therefore what seeds the map above. Our
+        # own records cannot seed it alone: nothing writes an author or a risk
+        # figure onto a position row until something has resolved one, and the
+        # broker never does.
+        self.order_authorship: dict[str, Submission] = {}
         self.portfolio = Portfolio(
             broker=broker, rates=rates, account_currency=config.account_currency
         )
@@ -360,19 +382,21 @@ class Engine:
                     applied.append(action)
         return applied
 
-    def _remember_author(self, order: OrderRequest) -> None:
-        """Note which strategy proposed an order, by the id the venue echoes.
+    def _remember_author(self, order: OrderRequest, decision: RiskDecision) -> None:
+        """Note what we decided about an order, by the id the venue echoes.
 
         Bounded, because a long-lived process submits without limit and this is
         a convenience for positions currently held, not a history. The oldest
         entries go first; anything old enough to be dropped has either been
-        attributed on a position row already or belongs to an order that never
+        resolved onto a position row already or belongs to an order that never
         became a position.
         """
-        if not order.tag:
+        if not order.tag and decision.risk_amount is None:
             return
-        self.order_authorship[order.client_order_id] = order.tag
-        while len(self.order_authorship) > _AUTHORSHIP_LIMIT:
+        self.order_authorship[order.client_order_id] = Submission(
+            strategy=order.tag, initial_risk=decision.risk_amount
+        )
+        while len(self.order_authorship) > _SUBMISSION_LIMIT:
             self.order_authorship.pop(next(iter(self.order_authorship)))
 
     def author_of(self, position: Position) -> str:
@@ -383,13 +407,29 @@ class Engine:
         submitted. Empty when nothing knows, which leaves the position managed
         exactly as an unattributed one — held to its stop.
         """
+        remembered = self.order_authorship.get(position.client_order_id)
         return (
             position.strategy
             or self.position_attribution.get(
                 position.broker_position_id or position.position_id, ""
             )
-            or self.order_authorship.get(position.client_order_id, "")
+            or (remembered.strategy if remembered else "")
         )
+
+    def risk_of(self, position: Position) -> Money | None:
+        """What was at stake when this position was opened.
+
+        The broker reports a ticket and a price, never a risk figure, so a
+        position read back from MT5 arrives with none — and a trade without one
+        has no R multiple, which is the unit every statistic here is quoted in.
+        This recovers the number the risk manager actually sized the trade with,
+        rather than re-deriving it from the stop: a stop that has since moved
+        would make the same trade look better than it was.
+        """
+        if position.initial_risk is not None:
+            return position.initial_risk
+        remembered = self.order_authorship.get(position.client_order_id)
+        return remembered.initial_risk if remembered else None
 
     def _strategy_exit(self, position: Position, view: MarketView) -> str | None:
         """Ask the strategy that opened this position whether it still wants it.
@@ -536,7 +576,7 @@ class Engine:
                 continue
 
             order = self._build_order(signal, decision)
-            self._remember_author(order)
+            self._remember_author(order, decision)
             if not self.config.dry_run:
                 try:
                     await self.broker.submit(order)
