@@ -1,0 +1,18 @@
+
+  EUR_USD · 7000 H1 bars (stored) · smc
+  ────────────────────────────────────────────────────────────
+  3 trades over 385 days
+return -2.07%, max drawdown 2.51%
+net -2070.68800 USD, costs 0 USD
+win rate 0.0%
+expectancy -1.111R per trade
+  buy & hold  return -4.20%, max drawdown 16.13%, CAGR -3.98%, Calmar -0.25
+  strategy    Calmar -0.78
+  cycles run          6600
+  signals generated   3
+  3 trades were taken
+  ! only 3 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,48 @@
+{% load static %}<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>{{ title }} · Apex</title>
+  <link rel="stylesheet" href="{% static 'css/app.css' %}">
+  {% comment %}
+    Deferred, and everything below works without it. The dashboard gets opened
+    during an incident, sometimes on a phone on a bad connection: the server
+    renders the truth and the script only improves on it.
+  {% endcomment %}
+  <script src="{% static 'js/app.js' %}" defer></script>
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="{% url 'overview' %}">APEX</a>
+    {% if user.is_authenticated %}
+    <nav aria-label="Sections">
+      <a href="{% url 'overview' %}" {% if request.path == '/' %}aria-current="page"{% endif %}>Overview</a>
+      <a href="{% url 'positions' %}" {% if request.path == '/positions' %}aria-current="page"{% endif %}>Positions</a>
+      <a href="{% url 'trades' %}" {% if request.path == '/trades' %}aria-current="page"{% endif %}>Trades</a>
+      <a href="{% url 'signals' %}" {% if request.path == '/signals' %}aria-current="page"{% endif %}>Signals</a>
+      <a href="{% url 'equity' %}" {% if request.path == '/equity' %}aria-current="page"{% endif %}>Equity</a>
+      {% if user.can_operate %}<a href="{% url 'control' %}" {% if request.path == '/control' %}aria-current="page"{% endif %}>Control</a>{% endif %}
+      {% if user.is_staff %}<a href="/admin/">Admin</a>{% endif %}
+    </nav>
+    <span class="spacer"></span>
+    <span class="who">{{ user.display_name|default:user.email }}</span>
+    <button type="button" class="link" data-theme-toggle>Light</button>
+    <form method="post" action="{% url 'logout' %}" class="inline">
+      {% csrf_token %}
+      <button class="link" type="submit">Sign out</button>
+    </form>
+    {% endif %}
+  </header>
+
+  <main>
+    {% for message in messages %}
+    <p class="alert notice" role="status">{{ message }}</p>
+    {% endfor %}
+    {% block content %}{% endblock %}
+  </main>
+
+  <div class="toasts" role="status" aria-live="polite"></div>
+</body>
+</html>

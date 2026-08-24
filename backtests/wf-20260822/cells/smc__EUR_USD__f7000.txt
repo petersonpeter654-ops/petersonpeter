@@ -1,0 +1,19 @@
+
+  EUR_USD · 7000 H1 bars (stored) · smc
+  ────────────────────────────────────────────────────────────
+  3 trades over 358 days
+return -0.91%, max drawdown 1.74%
+net -913.93114 USD, costs 0 USD
+win rate 33.3%
+expectancy -0.222R per trade
+  buy & hold  return 8.33%, max drawdown 9.03%
+  ! buy & hold returned 8.33% against the strategy's -0.91% — this run did not beat owning the instrument
+  cycles run          6100
+  signals generated   3
+  3 trades were taken
+  ! only 3 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 358 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

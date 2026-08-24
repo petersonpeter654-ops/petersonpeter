@@ -1,0 +1,99 @@
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=trend_pullback symbol=SOL_USD ts=2026-08-23T18:45:46.152292Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 425, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 155, in evaluate
+    targets = tuple(
+        TakeProfit(
+    ...<4 lines>...
+        for multiple, fraction in params.targets
+    )
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 156, in <genexpr>
+    TakeProfit(
+    ~~~~~~~~~~^
+        price=view.instrument.round_price(price + risk * multiple * direction.sign),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        fraction=fraction,
+        ^^^^^^^^^^^^^^^^^^
+        label=f"{multiple}R",
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<string>", line 6, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 212, in __post_init__
+    raise DomainError(f"take-profit price must be positive, got {self.price}")
+apex.errors.DomainError: take-profit price must be positive, got -8.1576
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=trend_pullback symbol=SOL_USD ts=2026-08-23T18:45:46.229822Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 425, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 155, in evaluate
+    targets = tuple(
+        TakeProfit(
+    ...<4 lines>...
+        for multiple, fraction in params.targets
+    )
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 156, in <genexpr>
+    TakeProfit(
+    ~~~~~~~~~~^
+        price=view.instrument.round_price(price + risk * multiple * direction.sign),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        fraction=fraction,
+        ^^^^^^^^^^^^^^^^^^
+        label=f"{multiple}R",
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<string>", line 6, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 212, in __post_init__
+    raise DomainError(f"take-profit price must be positive, got {self.price}")
+apex.errors.DomainError: take-profit price must be positive, got -8.8895
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=trend_pullback symbol=SOL_USD ts=2026-08-23T18:45:46.235824Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 425, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 155, in evaluate
+    targets = tuple(
+        TakeProfit(
+    ...<4 lines>...
+        for multiple, fraction in params.targets
+    )
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 156, in <genexpr>
+    TakeProfit(
+    ~~~~~~~~~~^
+        price=view.instrument.round_price(price + risk * multiple * direction.sign),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        fraction=fraction,
+        ^^^^^^^^^^^^^^^^^^
+        label=f"{multiple}R",
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<string>", line 6, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 212, in __post_init__
+    raise DomainError(f"take-profit price must be positive, got {self.price}")
+apex.errors.DomainError: take-profit price must be positive, got -4.4389
+
+  SOL_USD · 4000 H1 bars (stored) · trend
+  ────────────────────────────────────────────────────────────
+  16 trades over 584 days
+return -56.09%, max drawdown 60.85%
+net -56088.66506 USD, costs 0 USD
+win rate 31.2%
+expectancy -0.845R per trade
+  buy & hold  return -43.96%, max drawdown 67.78%, CAGR -30.37%, Calmar -0.45
+  strategy    Calmar -0.66
+  ! buy & hold returned -43.96% against the strategy's -56.09% — this run did not beat owning the instrument
+  cycles run          3100
+  signals generated   69
+  16 trades were taken
+  refused by risk control:
+    duplicate_position           29
+    drawdown_limit               22
+    opposing_position            2
+  ! only 16 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! peak-to-trough drawdown reached 60.8%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

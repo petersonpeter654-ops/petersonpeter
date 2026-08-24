@@ -1,0 +1,21 @@
+
+  USD_JPY · 7000 H1 bars (stored) · smc
+  ────────────────────────────────────────────────────────────
+  3 trades over 356 days
+return -0.11%, max drawdown 2.37%
+net -110.275555906205823049686133 USD, costs 0E-30 USD
+win rate 33.3%
+expectancy -0.098R per trade
+  buy & hold  return 15.39%, max drawdown 15.94%
+  ! buy & hold returned 15.39% against the strategy's -0.11% — this run did not beat owning the instrument
+  cycles run          6100
+  signals generated   6
+  3 trades were taken
+  refused by risk control:
+    duplicate_position           3
+  ! only 3 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 356 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,187 @@
+# ═══════════════════════════════════════════════════════════════════════════
+# apex — configuration
+#
+# Structure lives here and is committed. Secrets do NOT: credentials come from
+# the environment (see .env.example). If you are about to type a password into
+# this file, stop — the schema has nowhere to put it, by design.
+#
+# Every key here is validated at startup by apex/config/schema.py. Unknown keys
+# are rejected rather than ignored, so a typo fails loudly instead of silently
+# leaving a default in force.
+# ═══════════════════════════════════════════════════════════════════════════
+
+environment: dev        # dev | staging | prod
+# paper — nothing leaves the process; the simulated broker fills stored bars.
+# demo  — the real adapter against the venue's practice environment.
+# live  — the same, with real money.
+#
+# No default. Which endpoint an adapter contacts follows from this line and
+# nothing else; there is no per-engine override, deliberately.
+mode: paper
+
+logging:
+  level: INFO
+  json_output: false    # true in containers, false at a terminal
+
+database:
+  pool_size: 10
+  max_overflow: 5
+  echo_sql: false
+
+web:
+  host: 127.0.0.1
+  port: 8080
+  cors_origins: []      # explicit origins only; '*' is rejected in production
+  registration_open: true
+  require_email_verification: false   # relax in dev; required in prod
+  access_token_ttl_minutes: 60
+  refresh_token_ttl_days: 30
+  login_max_attempts: 5
+  login_lockout_minutes: 15
+  control_actions_per_minute: 10
+
+# ═══════════════════════════════════════════════════════════════════════════
+# ENGINES
+#
+# All disabled until a strategy exists and has been validated on historical
+# data. An engine is enabled deliberately, never by default.
+# ═══════════════════════════════════════════════════════════════════════════
+engines:
+
+  # ── FOREX ──────────────────────────────────────────────────────────────
+  forex:
+    kind: forex
+    enabled: false
+    calendar: fx
+    loop_interval_seconds: 15
+    heartbeat_timeout_seconds: 90
+
+    broker:
+      kind: simulated       # -> oanda once credentials are in place
+      credentials_ref: OANDA_PRACTICE
+      request_timeout_seconds: 10
+      max_retries: 3
+      backoff_initial_seconds: 2
+      backoff_max_seconds: 64
+
+    instruments:
+      - EUR_USD
+      - GBP_USD
+      - USD_JPY
+      - XAU_USD
+
+    # Spread ceiling as a fraction of the intended stop distance. One number
+    # works across EURUSD, gold and index CFDs; an absolute pip cap does not.
+    max_spread_ratio: 0.25
+
+    risk:
+      risk_per_trade_pct: 0.5
+      max_risk_per_trade_pct: 1.0
+      max_concurrent_positions: 2
+      max_positions_per_instrument: 1
+      max_daily_drawdown_pct: 3.0
+      max_weekly_drawdown_pct: 6.0
+      max_total_exposure_pct: 2.0
+      correlation_threshold: 0.75
+      max_correlated_risk_pct: 1.0
+      consecutive_loss_trigger: 3
+      consecutive_loss_size_factor: 0.5
+      consecutive_loss_recovery_trades: 5
+      gap_policy: ignore          # FX gaps only over the weekend
+      min_reward_risk: 1.5
+
+    strategies: []
+
+  # ── STOCKS ─────────────────────────────────────────────────────────────
+  stocks:
+    kind: stocks
+    enabled: false
+    calendar: nyse
+    loop_interval_seconds: 30
+    heartbeat_timeout_seconds: 120
+
+    broker:
+      kind: simulated       # -> alpaca once credentials are in place
+      credentials_ref: ALPACA_PAPER
+
+    # Empty means the universe comes from the screener, which only the stocks
+    # engine is permitted to do.
+    instruments: []
+
+    max_spread_ratio: 0.20
+
+    risk:
+      risk_per_trade_pct: 0.5
+      max_risk_per_trade_pct: 1.0
+      max_concurrent_positions: 5
+      max_positions_per_instrument: 1
+      max_daily_drawdown_pct: 3.0
+      max_weekly_drawdown_pct: 6.0
+      max_total_exposure_pct: 4.0
+      correlation_threshold: 0.70
+      max_correlated_risk_pct: 1.5
+      max_sector_exposure_pct: 2.0    # five tech names are one bet
+      consecutive_loss_trigger: 3
+      consecutive_loss_size_factor: 0.5
+      consecutive_loss_recovery_trades: 5
+
+      # Equities gap through stops. Either price that risk or do not hold it.
+      gap_policy: widen_stop
+      gap_stop_multiplier: 1.5
+
+      # US margin account under $25k: 3 day trades per rolling 5 business days.
+      pdt_enabled: true
+      pdt_max_day_trades: 3
+
+      min_reward_risk: 1.5
+
+    strategies: []
+
+  # ── CRYPTO ─────────────────────────────────────────────────────────────
+  crypto:
+    kind: crypto
+    enabled: false
+    calendar: crypto
+    loop_interval_seconds: 15
+    heartbeat_timeout_seconds: 90
+
+    broker:
+      kind: simulated       # -> mt5 once a Windows host is available
+      credentials_ref: EXNESS_DEMO
+
+      # MT5 venues rename everything. The domain says BTC_USD; Exness says
+      # BTCUSD, or BTCUSDm, or BTCUSD.raw, depending on the account type — and
+      # the suffix selects a different contract with a different contract size.
+      #
+      # Left unset, the adapter infers the suffix from the symbols the terminal
+      # publishes and logs what it guessed. Pin it before trading:
+      #
+      # symbol_suffix: "m"
+      #
+      # And for anything no rule will produce:
+      #
+      # symbol_overrides:
+      #   BTC_USD: BTCUSD.pro
+
+    instruments:
+      - BTC_USD             # canonical; translated to the venue's spelling
+
+    max_spread_ratio: 0.30    # crypto spreads are wider; stops are wider too
+
+    risk:
+      risk_per_trade_pct: 0.25
+      max_risk_per_trade_pct: 0.5
+      max_concurrent_positions: 1
+      max_positions_per_instrument: 1
+      max_daily_drawdown_pct: 2.0
+      max_weekly_drawdown_pct: 5.0
+      max_total_exposure_pct: 1.0
+      correlation_threshold: 0.80
+      max_correlated_risk_pct: 0.5
+      consecutive_loss_trigger: 3
+      consecutive_loss_size_factor: 0.5
+      consecutive_loss_recovery_trades: 5
+      gap_policy: ignore        # trades continuously
+      min_reward_risk: 2.0
+
+    strategies: []

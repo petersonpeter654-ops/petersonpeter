@@ -1,0 +1,21 @@
+
+  BNB_USD · 9000 H1 bars (stored) · regime
+  ────────────────────────────────────────────────────────────
+  66 trades over 802 days
+return -18.14%, max drawdown 46.00%
+net -18139.3236 USD, costs 0 USD
+win rate 6.1%
+expectancy -0.023R per trade
+  buy & hold  return 19.18%, max drawdown 60.37%, CAGR 8.31%, Calmar 0.14
+  strategy    Calmar -0.19
+  ! buy & hold returned 19.18% against the strategy's -18.14% — this run did not beat owning the instrument
+  cycles run          8100
+  signals generated   3611
+  66 trades were taken
+  refused by risk control:
+    duplicate_position           3545
+  ! peak-to-trough drawdown reached 46.0%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

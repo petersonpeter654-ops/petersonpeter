@@ -1,0 +1,24 @@
+{% extends "web/base.html" %}
+{% block content %}
+<section class="card narrow">
+  <h2>Create an account</h2>
+  <div class="card-body">
+    {% for error in form.non_field_errors %}<p class="alert error">{{ error }}</p>{% endfor %}
+    {% for field in form %}
+      {% for error in field.errors %}<p class="alert error">{{ field.label }}: {{ error }}</p>{% endfor %}
+    {% endfor %}
+    <form method="post" action="{% url 'register' %}">
+      {% csrf_token %}
+      <label>Email<input type="email" name="email" autocomplete="username" required autofocus></label>
+      <label>Name<input type="text" name="display_name" autocomplete="name"></label>
+      <label>Password<input type="password" name="password" autocomplete="new-password" required></label>
+      <label>Confirm<input type="password" name="confirm" autocomplete="new-password" required></label>
+      <button type="submit" class="primary" style="width:100%">Create account</button>
+    </form>
+    <p class="note" style="margin-top:1rem">
+      The first account is an administrator. Every later one starts as a viewer
+      and has to be promoted deliberately.
+    </p>
+  </div>
+</section>
+{% endblock %}

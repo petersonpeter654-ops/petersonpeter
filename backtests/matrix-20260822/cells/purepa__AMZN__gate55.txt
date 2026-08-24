@@ -1,0 +1,166 @@
+2026-08-22 17:47:32 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:32 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:32 [info     ] signal_refused                 detail='score 54.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:33 [info     ] signal_refused                 detail='score 46.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:33 [info     ] signal_refused                 detail='score 51.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:33 [info     ] signal_refused                 detail='score 44.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:33 [info     ] signal_refused                 detail='score 48.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:33 [info     ] signal_refused                 detail='score 44.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:33 [info     ] signal_refused                 detail='score 53.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:34 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:34 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:34 [info     ] signal_refused                 detail='score 47.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:34 [info     ] signal_refused                 detail='score 47.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:34 [info     ] signal_refused                 detail='score 46.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:34 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:35 [info     ] signal_refused                 detail='score 49.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:35 [info     ] signal_refused                 detail='score 51.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:35 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:35 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:35 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:35 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:36 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:36 [info     ] signal_refused                 detail='score 44.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:36 [info     ] signal_refused                 detail='score 49.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:37 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:37 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:37 [info     ] signal_refused                 detail='score 51.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:37 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:37 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:38 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:38 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:38 [info     ] signal_refused                 detail='score 54.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:38 [info     ] signal_refused                 detail='score 45.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:38 [info     ] signal_refused                 detail='score 46.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:39 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:40 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:40 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:40 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:40 [info     ] signal_refused                 detail='score 49.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:41 [info     ] signal_refused                 detail='score 51.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:41 [info     ] signal_refused                 detail='score 51.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:41 [info     ] signal_refused                 detail='score 51.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:41 [info     ] signal_refused                 detail='score 49.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:41 [info     ] signal_refused                 detail='score 49.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:41 [info     ] signal_refused                 detail='score 50.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:41 [info     ] signal_refused                 detail='score 52.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:41 [info     ] signal_refused                 detail='score 52.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:42 [info     ] signal_refused                 detail='score 53.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:42 [info     ] signal_refused                 detail='score 43.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:42 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:42 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:42 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:42 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:42 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:42 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:43 [info     ] signal_refused                 detail='score 46.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:43 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:43 [info     ] signal_refused                 detail='score 51.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:43 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:43 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:43 [info     ] signal_refused                 detail='score 44.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:43 [info     ] signal_refused                 detail='score 44.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:43 [info     ] signal_refused                 detail='score 50.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:43 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:43 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:44 [info     ] signal_refused                 detail='score 54.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:44 [info     ] signal_refused                 detail='score 47.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:44 [info     ] signal_refused                 detail='score 44.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:44 [info     ] signal_refused                 detail='score 43.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:45 [info     ] signal_refused                 detail='score 49.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:46 [info     ] signal_refused                 detail='score 48.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:46 [info     ] signal_refused                 detail='score 47.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:47 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:48 [info     ] signal_refused                 detail='score 47.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:49 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:49 [info     ] signal_refused                 detail='score 46.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:50 [info     ] signal_refused                 detail='score 51.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:51 [info     ] signal_refused                 detail='score 52.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:51 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:51 [info     ] signal_refused                 detail='score 43.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:52 [info     ] signal_refused                 detail='score 47.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:52 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:52 [info     ] signal_refused                 detail='score 53.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:52 [info     ] signal_refused                 detail='score 50.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:53 [info     ] signal_refused                 detail='score 50.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:53 [info     ] signal_refused                 detail='score 54.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:53 [info     ] signal_refused                 detail='score 44.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:54 [info     ] signal_refused                 detail='score 53.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:54 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:55 [info     ] signal_refused                 detail='score 52.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:57 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:57 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:57 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:57 [info     ] signal_refused                 detail='score 44.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:57 [info     ] signal_refused                 detail='score 50.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:57 [info     ] signal_refused                 detail='score 51.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:58 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:58 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:58 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:58 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:59 [info     ] signal_refused                 detail='score 54.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:59 [info     ] signal_refused                 detail='score 49.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:47:59 [info     ] signal_refused                 detail='score 52.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:00 [info     ] signal_refused                 detail='score 52.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:00 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:01 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:01 [info     ] signal_refused                 detail='score 48.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:01 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:02 [info     ] signal_refused                 detail='score 52.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:02 [info     ] signal_refused                 detail='score 49.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:03 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:03 [info     ] signal_refused                 detail='score 51.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:03 [info     ] signal_refused                 detail='score 48.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:03 [info     ] signal_refused                 detail='score 48.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:06 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:07 [info     ] signal_refused                 detail='score 47.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:07 [info     ] signal_refused                 detail='score 52.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:07 [info     ] signal_refused                 detail='score 49.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:07 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:07 [info     ] signal_refused                 detail='score 46.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:08 [info     ] signal_refused                 detail='score 40.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:08 [info     ] signal_refused                 detail='score 44.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:09 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:09 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:10 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:10 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:10 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:10 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:10 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:13 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:14 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:14 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:14 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:14 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:14 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:14 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:14 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:14 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:14 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:15 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:15 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:15 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:16 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:16 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:16 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+2026-08-22 17:48:16 [info     ] signal_refused                 detail='equity is 15.4% below its peak of 115486.54 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AMZN
+
+  AMZN · 13411 H1 bars (stored) · purepa
+  ────────────────────────────────────────────────────────────
+  114 trades over 1915 days
+return -2.26%, max drawdown 15.37%
+net -2262.40 USD, costs 0 USD
+win rate 47.4%
+expectancy -0.009R per trade
+  cycles run          13111
+  signals generated   260
+  114 trades were taken
+  refused by risk control:
+    low_score                    95
+    duplicate_position           27
+    drawdown_limit               24
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=purepa symbol=AMZN gate=55

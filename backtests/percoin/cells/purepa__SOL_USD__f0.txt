@@ -1,0 +1,19 @@
+
+  SOL_USD · 6000 H1 bars (stored) · purepa
+  ────────────────────────────────────────────────────────────
+  95 trades over 234 days
+return -12.71%, max drawdown 19.03%
+net -12708.05393 USD, costs 0 USD
+win rate 33.7%
+expectancy -0.211R per trade
+  buy & hold  return -43.98%, max drawdown 64.29%
+  cycles run          5100
+  signals generated   104
+  95 trades were taken
+  refused by risk control:
+    duplicate_position           9
+  ! the run covers 234 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

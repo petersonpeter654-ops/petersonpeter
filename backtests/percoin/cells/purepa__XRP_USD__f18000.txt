@@ -1,0 +1,20 @@
+
+  XRP_USD · 6000 H1 bars (stored) · purepa
+  ────────────────────────────────────────────────────────────
+  109 trades over 212 days
+return -14.33%, max drawdown 16.67%
+net -14328.44790 USD, costs 0 USD
+win rate 34.9%
+expectancy -0.136R per trade
+  buy & hold  return -3.96%, max drawdown 41.16%
+  ! buy & hold returned -3.96% against the strategy's -14.33% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   129
+  109 trades were taken
+  refused by risk control:
+    duplicate_position           20
+  ! the run covers 212 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

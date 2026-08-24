@@ -1,0 +1,21 @@
+2026-08-22 17:37:05 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=smc_reversal symbol=ETH_USD
+2026-08-22 17:37:38 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=smc_reversal symbol=ETH_USD
+
+  ETH_USD · 32000 H1 bars (stored) · smc
+  ────────────────────────────────────────────────────────────
+  12 trades over 1320 days
+return -7.10%, max drawdown 7.97%
+net -7098.770538 USD, costs 0 USD
+win rate 16.7%
+expectancy -0.545R per trade
+  cycles run          31700
+  signals generated   14
+  12 trades were taken
+  refused by risk control:
+    duplicate_position           2
+  ! only 12 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=smc symbol=ETH_USD gate=0

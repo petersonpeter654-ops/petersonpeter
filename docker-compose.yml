@@ -1,0 +1,69 @@
+# Local infrastructure. The application itself runs on the host during
+# development; this file provides only what it cannot sensibly run in-process.
+#
+#   docker compose up -d
+#   export APEX_DATABASE_URL=postgresql+asyncpg://apex:apex@localhost:5432/apex
+#   uv run alembic upgrade head
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: apex-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: apex
+      POSTGRES_PASSWORD: apex
+      POSTGRES_DB: apex
+      # Deterministic ordering and timestamps regardless of the host's locale.
+      # A database that sorts differently on a developer's machine than in
+      # production produces reports that disagree for no visible reason.
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=C"
+      TZ: UTC
+      PGTZ: UTC
+    ports:
+      # Bound to localhost only. Exposing 0.0.0.0 puts a database holding live
+      # trading history on the local network with a development password.
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - apex-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U apex -d apex"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+      start_period: 10s
+    command:
+      # The bars table is the only large one and it is written in batches, so
+      # throughput matters more than a small shared_buffers default.
+      - postgres
+      - -c
+      - shared_buffers=256MB
+      - -c
+      - max_connections=50
+      - -c
+      - timezone=UTC
+
+  postgres-test:
+    image: postgres:17-alpine
+    container_name: apex-postgres-test
+    profiles: ["test"]
+    environment:
+      POSTGRES_USER: apex
+      POSTGRES_PASSWORD: apex
+      POSTGRES_DB: apex_test
+      TZ: UTC
+    ports:
+      - "127.0.0.1:5433:5432"
+    # No volume. The test database is disposable by design, and a persistent
+    # one accumulates state that makes a failing test pass on the second run.
+    tmpfs:
+      - /var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U apex -d apex_test"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  apex-postgres-data:
+    name: apex-postgres-data

@@ -1,0 +1,21 @@
+
+  AAPL · 6479 H1 bars (stored) · smc2
+  ────────────────────────────────────────────────────────────
+  50 trades over 883 days
+return -14.86%, max drawdown 15.16%
+net -14863.31 USD, costs 0 USD
+win rate 20.0%
+expectancy -0.431R per trade
+  buy & hold  return 152.01%, max drawdown 32.62%, CAGR 46.53%, Calmar 1.43
+  strategy    Calmar -0.42
+  ! buy & hold returned 152.01% against the strategy's -14.86% — this run did not beat owning the instrument
+  cycles run          6079
+  signals generated   124
+  50 trades were taken
+  refused by risk control:
+    drawdown_limit               40
+    duplicate_position           34
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

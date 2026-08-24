@@ -1,0 +1,23 @@
+
+  BTC_USD · 32000 H1 bars (stored) · regime
+  ────────────────────────────────────────────────────────────
+  5 trades over 1295 days
+return 31.80%, max drawdown 32.15%
+net 31795.4622150 USD, costs 0 USD
+win rate 20.0%
+expectancy 6.312R per trade
+  buy & hold  return 281.81%, max drawdown 53.83%, CAGR 45.88%, Calmar 0.85
+  strategy    Calmar 0.25
+  ! buy & hold returned 281.81% against the strategy's 31.80% — this run did not beat owning the instrument
+  cycles run          31100
+  signals generated   16791
+  5 trades were taken
+  refused by risk control:
+    duplicate_position           14275
+    drawdown_limit               2511
+  ! only 5 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! peak-to-trough drawdown reached 32.1%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

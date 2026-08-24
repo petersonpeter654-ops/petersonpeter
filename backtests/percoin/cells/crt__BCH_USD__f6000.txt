@@ -1,0 +1,22 @@
+
+  BCH_USD · 6000 H1 bars (stored) · crt
+  ────────────────────────────────────────────────────────────
+  74 trades over 230 days
+return -3.71%, max drawdown 13.36%
+net -3712.6693 USD, costs 0 USD
+win rate 39.2%
+expectancy -0.131R per trade
+  buy & hold  return 72.20%, max drawdown 38.35%
+  ! buy & hold returned 72.20% against the strategy's -3.71% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   208
+  74 trades were taken
+  refused by risk control:
+    poor_reward_risk             80
+    duplicate_position           44
+    opposing_position            10
+  ! the run covers 230 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

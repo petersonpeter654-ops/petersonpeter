@@ -1,0 +1,23 @@
+
+  BTC_USD · 6000 H1 bars (stored) · regime+trend
+  ────────────────────────────────────────────────────────────
+  23 trades over 212 days
+return 66.50%, max drawdown 16.29%
+net 66503.2947506 USD, costs 0 USD
+win rate 39.1%
+expectancy 0.590R per trade
+  buy & hold  return 78.95%, max drawdown 26.63%
+  ! buy & hold returned 78.95% against the strategy's 66.50% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   3080
+  23 trades were taken
+  refused by risk control:
+    duplicate_position           2860
+    low_score                    164
+    opposing_position            32
+  ! only 23 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 212 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

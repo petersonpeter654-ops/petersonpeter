@@ -1,0 +1,21 @@
+
+  USD_JPY · 32000 H1 bars (stored) · breakout
+  ────────────────────────────────────────────────────────────
+  18 trades over 1857 days
+return -15.54%, max drawdown 15.90%
+net -15539.55031510390355349305910 USD, costs 0E-30 USD
+win rate 27.8%
+expectancy -0.746R per trade
+  cycles run          31700
+  signals generated   834
+  18 trades were taken
+  refused by risk control:
+    drawdown_limit               759
+    low_score                    51
+    duplicate_position           6
+  ! only 18 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=breakout symbol=USD_JPY spread=15.0

@@ -1,0 +1,223 @@
+#!/usr/bin/env bash
+# ═══════════════════════════════════════════════════════════════════════════
+# apex-up — bring the whole system up with one command.
+#
+#   ./apex-up              start everything, then hold and stream the trader
+#   ./apex-up --detach     start everything and return to the shell
+#   ./apex-up --status     report what is running, change nothing
+#   ./apex-up --stop       stop the trader and the dashboard
+#   ./apex-up --no-trade   terminal, bridge and dashboard only, no trading
+#
+# Every step is idempotent: a piece already up is left alone rather than
+# started twice. Two MT5 terminals on one prefix corrupt each other's state,
+# and two traders on one account both act on the same signal.
+#
+# Order matters. The terminal must be logged in before the bridge can serve a
+# useful client, the bridge must answer before the adapter can connect, and
+# the smoke test must pass before a loop is allowed to place orders.
+# ═══════════════════════════════════════════════════════════════════════════
+set -uo pipefail
+
+readonly HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+readonly CONFIG="${APEX_UP_CONFIG:-config/exness-demo.yaml}"
+readonly PREFIX="${APEX_UP_WINEPREFIX:-$HOME/.wine3}"
+readonly BRIDGE_PORT="${APEX_UP_BRIDGE_PORT:-18814}"
+readonly WORKER="${APEX_UP_WORKER:-exness-demo-1}"
+# The demo account keeps its own ledger. The equity history in ./apex.db belongs
+# to a simulated $100,000 book, and the drawdown breaker measures against the
+# peak it finds there: a $10,000 account reading that peak is 90% down before it
+# starts, and every entry is refused for a drawdown that never happened.
+readonly DB_FILE="${APEX_UP_DB_FILE:-apex-exness.db}"
+readonly RUN_DIR="$HERE/run"
+readonly TERMINAL='C:\Program Files\MetaTrader 5\terminal64.exe'
+readonly WINPYTHON='C:\users\peterson\AppData\Local\Programs\Python\Python310\python.exe'
+
+mkdir -p "$RUN_DIR"
+cd "$HERE" || exit 1
+
+# cron gives a minimal environment: no ~/.local/bin, no DISPLAY, no HOME on some
+# setups. Wine needs the display and uv lives in ~/.local/bin, so resolve both
+# here rather than discovering it as a launch that half-works at 3am.
+export HOME="${HOME:-/home/peterson}"
+export PATH="$HOME/.local/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+export DISPLAY="${DISPLAY:-:0}"
+command -v uv >/dev/null || { echo "uv not on PATH" >&2; exit 1; }
+
+# One bring-up at a time. A full start takes a minute or more — terminal login,
+# then the smoke test — and the watchdog checks every 30s, so without this a slow
+# start stacks a second and a third on top of itself, each racing the same Wine
+# prefix. Flock the script's own inode: stable, atomic, and no lock file to leak.
+# --status and --stop are read-mostly and must work while a start is in flight,
+# so they are not gated.
+case "${1:-}" in
+  --status|--stop) ;;
+  *)
+    exec 8<"${BASH_SOURCE[0]}"
+    if ! flock -n 8; then
+      echo "another apex-up is already bringing the stack up — leaving it to finish"
+      exit 0
+    fi
+    ;;
+esac
+
+say()  { printf '\033[1m==>\033[0m %s\n' "$*"; }
+ok()   { printf '    \033[32mok\033[0m   %s\n' "$*"; }
+warn() { printf '    \033[33mnote\033[0m %s\n' "$*"; }
+die()  { printf '    \033[31mfail\033[0m %s\n' "$*" >&2; exit 1; }
+
+listening() { ss -ltn "sport = :$1" 2>/dev/null | grep -q LISTEN; }
+alive()     { local f="$RUN_DIR/$1.pid"; [[ -f $f ]] && kill -0 "$(cat "$f")" 2>/dev/null; }
+
+# ── Environment ────────────────────────────────────────────────────────────
+# Credentials live in .env and are never echoed. APEX_MODE is dropped
+# deliberately: it is set to `paper` there for the default config, and left in
+# place it silently overrides `mode: demo` — the trader would then run without
+# ever contacting Exness, which looks identical in the logs until you notice
+# no orders exist.
+load_env() {
+  [[ -f .env ]] || die ".env not found in $HERE"
+  set -a; . ./.env; set +a
+  unset APEX_MODE
+  : "${APEX_EXNESS_DEMO_PASSWORD:?is empty in .env — the trading password, not the investor one}"
+  # The configured database must actually be reachable. Postgres is optional
+  # here; falling back to the SQLite file keeps a first run from needing a
+  # container, and an unreachable URL is reported rather than retried forever.
+  if [[ ${APEX_DATABASE_URL:-} == postgresql* ]] && ! listening 5432; then
+    warn "Postgres is not listening on 5432 — using $DB_FILE instead"
+    export APEX_DATABASE_URL="sqlite+aiosqlite:///./$DB_FILE"
+  fi
+  # A schema has to exist before anything asks it a question. Creating it only
+  # when the file is absent keeps this from running migrations on every start.
+  if [[ ${APEX_DATABASE_URL} == sqlite* && ! -f $DB_FILE ]]; then
+    say "creating the schema in $DB_FILE"
+    uv run apex init-db >/dev/null || die "init-db failed"
+  fi
+}
+
+# ── Pieces ─────────────────────────────────────────────────────────────────
+start_terminal() {
+  if pgrep -f 'terminal64.exe' >/dev/null; then ok "MT5 terminal already running"; return; fi
+  say "starting the MT5 terminal under Wine ($PREFIX)"
+  WINEPREFIX="$PREFIX" DISPLAY="${DISPLAY:-:0}" \
+    nohup wine "$TERMINAL" /portable > "$RUN_DIR/terminal.log" 2>&1 8<&- &
+  echo $! > "$RUN_DIR/terminal.pid"
+  # The terminal must reach "authorized" before the bridge is worth starting.
+  for _ in $(seq 1 40); do
+    sleep 2
+    grep -aq 'authorized on' "$PREFIX/drive_c/Program Files/MetaTrader 5/logs/$(date +%Y%m%d).log" 2>/dev/null \
+      && { ok "terminal authorized"; return; }
+  done
+  warn "terminal started but no 'authorized' line yet — check $RUN_DIR/terminal.log"
+}
+
+start_bridge() {
+  if listening "$BRIDGE_PORT"; then ok "bridge already listening on $BRIDGE_PORT"; return; fi
+  say "starting the mt5linux bridge on $BRIDGE_PORT"
+  WINEPREFIX="$PREFIX" DISPLAY="${DISPLAY:-:0}" \
+    nohup wine "$WINPYTHON" -m mt5linux -p "$BRIDGE_PORT" > "$RUN_DIR/bridge.log" 2>&1 8<&- &
+  echo $! > "$RUN_DIR/bridge.pid"
+  for _ in $(seq 1 30); do
+    sleep 1
+    listening "$BRIDGE_PORT" && { ok "bridge listening on $BRIDGE_PORT"; return; }
+  done
+  die "bridge never listened on $BRIDGE_PORT — see $RUN_DIR/bridge.log"
+}
+
+verify() {
+  say "checking the wiring"
+  uv run apex --config "$CONFIG" check || die "check failed — nothing was started"
+  # The bridge serves one shared MT5 session to every client, and a client that
+  # disconnects tears it down for whoever else is holding it. The smoke test is
+  # read-only but it is still a client: run it against a live trader and that
+  # trader starts reading "no account information" and halts on the fifth cycle.
+  # Nothing here needs proving when a trader is already up and cycling.
+  if alive trader || pgrep -f "apex --config .* trade" >/dev/null; then
+    warn "a trader is already running — skipping the smoke test (it would drop the shared MT5 session)"
+    return
+  fi
+  say "smoke-testing the venue (read-only)"
+  uv run apex --config "$CONFIG" smoke-test || die "smoke test failed — the trader was not started"
+}
+
+start_web() {
+  if alive web; then ok "dashboard already running (pid $(cat "$RUN_DIR/web.pid"))"; return; fi
+  if pgrep -f "apex --config .* web" >/dev/null; then
+    ok "dashboard already running (started outside this script)"
+    return
+  fi
+  say "starting the dashboard"
+  nohup uv run apex --config "$CONFIG" web > "$RUN_DIR/web.log" 2>&1 8<&- &
+  echo $! > "$RUN_DIR/web.pid"
+  sleep 4
+  ok "dashboard on http://127.0.0.1:8080"
+  # The dashboard reads the same ledger the trader writes, and this one is the
+  # demo account's own. Its account table starts empty, so the first
+  # registration becomes the administrator — as it would on a fresh deployment.
+  local users
+  users=$(sqlite3 "$DB_FILE" "select count(*) from users;" 2>/dev/null || echo "?")
+  [[ $users == 0 ]] && warn "no dashboard account in $DB_FILE yet — register at /register; the first one is admin"
+  return 0
+}
+
+start_trader() {
+  if alive trader; then ok "trader already running (pid $(cat "$RUN_DIR/trader.pid"))"; return; fi
+  # A pidfile only knows about traders this script started. One launched by
+  # hand is invisible to it, and two loops on one account both act on the same
+  # signal — so the process table is checked as well before starting another.
+  if pgrep -f "apex --config .* trade" >/dev/null; then
+    warn "a trader is already running that this script did not start:"
+    pgrep -af "apex --config .* trade" | sed 's/^/         /'
+    warn "stop it first, or it and a new one would both trade this account"
+    return
+  fi
+  say "starting the trader loop"
+  nohup uv run apex --config "$CONFIG" trade --cycles 0 --worker "$WORKER" \
+    > "$RUN_DIR/trader.log" 2>&1 8<&- &
+  echo $! > "$RUN_DIR/trader.pid"
+  sleep 4
+  alive trader || die "trader exited immediately — see $RUN_DIR/trader.log"
+  ok "trader running as $WORKER"
+}
+
+stop_all() {
+  for piece in trader web; do
+    if alive "$piece"; then
+      kill "$(cat "$RUN_DIR/$piece.pid")" && ok "stopped $piece"
+    else
+      ok "$piece not running"
+    fi
+    rm -f "$RUN_DIR/$piece.pid"
+  done
+  warn "the terminal and bridge were left up — they are shared, and restarting them is slow"
+}
+
+status() {
+  pgrep -f 'terminal64.exe' >/dev/null && ok "MT5 terminal running" || warn "MT5 terminal down"
+  listening "$BRIDGE_PORT" && ok "bridge listening on $BRIDGE_PORT" || warn "bridge down"
+  alive trader && ok "trader running (pid $(cat "$RUN_DIR/trader.pid"))" || warn "trader down"
+  alive web && ok "dashboard running (pid $(cat "$RUN_DIR/web.pid"))" || warn "dashboard down"
+}
+
+# ── Entry point ────────────────────────────────────────────────────────────
+case "${1:-}" in
+  --status) load_env; status; exit 0 ;;
+  --stop)   stop_all; exit 0 ;;
+esac
+
+load_env
+start_terminal
+start_bridge
+verify
+start_web
+[[ ${1:-} == --no-trade ]] || start_trader
+
+echo
+status
+echo
+say "logs in $RUN_DIR/ — trader.log, web.log, bridge.log, terminal.log"
+say "stop with ./apex-up --stop"
+
+if [[ ${1:-} == --detach || ${1:-} == --no-trade ]]; then exit 0; fi
+echo
+say "streaming the trader (Ctrl-C detaches; it keeps running)"
+tail -f "$RUN_DIR/trader.log"

@@ -1,0 +1,61 @@
+{% extends "web/base.html" %}
+{% block content %}
+<div class="page-head">
+  <h1>Closed trades</h1>
+  <label class="visually-hidden" for="filter">Filter trades</label>
+  <input id="filter" type="text" placeholder="Filter…" data-filter="#trades" style="max-width:14rem">
+</div>
+
+<div class="grid">
+  {% for currency, amount in totals %}
+  <div class="card stat">
+    <span class="label">Realised · {{ currency }}</span>
+    <span class="value {% if amount > 0 %}ok{% elif amount < 0 %}bad{% endif %}">{{ amount }}</span>
+    <span class="meta">net of commission and financing</span>
+  </div>
+  {% empty %}
+  <div class="card stat">
+    <span class="label">Realised</span>
+    <span class="value muted">—</span>
+    <span class="meta">nothing has closed yet</span>
+  </div>
+  {% endfor %}
+</div>
+
+<p class="note">
+  Reported per currency and never summed: adding a JPY result to a USD one gives
+  a figure that is wrong in both.
+</p>
+
+<section class="card">
+  <div class="table-wrap">
+    <table id="trades" data-sortable>
+      <thead>
+        <tr>
+          <th>Closed</th><th>Engine</th><th>Symbol</th><th>Side</th>
+          <th class="num">Entry</th><th class="num">Exit</th>
+          <th class="num">Net</th><th class="num">R</th><th>Reason</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for trade in trades %}
+        <tr>
+          <td data-value="{{ trade.closed_at|date:'c' }}"><span data-ago="{{ trade.closed_at|date:'c' }}"></span></td>
+          <td>{{ trade.engine }}</td>
+          <td class="mono">{{ trade.symbol }}</td>
+          <td class="{{ trade.direction.value }}">{{ trade.direction.value }}</td>
+          <td class="num" data-value="{{ trade.entry_price }}">{{ trade.entry_price }}</td>
+          <td class="num" data-value="{{ trade.exit_price }}">{{ trade.exit_price }}</td>
+          <td class="num {% if trade.net_pnl > 0 %}win{% elif trade.net_pnl < 0 %}loss{% endif %}"
+              data-value="{{ trade.net_pnl }}">{{ trade.net_pnl }}</td>
+          <td class="num" data-value="{{ trade.r_multiple|default:'0' }}">{{ trade.r_multiple|floatformat:2|default:"—" }}</td>
+          <td><span class="pill">{{ trade.exit_reason.value }}</span></td>
+        </tr>
+        {% empty %}
+        <tr><td colspan="9" class="empty">No trade has closed yet.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}

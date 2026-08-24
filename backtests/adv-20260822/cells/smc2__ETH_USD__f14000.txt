@@ -1,0 +1,20 @@
+
+  ETH_USD · 7000 H1 bars (stored) · smc2
+  ────────────────────────────────────────────────────────────
+  64 trades over 275 days
+return 1.38%, max drawdown 11.44%
+net 1375.050279 USD, costs 0 USD
+win rate 45.3%
+expectancy -0.049R per trade
+  buy & hold  return -9.53%, max drawdown 45.17%
+  cycles run          6600
+  signals generated   93
+  64 trades were taken
+  refused by risk control:
+    duplicate_position           28
+    opposing_position            1
+  ! the run covers 275 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

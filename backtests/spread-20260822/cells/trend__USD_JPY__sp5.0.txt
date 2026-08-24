@@ -1,0 +1,20 @@
+
+  USD_JPY · 32000 H1 bars (stored) · trend
+  ────────────────────────────────────────────────────────────
+  45 trades over 1857 days
+return -4.20%, max drawdown 7.40%
+net -4196.090946410807000684271866 USD, costs 0E-30 USD
+win rate 44.4%
+expectancy -0.076R per trade
+  cycles run          31700
+  signals generated   579
+  45 trades were taken
+  refused by risk control:
+    low_score                    374
+    duplicate_position           158
+    opposing_position            2
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=trend symbol=USD_JPY spread=5.0

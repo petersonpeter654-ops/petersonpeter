@@ -1,0 +1,20 @@
+
+  XRP_USD · 9000 H1 bars (stored) · reversion
+  ────────────────────────────────────────────────────────────
+  6 trades over 376 days
+return -8.35%, max drawdown 8.45%
+net -8354.11720 USD, costs 0 USD
+win rate 0.0%
+expectancy -1.008R per trade
+  buy & hold  return -34.10%, max drawdown 73.01%, CAGR -33.29%, Calmar -0.46
+  strategy    Calmar -0.96
+  cycles run          8100
+  signals generated   9
+  6 trades were taken
+  refused by risk control:
+    duplicate_position           3
+  ! only 6 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

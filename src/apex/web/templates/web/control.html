@@ -1,0 +1,97 @@
+{% extends "web/base.html" %}
+{% block content %}
+<div class="page-head">
+  <h1>Control</h1>
+  <span class="muted">operator</span>
+</div>
+
+<p class="note">
+  Nothing here reaches a broker directly. Each action is queued and picked up by
+  the trader on its next cycle, and expires after ten minutes if it is not — a
+  "flatten" that surfaces an hour late acts on a market you were not looking at.
+</p>
+
+<section class="card">
+  <h2>Engines</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Engine</th><th>Status</th><th>Actions</th></tr></thead>
+      <tbody>
+        {% for engine in engines %}
+        <tr>
+          <td>{{ engine.engine }}</td>
+          <td><span class="pill {{ engine.status.value }}">{{ engine.status.value }}</span></td>
+          <td>
+            <div class="actions">
+              {% for action in actions %}
+              <form method="post" action="{% url 'engine-action' engine.engine action %}" class="inline">
+                {% csrf_token %}
+                <button type="submit">{{ action }}</button>
+              </form>
+              {% endfor %}
+            </div>
+          </td>
+        </tr>
+        {% empty %}
+        <tr><td colspan="3" class="empty">No engine has reported yet.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div class="card-body">
+    <p class="note">
+      Pausing is not stopping. A paused engine keeps managing its open positions
+      and only stops opening new ones; stopping one that holds positions leaves
+      them unmanaged.
+    </p>
+  </div>
+</section>
+
+<section class="card danger">
+  <h2>Close everything</h2>
+  <div class="card-body">
+    {% for error in flatten.non_field_errors %}<p class="alert error">{{ error }}</p>{% endfor %}
+    {% for error in flatten.confirm.errors %}<p class="alert error">{{ error }}</p>{% endfor %}
+    <p class="note">
+      A dialog is dismissed by reflex; typing a word is not. This is the one
+      control that cannot be undone by clicking it again.
+    </p>
+    <form method="post" action="{% url 'flatten' %}" data-confirm-word="FLATTEN">
+      {% csrf_token %}
+      <div class="field-row">
+        <label>Engine <span class="muted">(blank for all)</span>
+          <input type="text" name="engine" placeholder="forex">
+        </label>
+        <label>Type FLATTEN to confirm
+          <input type="text" name="confirm" autocomplete="off" required data-confirm-input>
+        </label>
+        <button type="submit" class="danger">Close every position</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Recent commands</h2>
+  <div class="table-wrap">
+    <table data-sortable>
+      <thead>
+        <tr><th>Requested</th><th>Kind</th><th>Engine</th><th>Status</th><th>Error</th></tr>
+      </thead>
+      <tbody>
+        {% for command in history %}
+        <tr>
+          <td data-value="{{ command.created_at|date:'c' }}"><span data-ago="{{ command.created_at|date:'c' }}"></span></td>
+          <td>{{ command.kind.value }}</td>
+          <td>{{ command.engine|default:"—" }}</td>
+          <td><span class="pill {{ command.status.value }}">{{ command.status.value }}</span></td>
+          <td class="wrap muted">{{ command.error }}</td>
+        </tr>
+        {% empty %}
+        <tr><td colspan="5" class="empty">Nothing has been queued yet.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}

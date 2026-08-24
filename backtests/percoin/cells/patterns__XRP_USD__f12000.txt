@@ -1,0 +1,23 @@
+
+  XRP_USD · 6000 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  13 trades over 212 days
+return -0.79%, max drawdown 13.61%
+net -794.46940 USD, costs 0 USD
+win rate 46.2%
+expectancy 0.284R per trade
+  buy & hold  return 357.81%, max drawdown 40.75%
+  ! buy & hold returned 357.81% against the strategy's -0.79% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   170
+  13 trades were taken
+  refused by risk control:
+    poor_reward_risk             126
+    duplicate_position           29
+    opposing_position            2
+  ! only 13 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 212 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

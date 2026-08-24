@@ -1,0 +1,24 @@
+
+  BCH_USD · 6000 H1 bars (stored) · purepa2
+  ────────────────────────────────────────────────────────────
+  142 trades over 212 days
+return -60.18%, max drawdown 60.47%
+net -60184.2766 USD, costs 0 USD
+win rate 33.1%
+expectancy -0.237R per trade
+  buy & hold  return 54.45%, max drawdown 50.97%
+  ! buy & hold returned 54.45% against the strategy's -60.18% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   558
+  142 trades were taken
+  refused by risk control:
+    drawdown_limit               186
+    duplicate_position           102
+    poor_reward_risk             68
+    opposing_position            60
+  ! the run covers 212 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 60.5%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

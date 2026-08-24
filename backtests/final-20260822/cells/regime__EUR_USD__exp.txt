@@ -1,0 +1,20 @@
+
+  EUR_USD · 32000 H1 bars (stored) · regime
+  ────────────────────────────────────────────────────────────
+  26 trades over 1822 days
+return 2.08%, max drawdown 6.55%
+net 2080.11956 USD, costs 0 USD
+win rate 3.8%
+expectancy -0.127R per trade
+  buy & hold  return -2.41%, max drawdown 22.68%, CAGR -0.49%, Calmar -0.02
+  strategy    Calmar 0.06
+  cycles run          31100
+  signals generated   14787
+  26 trades were taken
+  refused by risk control:
+    duplicate_position           14761
+  ! only 26 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

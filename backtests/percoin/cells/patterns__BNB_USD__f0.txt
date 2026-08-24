@@ -1,0 +1,21 @@
+
+  BNB_USD · 6000 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  5 trades over 234 days
+return 2.22%, max drawdown 2.91%
+net 2217.4560 USD, costs 0 USD
+win rate 60.0%
+expectancy 0.611R per trade
+  buy & hold  return -30.60%, max drawdown 45.82%
+  cycles run          5100
+  signals generated   146
+  5 trades were taken
+  refused by risk control:
+    poor_reward_risk             124
+    duplicate_position           17
+  ! only 5 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 234 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

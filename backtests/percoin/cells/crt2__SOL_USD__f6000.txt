@@ -1,0 +1,22 @@
+
+  SOL_USD · 6000 H1 bars (stored) · crt2
+  ────────────────────────────────────────────────────────────
+  142 trades over 642 days
+return -52.48%, max drawdown 57.84%
+net -52481.49530 USD, costs 0 USD
+win rate 37.3%
+expectancy -0.209R per trade
+  buy & hold  return 64.28%, max drawdown 46.32%, CAGR 32.61%, Calmar 0.70
+  strategy    Calmar -0.60
+  ! buy & hold returned 64.28% against the strategy's -52.48% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   171
+  142 trades were taken
+  refused by risk control:
+    duplicate_position           22
+    opposing_position            7
+  ! peak-to-trough drawdown reached 57.8%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

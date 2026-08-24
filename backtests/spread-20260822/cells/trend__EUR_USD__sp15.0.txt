@@ -1,0 +1,21 @@
+
+  EUR_USD · 32000 H1 bars (stored) · trend
+  ────────────────────────────────────────────────────────────
+  21 trades over 1857 days
+return -15.42%, max drawdown 15.56%
+net -15418.94640 USD, costs 0 USD
+win rate 23.8%
+expectancy -0.646R per trade
+  cycles run          31700
+  signals generated   644
+  21 trades were taken
+  refused by risk control:
+    drawdown_limit               377
+    low_score                    192
+    duplicate_position           54
+  ! only 21 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=trend symbol=EUR_USD spread=15.0

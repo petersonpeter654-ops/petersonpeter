@@ -1,0 +1,20 @@
+
+  GBP_USD · 32000 H1 bars (stored) · regime
+  ────────────────────────────────────────────────────────────
+  18 trades over 1819 days
+return 4.30%, max drawdown 6.05%
+net 4304.27115 USD, costs 0 USD
+win rate 5.6%
+expectancy -0.149R per trade
+  buy & hold  return 3.03%, max drawdown 26.91%, CAGR 0.60%, Calmar 0.02
+  strategy    Calmar 0.14
+  cycles run          31100
+  signals generated   15378
+  18 trades were taken
+  refused by risk control:
+    duplicate_position           15360
+  ! only 18 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

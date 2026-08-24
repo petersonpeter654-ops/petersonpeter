@@ -1,0 +1,24 @@
+
+  ETH_USD · 7000 H1 bars (stored) · crt
+  ────────────────────────────────────────────────────────────
+  20 trades over 254 days
+return -15.17%, max drawdown 15.47%
+net -15174.130108 USD, costs 0 USD
+win rate 10.0%
+expectancy -0.770R per trade
+  buy & hold  return 19.29%, max drawdown 59.64%
+  ! buy & hold returned 19.29% against the strategy's -15.17% — this run did not beat owning the instrument
+  cycles run          6100
+  signals generated   230
+  20 trades were taken
+  refused by risk control:
+    drawdown_limit               190
+    poor_reward_risk             15
+    duplicate_position           4
+    opposing_position            1
+  ! only 20 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 254 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

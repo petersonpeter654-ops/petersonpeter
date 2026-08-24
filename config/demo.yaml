@@ -1,0 +1,88 @@
+# ═══════════════════════════════════════════════════════════════════════════
+# apex — a working demo configuration.
+#
+# One engine, enabled, in paper mode against the simulated broker. Enough to
+# start the trader and watch the dashboard update, with no credentials and no
+# risk of reaching a real venue.
+#
+# config/config.yaml is the real template: every engine there is disabled and
+# every strategy list empty, which is the correct default for a system that can
+# place live orders. This file is the opposite — deliberately runnable.
+# ═══════════════════════════════════════════════════════════════════════════
+
+environment: dev
+mode: paper             # the factory substitutes the simulated broker regardless
+
+logging:
+  level: INFO
+  json_output: false
+
+database:
+  pool_size: 5
+  max_overflow: 2
+  echo_sql: false
+
+web:
+  host: 127.0.0.1
+  port: 8080
+  cors_origins: []
+  registration_open: true
+  require_email_verification: false
+  access_token_ttl_minutes: 60
+  refresh_token_ttl_days: 30
+  login_max_attempts: 5
+  login_lockout_minutes: 15
+  control_actions_per_minute: 10
+  session_idle_timeout_minutes: 240
+
+engines:
+
+  forex:
+    kind: forex
+    enabled: true
+    calendar: fx
+    # Short, so a demo shows several cycles quickly. Production uses something
+    # closer to the bar interval — the engine acts only on closed bars, so
+    # waking more often is wasteful rather than wrong.
+    loop_interval_seconds: 5
+    heartbeat_timeout_seconds: 90
+
+    broker:
+      kind: simulated
+      credentials_ref: OANDA_PRACTICE
+      request_timeout_seconds: 10
+      max_retries: 3
+      backoff_initial_seconds: 2
+      backoff_max_seconds: 64
+
+    instruments:
+      - EUR_USD
+      - GBP_USD
+      - USD_JPY
+
+    max_spread_ratio: 0.25
+
+    risk:
+      risk_per_trade_pct: 0.5      # percent — converted to a fraction at the boundary
+      max_risk_per_trade_pct: 1.0
+      max_concurrent_positions: 2
+      max_positions_per_instrument: 1
+      max_daily_drawdown_pct: 3.0
+      max_weekly_drawdown_pct: 6.0
+      max_total_exposure_pct: 2.0
+      correlation_threshold: 0.75
+      max_correlated_risk_pct: 1.0
+      consecutive_loss_trigger: 3
+      consecutive_loss_size_factor: 0.5
+      consecutive_loss_recovery_trades: 5
+      gap_policy: ignore
+      gap_stop_multiplier: 1.5
+      pdt_enabled: false
+      pdt_max_day_trades: 3
+      min_reward_risk: 1.5
+
+    strategies:
+      - id: trend_pullback
+        enabled: true
+      - id: breakout
+        enabled: true

@@ -1,0 +1,23 @@
+
+  AMZN · 5822 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  4 trades over 716 days
+return -0.87%, max drawdown 2.08%
+net -866.77 USD, costs 0 USD
+win rate 25.0%
+expectancy -0.198R per trade
+  buy & hold  return 66.65%, max drawdown 56.41%, CAGR 29.74%, Calmar 0.53
+  strategy    Calmar -0.21
+  ! buy & hold returned 66.65% against the strategy's -0.87% — this run did not beat owning the instrument
+  cycles run          4922
+  signals generated   125
+  4 trades were taken
+  refused by risk control:
+    poor_reward_risk             106
+    duplicate_position           14
+    opposing_position            1
+  ! only 4 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

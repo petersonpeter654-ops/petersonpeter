@@ -1,0 +1,23 @@
+
+  BNB_USD · 6000 H1 bars (stored) · purepa2
+  ────────────────────────────────────────────────────────────
+  218 trades over 212 days
+return -24.53%, max drawdown 37.29%
+net -24531.4431 USD, costs 0 USD
+win rate 35.8%
+expectancy -0.201R per trade
+  buy & hold  return -7.81%, max drawdown 40.90%
+  ! buy & hold returned -7.81% against the strategy's -24.53% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   606
+  218 trades were taken
+  refused by risk control:
+    duplicate_position           181
+    poor_reward_risk             115
+    opposing_position            92
+  ! the run covers 212 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 37.3%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

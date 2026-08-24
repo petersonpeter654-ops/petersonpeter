@@ -1,0 +1,22 @@
+
+  GBP_USD · 32000 H1 bars (stored) · breakout
+  ────────────────────────────────────────────────────────────
+  25 trades over 1854 days
+return -14.59%, max drawdown 16.01%
+net -14593.11052 USD, costs 0 USD
+win rate 32.0%
+expectancy -0.565R per trade
+  cycles run          31700
+  signals generated   947
+  25 trades were taken
+  refused by risk control:
+    drawdown_limit               834
+    low_score                    79
+    duplicate_position           8
+    opposing_position            1
+  ! only 25 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=breakout symbol=GBP_USD spread=10.0

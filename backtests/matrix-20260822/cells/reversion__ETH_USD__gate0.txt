@@ -1,0 +1,27 @@
+2026-08-22 17:34:04 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=mean_reversion symbol=ETH_USD
+2026-08-22 17:34:13 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=mean_reversion symbol=ETH_USD
+2026-08-22 17:34:42 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=mean_reversion symbol=ETH_USD
+2026-08-22 17:35:08 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=mean_reversion symbol=ETH_USD
+2026-08-22 17:35:15 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=mean_reversion symbol=ETH_USD
+2026-08-22 17:35:38 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=mean_reversion symbol=ETH_USD
+2026-08-22 17:36:26 [info     ] signal_refused                 detail='expected reward:risk of 1.37 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=mean_reversion symbol=ETH_USD
+2026-08-22 17:36:55 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=mean_reversion symbol=ETH_USD
+
+  ETH_USD · 32000 H1 bars (stored) · reversion
+  ────────────────────────────────────────────────────────────
+  32 trades over 1320 days
+return -0.32%, max drawdown 9.12%
+net -316.277724 USD, costs 0 USD
+win rate 40.6%
+expectancy 0.004R per trade
+  cycles run          31700
+  signals generated   40
+  32 trades were taken
+  refused by risk control:
+    duplicate_position           7
+    poor_reward_risk             1
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=reversion symbol=ETH_USD gate=0

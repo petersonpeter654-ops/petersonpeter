@@ -1,0 +1,21 @@
+
+  BTC_USD · 6000 H1 bars (stored) · liquidity
+  ────────────────────────────────────────────────────────────
+  197 trades over 212 days
+return 4.42%, max drawdown 13.41%
+net 4417.0790911 USD, costs 0 USD
+win rate 45.2%
+expectancy 0.010R per trade
+  buy & hold  return -30.46%, max drawdown 40.39%
+  cycles run          5100
+  signals generated   455
+  197 trades were taken
+  refused by risk control:
+    duplicate_position           135
+    opposing_position            69
+    poor_reward_risk             54
+  ! the run covers 212 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

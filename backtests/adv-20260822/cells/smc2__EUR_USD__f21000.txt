@@ -1,0 +1,22 @@
+
+  EUR_USD · 7000 H1 bars (stored) · smc2
+  ────────────────────────────────────────────────────────────
+  66 trades over 385 days
+return -14.44%, max drawdown 15.89%
+net -14440.88699 USD, costs 0 USD
+win rate 30.3%
+expectancy -0.366R per trade
+  buy & hold  return -4.20%, max drawdown 16.13%, CAGR -3.98%, Calmar -0.25
+  strategy    Calmar -0.86
+  ! buy & hold returned -4.20% against the strategy's -14.44% — this run did not beat owning the instrument
+  cycles run          6600
+  signals generated   167
+  66 trades were taken
+  refused by risk control:
+    duplicate_position           66
+    drawdown_limit               34
+    opposing_position            1
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

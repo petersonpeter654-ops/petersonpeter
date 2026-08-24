@@ -1,0 +1,22 @@
+
+  USD_JPY · 7000 H1 bars (stored) · patterns2
+  ────────────────────────────────────────────────────────────
+  67 trades over 385 days
+return 2.19%, max drawdown 15.71%
+net 2189.005587442546677791400496 USD, costs 0E-30 USD
+win rate 46.3%
+expectancy 0.031R per trade
+  buy & hold  return 15.39%, max drawdown 15.94%, CAGR 14.54%, Calmar 0.91
+  strategy    Calmar 0.13
+  ! buy & hold returned 15.39% against the strategy's 2.19% — this run did not beat owning the instrument
+  cycles run          6600
+  signals generated   132
+  67 trades were taken
+  refused by risk control:
+    duplicate_position           32
+    drawdown_limit               20
+    opposing_position            13
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

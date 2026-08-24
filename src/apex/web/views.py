@@ -1,0 +1,458 @@
+"""The dashboard and the control plane.
+
+Split down one line and only one: **looking versus acting**. Every read-only
+page needs a session and changes nothing; every control needs an operator role
+and queues a command. That boundary is the one an operator most needs to trust,
+so it is enforced by a decorator on each view rather than by a convention.
+
+Nothing here talks to a broker. The web process and the trader process share a
+database and nothing else — a control writes a row and returns, and the trader
+picks it up on its next cycle. That is what makes the dashboard safe to restart
+during an incident, and it is why an operator pressing "flatten" sees a queued
+command rather than a spinner attached to a venue's timeout.
+
+**These views are synchronous.** Django's ORM is, and a view that must not await
+cannot hold a transaction open across a network call by accident. See
+:mod:`apex.storage.database` for the same reasoning applied to the trader.
+"""
+
+from __future__ import annotations
+
+from datetime import timedelta
+from typing import Any
+
+from django.contrib import messages
+from django.contrib.auth import login as start_session
+from django.contrib.auth import logout as end_session
+from django.contrib.auth.decorators import login_required, user_passes_test
+from django.db import transaction
+from django.http import Http404, HttpRequest, HttpResponse, HttpResponseRedirect, JsonResponse
+from django.shortcuts import redirect, render
+from django.urls import reverse
+from django.utils import timezone
+from django.views.decorators.http import require_GET, require_POST
+
+from apex.storage.enums import CommandKind
+from apex.storage.models import CommandRow, UserRow
+from apex.storage.repositories import (
+    AccountRepository,
+    CommandRepository,
+    EngineStateRepository,
+    NotificationRepository,
+    PositionRepository,
+    SignalRepository,
+    TradeRepository,
+)
+from apex.web.forms import FlattenForm, LoginForm, RegisterForm
+
+__all__ = ["control", "equity", "health", "login", "overview", "positions", "signals", "trades"]
+
+STALE_AFTER = timedelta(minutes=10)
+"""Silence beyond this marks an engine unhealthy on the overview.
+
+An engine that never reports looks exactly like one that is running quietly, and
+the difference is the whole reason anyone opens this page.
+"""
+
+COMMAND_TTL = timedelta(minutes=10)
+"""How long a queued command stays valid.
+
+A "flatten everything" that surfaces an hour after it was requested acts on a
+market the operator was not looking at. Expiring is the safe failure.
+"""
+
+
+def operator_required(view: Any) -> Any:
+    """Refuse anything that acts to an account that may only look."""
+    return login_required(
+        user_passes_test(lambda user: bool(getattr(user, "can_operate", False)))(view),
+        login_url="/login",
+    )
+
+
+# ── Reading ─────────────────────────────────────────────────────────────────
+
+
+@login_required(login_url="/login")
+@require_GET
+def overview(request: HttpRequest) -> HttpResponse:
+    """The page an operator opens first, and often the only one they read.
+
+    Deliberately shows the unglamorous numbers: what is open, what risk control
+    has been doing, and whether each engine is still running. A dashboard that
+    leads with a profit figure trains its reader to check the wrong thing.
+    """
+    now = timezone.now()
+    refusals = SignalRepository().rejection_reasons(since=now - timedelta(days=1))
+    return render(
+        request,
+        "web/overview.html",
+        {
+            "title": "Overview",
+            "engines": EngineStateRepository().all_states(),
+            "positions": PositionRepository().open_positions(),
+            "alerts": NotificationRepository().unacknowledged_critical(),
+            "refusals": sorted(refusals.items(), key=lambda item: -item[1]),
+            "stale_before": now - STALE_AFTER,
+            "now": now,
+        },
+    )
+
+
+@login_required(login_url="/login")
+@require_GET
+def positions(request: HttpRequest) -> HttpResponse:
+    return render(
+        request,
+        "web/positions.html",
+        {"title": "Positions", "positions": PositionRepository().open_positions()},
+    )
+
+
+@login_required(login_url="/login")
+@require_GET
+def trades(request: HttpRequest) -> HttpResponse:
+    repository = TradeRepository()
+    return render(
+        request,
+        "web/trades.html",
+        {
+            "title": "Trades",
+            "trades": repository.recent(limit=200),
+            "totals": sorted(repository.realised_pnl().items()),
+        },
+    )
+
+
+@login_required(login_url="/login")
+@require_GET
+def signals(request: HttpRequest) -> HttpResponse:
+    """Proposals, including the refused ones.
+
+    The refused ones are the point. "Why is nothing being traded" is asked far
+    more often than "why did this trade lose", and it cannot be answered from a
+    list of trades that do not exist.
+    """
+    repository = SignalRepository()
+    refusals = repository.rejection_reasons(since=timezone.now() - timedelta(days=7))
+    return render(
+        request,
+        "web/signals.html",
+        {
+            "title": "Signals",
+            "signals": repository.recent(limit=100),
+            "refusals": sorted(refusals.items(), key=lambda item: -item[1]),
+        },
+    )
+
+
+@login_required(login_url="/login")
+@require_GET
+def equity(request: HttpRequest) -> HttpResponse:
+    engine = request.GET.get("engine", "forex")
+    # Clamped rather than trusted. An unbounded day count is an unbounded scan
+    # over the largest table an operator can reach from a query string.
+    days = max(1, min(int(request.GET.get("days", 30) or 30), 365))
+    curve = AccountRepository().curve(engine, since=timezone.now() - timedelta(days=days))
+    return render(
+        request,
+        "web/equity.html",
+        {
+            "title": "Equity",
+            "engine": engine,
+            "points": [
+                {"at": point.as_of.isoformat(), "equity": str(point.equity)}
+                for point in curve
+            ],
+        },
+    )
+
+
+@require_GET
+def health(request: HttpRequest) -> JsonResponse:
+    """Liveness, without authentication.
+
+    Unauthenticated on purpose: a health check that needs a session cannot be
+    used by the thing that restarts the process. It reports only whether the
+    database answers — no counts, no balances, nothing an unauthenticated caller
+    could learn from.
+    """
+    del request
+    from django.db import connection
+
+    try:
+        with connection.cursor() as cursor:
+            cursor.execute("SELECT 1")
+            ok = cursor.fetchone() is not None
+    except Exception:
+        ok = False
+    return JsonResponse({"status": "ok" if ok else "degraded"})
+
+
+# ── Data for the live layer ─────────────────────────────────────────────────
+
+
+@login_required(login_url="/login")
+@require_GET
+def state_json(request: HttpRequest) -> JsonResponse:
+    """Everything the overview refreshes between page loads.
+
+    One endpoint rather than several, because the page shows one moment: engine
+    health, open positions and outstanding alerts fetched separately can
+    disagree with each other, and a dashboard that contradicts itself is worse
+    than one that updates a second later.
+
+    Read-only and session-authenticated, like every other page here. It exists
+    so an operator watching a screen sees a stop appear without pressing
+    anything — not so that anything can be driven by script.
+    """
+    del request
+    now = timezone.now()
+    engines = EngineStateRepository().all_states()
+    held = PositionRepository().open_positions()
+    alerts = NotificationRepository().unacknowledged_critical()
+
+    return JsonResponse(
+        {
+            "as_of": now.isoformat(),
+            "engines": [
+                {
+                    "engine": row.engine,
+                    "status": str(row.status.value),
+                    "last_cycle_at": (
+                        row.last_cycle_at.isoformat() if row.last_cycle_at else None
+                    ),
+                    "stale": (
+                        row.last_cycle_at is None or row.last_cycle_at < now - STALE_AFTER
+                    ),
+                    "peak_equity": str(row.peak_equity) if row.peak_equity else None,
+                    "currency": row.currency,
+                    "day_realised_pnl": str(row.day_realised_pnl),
+                    "day_trade_count": row.day_trade_count,
+                    "halted_reason": row.halted_reason,
+                }
+                for row in engines
+            ],
+            "positions": [
+                {
+                    "id": row.id,
+                    "engine": row.engine,
+                    "symbol": row.symbol,
+                    "direction": str(row.direction.value),
+                    "quantity": str(row.quantity),
+                    "entry_price": str(row.entry_price),
+                    "stop_loss": str(row.stop_loss) if row.stop_loss else None,
+                    "opened_at": row.opened_at.isoformat(),
+                }
+                for row in held
+            ],
+            "alerts": [
+                {
+                    "title": row.title,
+                    "body": row.body,
+                    "engine": row.engine,
+                    "occurred_at": row.occurred_at.isoformat(),
+                }
+                for row in alerts
+            ],
+        }
+    )
+
+
+@login_required(login_url="/login")
+@require_GET
+def equity_json(request: HttpRequest) -> JsonResponse:
+    """The equity curve, for the chart.
+
+    Points only. The drawing happens in the browser from these numbers, which
+    keeps the server honest: there is no rendered image that can disagree with
+    the figures on the page beside it.
+    """
+    engine = request.GET.get("engine", "forex")
+    days = max(1, min(int(request.GET.get("days", 30) or 30), 365))
+    curve = AccountRepository().curve(engine, since=timezone.now() - timedelta(days=days))
+    return JsonResponse(
+        {
+            "engine": engine,
+            "days": days,
+            "points": [
+                {"at": point.as_of.isoformat(), "equity": str(point.equity)}
+                for point in curve
+            ],
+        }
+    )
+
+
+# ── Access ──────────────────────────────────────────────────────────────────
+
+
+def login(request: HttpRequest) -> HttpResponse:
+    """Sign in.
+
+    The failure message is identical whether the address is unknown, the
+    password is wrong or the account is locked. Distinguishing them tells an
+    attacker which addresses are registered, and that is the one piece of
+    information a login page gives away for free.
+    """
+    if request.user.is_authenticated:
+        return redirect("/")
+
+    form = LoginForm(request.POST or None, request=request)
+    if request.method == "POST" and form.is_valid():
+        start_session(request, form.user)
+        return redirect(request.GET.get("next") or "/")
+    return render(request, "web/login.html", {"title": "Sign in", "form": form})
+
+
+def register(request: HttpRequest) -> HttpResponse:
+    """Create an account.
+
+    The first account is an admin and every later one is a viewer. Someone has
+    to be able to act on a fresh deployment, and everyone after that should have
+    to be promoted deliberately — an open registration form that grants control
+    of a trading system is not a registration form.
+    """
+    form = RegisterForm(request.POST or None)
+    if request.method == "POST" and form.is_valid():
+        user = form.save()
+        start_session(request, user)
+        return redirect("/")
+    return render(request, "web/register.html", {"title": "Register", "form": form})
+
+
+@require_POST
+def logout(request: HttpRequest) -> HttpResponse:
+    end_session(request)
+    return redirect("/login")
+
+
+# ── Acting ──────────────────────────────────────────────────────────────────
+
+
+ACTIONS = {
+    "start": CommandKind.START_ENGINE,
+    "stop": CommandKind.STOP_ENGINE,
+    "pause": CommandKind.PAUSE_ENGINE,
+    "resume": CommandKind.RESUME_ENGINE,
+    "reconcile": CommandKind.RECONCILE,
+}
+"""What an operator may ask an engine to do.
+
+Named here rather than parsed from the URL so an unknown action is a 404 rather
+than a command nobody handles sitting in the queue until it expires.
+"""
+
+
+@operator_required
+@require_GET
+def control(request: HttpRequest) -> HttpResponse:
+    return render(
+        request,
+        "web/control.html",
+        {
+            "title": "Control",
+            "engines": EngineStateRepository().all_states(),
+            "history": CommandRepository().history(limit=25),
+            "flatten": FlattenForm(),
+            "actions": list(ACTIONS),
+        },
+    )
+
+
+@operator_required
+@require_POST
+def engine_action(request: HttpRequest, engine: str, action: str) -> HttpResponse:
+    """Start, stop, pause or resume one engine.
+
+    Pausing is not stopping: a paused engine keeps managing its open positions
+    and only stops opening new ones. Stopping an engine that holds positions
+    leaves them unmanaged, which is why the two are separate actions rather than
+    a toggle.
+    """
+    kind = ACTIONS.get(action)
+    if kind is None:
+        raise Http404(f"unknown action {action!r}")
+    _queue(request, kind=kind, engine=engine)
+    messages.success(request, f"{action} queued for {engine}")
+    return redirect(reverse("control"))
+
+
+@operator_required
+@require_POST
+def close_position(request: HttpRequest, position_id: str) -> HttpResponse:
+    held = PositionRepository().get(position_id)
+    if held is None or not held.is_open:
+        raise Http404("no such open position")
+    _queue(
+        request,
+        kind=CommandKind.CLOSE_POSITION,
+        engine=held.engine,
+        payload={"position_id": position_id},
+    )
+    messages.success(request, f"close queued for {held.symbol}")
+    return redirect(reverse("positions"))
+
+
+@operator_required
+@require_POST
+def flatten(request: HttpRequest) -> HttpResponse:
+    """Close every open position.
+
+    Requires typing the word ``FLATTEN``. A confirmation dialog is dismissed by
+    reflex; typing a word is not, and this is the one control that cannot be
+    undone by clicking it again.
+    """
+    form = FlattenForm(request.POST)
+    if not form.is_valid():
+        return render(
+            request,
+            "web/control.html",
+            {
+                "title": "Control",
+                "engines": EngineStateRepository().all_states(),
+                "history": CommandRepository().history(limit=25),
+                "flatten": form,
+                "actions": list(ACTIONS),
+            },
+            status=400,
+        )
+    _queue(
+        request,
+        kind=CommandKind.CLOSE_ALL_POSITIONS,
+        engine=form.cleaned_data["engine"],
+    )
+    messages.success(request, "flatten queued")
+    return redirect(reverse("control"))
+
+
+def _queue(
+    request: HttpRequest,
+    *,
+    kind: CommandKind,
+    engine: str,
+    payload: dict[str, object] | None = None,
+) -> CommandRow:
+    """Write one instruction for the trader to pick up.
+
+    Every command carries an expiry and the account that asked for it. The
+    expiry because a stale instruction is dangerous rather than merely useless;
+    the account because "who flattened the book at 3am" is a question that gets
+    asked.
+    """
+    now = timezone.now()
+    user = request.user
+    with transaction.atomic():
+        return CommandRepository().enqueue(
+            CommandRow(
+                kind=kind,
+                engine=engine,
+                payload=payload or {},
+                requested_by_id=user.pk if isinstance(user, UserRow) else None,
+                expires_at=now + COMMAND_TTL,
+            )
+        )
+
+
+def redirect_home(request: HttpRequest) -> HttpResponseRedirect:
+    del request
+    return redirect("/")

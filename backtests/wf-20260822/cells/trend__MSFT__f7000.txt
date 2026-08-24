@@ -1,0 +1,20 @@
+
+  MSFT · 6411 H1 bars (stored) · trend
+  ────────────────────────────────────────────────────────────
+  37 trades over 800 days
+return 15.51%, max drawdown 3.77%
+net 15508.39 USD, costs 0 USD
+win rate 56.8%
+expectancy 0.409R per trade
+  buy & hold  return 134.51%, max drawdown 38.20%, CAGR 47.53%, Calmar 1.24
+  strategy    Calmar 1.80
+  ! buy & hold returned 134.51% against the strategy's 15.51% — this run did not beat owning the instrument
+  cycles run          5511
+  signals generated   134
+  37 trades were taken
+  refused by risk control:
+    duplicate_position           96
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

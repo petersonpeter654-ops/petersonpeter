@@ -1,0 +1,48 @@
+{% extends "web/base.html" %}
+{% block content %}
+<div class="page-head">
+  <h1>Open positions</h1>
+  <label class="visually-hidden" for="filter">Filter positions</label>
+  <input id="filter" type="text" placeholder="Filter…" data-filter="#positions" style="max-width:14rem">
+</div>
+
+<section class="card">
+  <div class="table-wrap">
+    <table id="positions" data-sortable>
+      <thead>
+        <tr>
+          <th>Engine</th><th>Symbol</th><th>Side</th>
+          <th class="num">Size</th><th class="num">Entry</th>
+          <th class="num">Stop</th><th class="num">Target</th>
+          <th>Opened</th>
+          {% if user.can_operate %}<th data-sort="off"></th>{% endif %}
+        </tr>
+      </thead>
+      <tbody>
+        {% for position in positions %}
+        <tr>
+          <td>{{ position.engine }}</td>
+          <td class="mono">{{ position.symbol }}</td>
+          <td class="{{ position.direction.value }}">{{ position.direction.value }}</td>
+          <td class="num" data-value="{{ position.quantity }}">{{ position.quantity }}</td>
+          <td class="num" data-value="{{ position.entry_price }}">{{ position.entry_price }}</td>
+          <td class="num">{{ position.stop_loss|default:"none" }}</td>
+          <td class="num">{{ position.take_profit|default:"none" }}</td>
+          <td><span data-ago="{{ position.opened_at|date:'c' }}"></span></td>
+          {% if user.can_operate %}
+          <td>
+            <form method="post" action="{% url 'close-position' position.id %}" class="inline">
+              {% csrf_token %}
+              <button type="submit">Close</button>
+            </form>
+          </td>
+          {% endif %}
+        </tr>
+        {% empty %}
+        <tr><td colspan="9" class="empty">No open positions.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}

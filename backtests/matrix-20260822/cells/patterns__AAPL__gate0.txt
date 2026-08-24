@@ -1,0 +1,370 @@
+2026-08-22 17:59:06 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:06 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:06 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:06 [info     ] signal_refused                 detail='expected reward:risk of 1.11 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:06 [info     ] signal_refused                 detail='expected reward:risk of 1.24 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:06 [info     ] signal_refused                 detail='expected reward:risk of 1.22 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:07 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:07 [info     ] signal_refused                 detail='expected reward:risk of 0.80 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:07 [info     ] signal_refused                 detail='expected reward:risk of 1.13 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:07 [info     ] signal_refused                 detail='expected reward:risk of 0.93 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:07 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:07 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:08 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:08 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:08 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:08 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:08 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:08 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:08 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:08 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:08 [info     ] signal_refused                 detail='expected reward:risk of 1.21 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:08 [info     ] signal_refused                 detail='expected reward:risk of 1.12 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:08 [info     ] signal_refused                 detail='expected reward:risk of 1.03 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:08 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:08 [info     ] signal_refused                 detail='expected reward:risk of 1.30 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:08 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:08 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:08 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:08 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:08 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:09 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:09 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:09 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:09 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:09 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:09 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:09 [info     ] signal_refused                 detail='expected reward:risk of 0.80 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:09 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:09 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:09 [info     ] signal_refused                 detail='expected reward:risk of 1.00 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:09 [error    ] strategy_failed                engine=backtest strategy=chart_patterns symbol=AAPL
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 385, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/chart_patterns.py", line 225, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: AAPL short signal has stop 165.79 at or below entry 165.95; a short's stop must sit above its entry
+2026-08-22 17:59:10 [info     ] signal_refused                 detail='expected reward:risk of 1.23 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:10 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:10 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:10 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:10 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:10 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:10 [info     ] signal_refused                 detail='expected reward:risk of 0.80 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:11 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:11 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:11 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:11 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:11 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:11 [info     ] signal_refused                 detail='already long AAPL and hedging is disabled; close the existing position rather than offsetting it' engine=backtest reason=opposing_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:11 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:11 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:11 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:11 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:11 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:12 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:12 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:12 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:12 [info     ] signal_refused                 detail='expected reward:risk of 1.00 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:12 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:12 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:12 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:12 [info     ] signal_refused                 detail='expected reward:risk of 0.96 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:12 [info     ] signal_refused                 detail='expected reward:risk of 1.07 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:12 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:12 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:12 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:13 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:13 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:13 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:13 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:13 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:13 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='expected reward:risk of 1.20 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='expected reward:risk of 1.08 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='expected reward:risk of 1.16 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='expected reward:risk of 0.92 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='expected reward:risk of 0.96 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='expected reward:risk of 1.03 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:16 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:16 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:16 [info     ] signal_refused                 detail='expected reward:risk of 1.10 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:16 [info     ] signal_refused                 detail='expected reward:risk of 1.15 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:16 [info     ] signal_refused                 detail='expected reward:risk of 1.33 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:16 [info     ] signal_refused                 detail='expected reward:risk of 1.25 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:16 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:16 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:16 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:16 [info     ] signal_refused                 detail='expected reward:risk of 0.80 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:16 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='expected reward:risk of 0.94 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='expected reward:risk of 1.44 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:18 [info     ] signal_refused                 detail='expected reward:risk of 1.05 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:18 [info     ] signal_refused                 detail='expected reward:risk of 0.94 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:18 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:18 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:18 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:18 [info     ] signal_refused                 detail='expected reward:risk of 0.92 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:18 [info     ] signal_refused                 detail='expected reward:risk of 0.92 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:19 [info     ] signal_refused                 detail='expected reward:risk of 1.39 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:19 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:19 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:19 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 1.21 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 1.06 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:21 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:21 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:21 [info     ] signal_refused                 detail='expected reward:risk of 0.80 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:21 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:21 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:21 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.99 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 1.01 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 1.46 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='expected reward:risk of 1.40 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='expected reward:risk of 1.49 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='expected reward:risk of 1.14 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='expected reward:risk of 0.99 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='expected reward:risk of 0.99 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='expected reward:risk of 1.10 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='expected reward:risk of 1.26 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='expected reward:risk of 0.80 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='expected reward:risk of 0.93 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='expected reward:risk of 1.45 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='expected reward:risk of 1.49 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='expected reward:risk of 1.28 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='expected reward:risk of 1.24 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='expected reward:risk of 1.01 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:29 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:29 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:29 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:29 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:29 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:29 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='expected reward:risk of 1.07 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='expected reward:risk of 0.80 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 1.08 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 1.17 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 1.00 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='expected reward:risk of 0.93 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='expected reward:risk of 0.92 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:34 [info     ] signal_refused                 detail='expected reward:risk of 0.92 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:34 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='already short AAPL and hedging is disabled; close the existing position rather than offsetting it' engine=backtest reason=opposing_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='already short AAPL and hedging is disabled; close the existing position rather than offsetting it' engine=backtest reason=opposing_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='expected reward:risk of 0.80 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 1.11 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 1.09 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 1.13 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.80 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:37 [info     ] signal_refused                 detail='expected reward:risk of 0.92 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:37 [info     ] signal_refused                 detail='expected reward:risk of 0.92 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:37 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='expected reward:risk of 1.10 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='expected reward:risk of 1.08 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='expected reward:risk of 0.93 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='expected reward:risk of 1.49 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='expected reward:risk of 0.95 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='expected reward:risk of 1.14 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='expected reward:risk of 0.97 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 1.30 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='expected reward:risk of 1.15 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='expected reward:risk of 1.15 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='expected reward:risk of 0.92 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='expected reward:risk of 0.80 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='expected reward:risk of 1.09 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='expected reward:risk of 1.20 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='expected reward:risk of 1.09 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='expected reward:risk of 0.93 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='expected reward:risk of 0.92 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='expected reward:risk of 0.93 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:49 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:49 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:49 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:49 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:49 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:52 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:52 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:52 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:53 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:53 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:53 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:53 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:53 [info     ] signal_refused                 detail='expected reward:risk of 1.04 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:53 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:53 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='expected reward:risk of 0.92 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+
+  AAPL · 13479 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  14 trades over 2015 days
+return -3.44%, max drawdown 6.38%
+net -3440.66 USD, costs 0 USD
+win rate 42.9%
+expectancy -0.334R per trade
+  cycles run          13179
+  signals generated   347
+  14 trades were taken
+  refused by risk control:
+    poor_reward_risk             305
+    duplicate_position           25
+    opposing_position            3
+  ! only 14 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=patterns symbol=AAPL gate=0

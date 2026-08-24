@@ -1,0 +1,20 @@
+
+  BCH_USD · 9000 H1 bars (stored) · regime
+  ────────────────────────────────────────────────────────────
+  85 trades over 376 days
+return -33.09%, max drawdown 53.21%
+net -33094.1641 USD, costs 0 USD
+win rate 4.7%
+expectancy -0.141R per trade
+  buy & hold  return -44.64%, max drawdown 73.50%, CAGR -43.67%, Calmar -0.59
+  strategy    Calmar -0.61
+  cycles run          8100
+  signals generated   2970
+  85 trades were taken
+  refused by risk control:
+    duplicate_position           2885
+  ! peak-to-trough drawdown reached 53.2%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

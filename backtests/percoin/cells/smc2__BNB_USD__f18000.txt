@@ -1,0 +1,21 @@
+
+  BNB_USD · 6000 H1 bars (stored) · smc2
+  ────────────────────────────────────────────────────────────
+  32 trades over 212 days
+return -5.48%, max drawdown 7.73%
+net -5481.8551 USD, costs 0 USD
+win rate 28.1%
+expectancy -0.391R per trade
+  buy & hold  return 12.98%, max drawdown 40.61%
+  ! buy & hold returned 12.98% against the strategy's -5.48% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   56
+  32 trades were taken
+  refused by risk control:
+    duplicate_position           23
+    opposing_position            1
+  ! the run covers 212 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

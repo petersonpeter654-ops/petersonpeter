@@ -1,0 +1,22 @@
+{% extends "web/base.html" %}
+{% block content %}
+<section class="card narrow">
+  <h2>Sign in</h2>
+  <div class="card-body">
+    {% for error in form.non_field_errors %}<p class="alert error">{{ error }}</p>{% endfor %}
+    <form method="post" action="{% url 'login' %}">
+      {% csrf_token %}
+      <label>Email
+        <input type="email" name="email" autocomplete="username" required autofocus>
+      </label>
+      <label>Password
+        <input type="password" name="password" autocomplete="current-password" required>
+      </label>
+      <button type="submit" class="primary" style="width:100%">Sign in</button>
+    </form>
+    <p class="note" style="margin-top:1rem">
+      <a href="{% url 'register' %}">Create an account</a>
+    </p>
+  </div>
+</section>
+{% endblock %}

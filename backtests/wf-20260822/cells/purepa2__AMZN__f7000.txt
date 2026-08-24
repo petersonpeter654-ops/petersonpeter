@@ -1,0 +1,23 @@
+
+  AMZN · 6411 H1 bars (stored) · purepa2
+  ────────────────────────────────────────────────────────────
+  187 trades over 800 days
+return -0.85%, max drawdown 15.12%
+net -846.43 USD, costs 0 USD
+win rate 45.5%
+expectancy 0.033R per trade
+  buy & hold  return 49.13%, max drawdown 56.41%, CAGR 20.00%, Calmar 0.35
+  strategy    Calmar -0.03
+  ! buy & hold returned 49.13% against the strategy's -0.85% — this run did not beat owning the instrument
+  cycles run          5511
+  signals generated   471
+  187 trades were taken
+  refused by risk control:
+    poor_reward_risk             113
+    duplicate_position           108
+    opposing_position            49
+    drawdown_limit               14
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,21 @@
+
+  XRP_USD · 9000 H1 bars (stored) · regime+trend
+  ────────────────────────────────────────────────────────────
+  74 trades over 376 days
+return -9.89%, max drawdown 44.68%
+net -9894.6913999999969200 USD, costs 0 USD
+win rate 23.0%
+expectancy 0.144R per trade
+  buy & hold  return -34.10%, max drawdown 73.01%, CAGR -33.29%, Calmar -0.46
+  strategy    Calmar -0.22
+  cycles run          8100
+  signals generated   2220
+  74 trades were taken
+  refused by risk control:
+    duplicate_position           2030
+    opposing_position            115
+  ! peak-to-trough drawdown reached 44.7%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

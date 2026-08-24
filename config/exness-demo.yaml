@@ -1,0 +1,280 @@
+# ═══════════════════════════════════════════════════════════════════════════
+# apex — the Exness MT5 demo account.
+#
+# mode: demo. Orders leave this process, reach Exness, and fill at their
+# prices — on an account that holds no real money. That is the point: paper
+# fills are ours and prove nothing about the venue, and this is the last stage
+# before `live` where being wrong is free.
+#
+# Reaching the terminal from Linux
+# ────────────────────────────────
+# MT5's vendor package is Windows-only, so the terminal runs under Wine and is
+# reached over the bridge below. Both must be up before the trader starts:
+#
+#   WINEPREFIX=~/.wine3 DISPLAY=:0 wine \
+#     "C:\Program Files\MetaTrader 5\terminal64.exe" /portable &
+#   WINEPREFIX=~/.wine3 DISPLAY=:0 wine \
+#     "C:\users\peterson\AppData\Local\Programs\Python\Python310\python.exe" \
+#     -m mt5linux -p 18814 &
+#
+# The terminal must be logged in and "Algo Trading" must be on. Neither is
+# something this config can assert — but the adapter checks the account it
+# reaches is a demo one before it resolves a single symbol, and stops if it
+# is not.
+#
+# Credentials come from the environment, never from here:
+#   APEX_EXNESS_DEMO_LOGIN, APEX_EXNESS_DEMO_PASSWORD, APEX_EXNESS_DEMO_SERVER
+# ═══════════════════════════════════════════════════════════════════════════
+
+environment: dev
+mode: demo
+
+logging:
+  level: INFO
+  json_output: false
+
+database:
+  pool_size: 5
+  max_overflow: 2
+  echo_sql: false
+
+web:
+  host: 127.0.0.1
+  port: 8080
+  cors_origins: []
+  registration_open: true
+  require_email_verification: false
+  access_token_ttl_minutes: 60
+  refresh_token_ttl_days: 30
+  login_max_attempts: 5
+  login_lockout_minutes: 15
+  control_actions_per_minute: 10
+  session_idle_timeout_minutes: 240
+
+engines:
+
+  forex:
+    kind: forex
+    # DISABLED 2026-08-22 by the 128-cell backtest matrix.
+    # Both strategies wired here lose on every pair at every score gate:
+    # trend_pullback 6/6 cells negative (-57.9R), breakout 5/6 negative
+    # (-66.9R). Forex was the worst asset class in the whole matrix at
+    # -366.1R over 28 cells with >=30 trades. There is nothing here to tune.
+    # Re-enable only if a rebuilt signal book beats buy-and-hold out-of-sample.
+    enabled: false
+    calendar: fx
+
+    # The engine acts only on closed bars, so waking more often than the bar
+    # interval is wasteful rather than wrong. Fifteen seconds keeps the
+    # dashboard and the heartbeat current without hammering the bridge, which
+    # serialises every call onto one socket.
+    loop_interval_seconds: 15
+    heartbeat_timeout_seconds: 90
+
+    broker:
+      kind: mt5
+      credentials_ref: EXNESS_DEMO
+
+      # Pinned, not inferred. Every symbol on this account carries it, and an
+      # inferred suffix is a guess that happens to be right — BTCUSDm and
+      # BTCUSDTm are both published here, and they are different contracts.
+      symbol_suffix: "m"
+
+      bridge:
+        host: localhost
+        port: 18814
+
+      # The bridge adds a hop and a Wine terminal to every call, and a cold
+      # terminal answers slowly. Longer than the HTTP adapters use, for a
+      # transport that is local but not fast.
+      request_timeout_seconds: 30
+      max_retries: 3
+      backoff_initial_seconds: 2
+      backoff_max_seconds: 64
+
+    # Majors only to start. Verified published on this account as EURUSDm,
+    # GBPUSDm and USDJPYm, with a contract size of 100,000 and a minimum of
+    # 0.01 lots. Gold is deliberately absent: its spread here is 260 points
+    # against 8 on EURUSDm, and a first demo run should not be measuring the
+    # widest instrument on the account.
+    instruments:
+      - EUR_USD
+      - GBP_USD
+      - USD_JPY
+
+    max_spread_ratio: 0.25
+
+    risk:
+      # Half the demo template's risk. The account is unfunded, so the number
+      # that matters is not what it can lose but whether the sizing arithmetic
+      # is right — and a smaller unit makes a sizing bug show up as a small
+      # wrong number rather than a margin call that ends the test.
+      risk_per_trade_pct: 0.25
+      max_risk_per_trade_pct: 0.5
+      max_concurrent_positions: 2
+      max_positions_per_instrument: 1
+      max_daily_drawdown_pct: 3.0
+      max_weekly_drawdown_pct: 6.0
+      max_total_exposure_pct: 1.0
+      correlation_threshold: 0.75
+      max_correlated_risk_pct: 0.5
+      consecutive_loss_trigger: 3
+      consecutive_loss_size_factor: 0.5
+      consecutive_loss_recovery_trades: 5
+
+      # Forex gaps over the weekend, and a stop is not a guarantee of the loss
+      # taken through one. Sizing against an inflated stop distance prices that
+      # in rather than discovering it on a Sunday open.
+      gap_policy: widen_stop
+      gap_stop_multiplier: 1.5
+
+      pdt_enabled: false
+      pdt_max_day_trades: 3
+      min_reward_risk: 1.5
+
+    strategies:
+      - id: trend_pullback
+        enabled: true
+      - id: breakout
+        enabled: true
+
+  # ── Crypto ───────────────────────────────────────────────────────────────
+  # Added deliberately as the one engine that has something to do outside the
+  # FX week: crypto has no session, so this is the only book here that can
+  # trade a Saturday. It shares the account, the terminal and the bridge with
+  # the forex engine above — one process, two engines, one MT5 session.
+  #
+  # BTCUSDm and ETHUSDm are both published on this account. The suffix is
+  # pinned for the same reason it is above: BTCUSDm and BTCUSDTm are different
+  # contracts and an inferred suffix is a guess that happens to be right.
+  crypto:
+    kind: crypto
+    enabled: true
+    calendar: crypto
+
+    loop_interval_seconds: 15
+    heartbeat_timeout_seconds: 90
+
+    broker:
+      kind: mt5
+      credentials_ref: EXNESS_DEMO
+      symbol_suffix: "m"
+
+      bridge:
+        host: localhost
+        port: 18814
+
+      request_timeout_seconds: 30
+      max_retries: 3
+      backoff_initial_seconds: 2
+      backoff_max_seconds: 64
+
+    instruments:
+      # Both kept on the 2026-08-22 spread sweep, which charged 2.0 -> 15.0bp
+      # half-spread at the live score gate. ETH_USD is the only cell in the
+      # whole live book that stays positive at every spread tested
+      # (+0.053R at 2bp, still +0.013R at 15bp, 84 trades). BTC_USD is
+      # thinner: positive to ~6.9bp, negative at 10bp. Measure the real
+      # BTCUSDm spread before trusting it — crypto quotes wider than the
+      # 6.9bp that EURUSDm quotes.
+      - BTC_USD
+      # ETH_USD removed 2026-08-22 on walk-forward evidence, which supersedes the
+      # spread-robustness argument that put it back earlier the same day. Across
+      # four sequential windows trend_pullback on ETH was positive in only 2,
+      # lost 10.7% in one, and was NEGATIVE (-3.05%, -0.085R) in the most recent.
+      # BTC was positive in 3 of 4, never worse than -2.05%, and made +9.42% in
+      # that same recent window while BTC itself fell 41.63%.
+
+
+    max_spread_ratio: 0.25
+
+    risk:
+      # Same per-trade risk as forex. The two engines do NOT share a budget:
+      # each carries its own limits and its own drawdown state, so the account
+      # can carry both books' exposure at once — 1% each, 2% combined.
+      risk_per_trade_pct: 0.25
+      max_risk_per_trade_pct: 0.5
+
+      # One position at a time across the whole book, not two. BTC and ETH move
+      # together closely enough that holding both is one directional bet in two
+      # instruments, and this is the first crypto run on this account — the
+      # thing being tested is whether sizing and fills are right, which one
+      # position answers as well as two.
+      max_concurrent_positions: 1
+      max_positions_per_instrument: 1
+
+      # RAISED 2026-08-23 with the user's explicit approval, to run
+      # regime_trend. Its validated drawdown is 17-30%, and
+      # `max_weekly_drawdown_pct` is what becomes RiskLimits.max_drawdown — so
+      # at 6% the strategy is locked out after its first ordinary pullback and
+      # never runs at all. This is the number that decides whether it trades.
+      #
+      # This is a real loosening of risk, taken on evidence rather than hope:
+      # walk-forward over three held-out windows, regime_trend + trend_pullback
+      # on BTC beat buy-and-hold in 3 of 3 on net (+$221,846 against +$154,920
+      # per $100k) with a SMALLER drawdown in every window (17.5 / 23.8 / 30.3%
+      # against 26.6 / 31.0 / 53.8%). What is being accepted is roughly 30%
+      # account drawdowns in exchange for that.
+      max_daily_drawdown_pct: 25.0
+      max_weekly_drawdown_pct: 60.0
+
+      # Hold the asset rather than risk a slice of it. regime_trend exits on a
+      # condition rather than a price, so its stop is a distant backstop; sizing
+      # from that distance produced a position too small to be the strategy
+      # (Calmar 0.40 against the 1.30 it was validated at).
+      target_exposure: 1.0
+
+      max_total_exposure_pct: 1.0
+      correlation_threshold: 0.75
+      max_correlated_risk_pct: 0.5
+      consecutive_loss_trigger: 3
+      consecutive_loss_size_factor: 0.5
+      consecutive_loss_recovery_trades: 5
+
+      # Crypto trades continuously, so there is no session gap to size against
+      # and inflating the stop would only shrink the position for a risk this
+      # book does not carry.
+      gap_policy: ignore
+      gap_stop_multiplier: 1.0
+
+      pdt_enabled: false
+      pdt_max_day_trades: 3
+      min_reward_risk: 1.5
+
+    # Only the strategies the live factory can actually build. The five
+    # research strategies are backtest-only and would be rejected at startup.
+    strategies:
+      # Order matters. The engine evaluates strategies as listed and only one
+      # position per instrument is allowed, so the first to find a setup takes
+      # the slot. regime_trend is first because it holds for months;
+      # trend_pullback then works the gaps, which are exactly the stretches
+      # where regime is flat and the slot is free.
+      #
+      # Neither is as good alone. Across three held-out windows each beat
+      # buy-and-hold in only 1 of 3; together they beat it in 3 of 3, which is
+      # the whole reason both are here rather than the better one.
+      # Re-enabled 2026-08-23 after the two bugs its first run exposed were
+      # fixed. It had traded correctly (0.13 BTC at 76,022.98, sized exactly to
+      # target_exposure, closed +$186.75) but:
+      #
+      #   1. Position.strategy was never populated by either broker, so
+      #      Engine._strategy_exit matched nothing and the regime exit was
+      #      inert — the position would have ridden to its stop rather than
+      #      closing on a break of the average. Attribution now comes from our
+      #      own records, refreshed each cycle by Runner._refresh_attribution.
+      #   2. A submit that failed transiently (MT5 10031) was recorded as a
+      #      rejection even though the order had reached the venue, leaving a
+      #      live position with no local record. Engine._reached_the_venue now
+      #      asks the broker before concluding an order was lost.
+      #
+      # Both are covered by tests, and both are UNPROVEN LIVE — watch the first
+      # fill record correctly before trusting this unattended.
+      - id: regime_trend
+        enabled: true
+      - id: trend_pullback
+        enabled: true
+      # DISABLED 2026-08-22: breakout lost on both crypto symbols at both
+      # gates (BTC -4.6R/-12.4R, ETH -10.3R/-1.8R) and 9 of its 10 live cells
+      # overall. Its single winning cell reversed sign at the other gate.
+      - id: breakout
+        enabled: false

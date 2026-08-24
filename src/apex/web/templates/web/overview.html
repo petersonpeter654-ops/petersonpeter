@@ -1,0 +1,106 @@
+{% extends "web/base.html" %}
+{% block content %}
+<div class="page-head">
+  <h1>Overview</h1>
+  <span class="live" data-live-indicator>live</span>
+</div>
+
+<div data-live="{% url 'state-json' %}"></div>
+
+<section class="card danger" {% if not alerts %}hidden{% endif %}>
+  <h2>Unacknowledged alerts</h2>
+  <ul class="alert-list" data-alerts>
+    {% for alert in alerts %}
+    <li>
+      <strong>{{ alert.title }}</strong> — {{ alert.body }}
+      <span class="muted" data-ago="{{ alert.occurred_at|date:'c' }}"></span>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="card">
+  <h2>Engines</h2>
+  <div class="table-wrap">
+    <table data-sortable>
+      <thead>
+        <tr>
+          <th>Engine</th><th>Status</th><th>Last cycle</th>
+          <th class="num">Peak equity</th><th class="num">Today</th>
+        </tr>
+      </thead>
+      <tbody data-engines>
+        {% for engine in engines %}
+        <tr>
+          <td>{{ engine.engine }}</td>
+          <td><span class="pill {{ engine.status.value }}">{{ engine.status.value }}</span></td>
+          <td>
+            {% if engine.last_cycle_at %}
+              <span data-ago="{{ engine.last_cycle_at|date:'c' }}"></span>
+              {% if engine.last_cycle_at < stale_before %}<span class="pill stale">stale</span>{% endif %}
+            {% else %}<span class="muted">never</span>{% endif %}
+          </td>
+          <td class="num">{{ engine.peak_equity|default:"—" }} {{ engine.currency }}</td>
+          <td class="num">{{ engine.day_realised_pnl }} <span class="muted">/ {{ engine.day_trade_count }}</span></td>
+        </tr>
+        {% if engine.halted_reason %}
+        <tr class="detail"><td colspan="5">Halted: {{ engine.halted_reason }}</td></tr>
+        {% endif %}
+        {% empty %}
+        <tr><td colspan="5" class="empty">No engine has reported yet.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Open positions <span class="muted">(<span data-position-count>{{ positions|length }}</span>)</span></h2>
+  <div class="table-wrap">
+    <table data-sortable>
+      <thead>
+        <tr>
+          <th>Symbol</th><th>Side</th><th class="num">Size</th>
+          <th class="num">Entry</th><th class="num">Stop</th><th>Opened</th>
+        </tr>
+      </thead>
+      <tbody data-positions>
+        {% for position in positions %}
+        <tr>
+          <td>{{ position.symbol }}</td>
+          <td class="{{ position.direction.value }}">{{ position.direction.value }}</td>
+          <td class="num" data-value="{{ position.quantity }}">{{ position.quantity }}</td>
+          <td class="num" data-value="{{ position.entry_price }}">{{ position.entry_price }}</td>
+          <td class="num">{{ position.stop_loss|default:"none" }}</td>
+          <td><span data-ago="{{ position.opened_at|date:'c' }}"></span></td>
+        </tr>
+        {% empty %}
+        <tr><td colspan="6" class="empty">Flat.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Why nothing traded <span class="muted">last 24h</span></h2>
+  <div class="card-body">
+    <p class="note">
+      Asked far more often than "why did this trade lose", and unanswerable from a
+      list of trades that do not exist. Each row is a refusal by risk control.
+    </p>
+  </div>
+  <div class="table-wrap">
+    <table data-sortable>
+      <thead><tr><th>Reason</th><th class="num">Count</th></tr></thead>
+      <tbody>
+        {% for reason, count in refusals %}
+        <tr><td>{{ reason|default:"unspecified" }}</td><td class="num">{{ count }}</td></tr>
+        {% empty %}
+        <tr><td colspan="2" class="empty">No signal was refused.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,22 @@
+
+  GBP_USD · 32000 H1 bars (stored) · purepa
+  ────────────────────────────────────────────────────────────
+  37 trades over 1854 days
+return -15.65%, max drawdown 15.65%
+net -15652.96502 USD, costs 0 USD
+win rate 29.7%
+expectancy -0.421R per trade
+  buy & hold  return 3.03%, max drawdown 26.91%, CAGR 0.59%, Calmar 0.02
+  strategy    Calmar -0.21
+  ! buy & hold returned 3.03% against the strategy's -15.65% — this run did not beat owning the instrument
+  cycles run          31700
+  signals generated   670
+  37 trades were taken
+  refused by risk control:
+    drawdown_limit               489
+    low_score                    135
+    duplicate_position           9
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

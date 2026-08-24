@@ -1,0 +1,345 @@
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='score 18.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='score 28.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='score 35.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='score 18.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='score 35.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='score 44.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='score 49.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='score 47.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='score 45.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='score 42.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='score 24.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='score 22.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='score 8.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='score 29.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 10.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 14.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 44.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 37.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 47.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 17.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 10.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 10.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 34.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 39.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 33.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 34.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 22.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 18.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 18.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 17.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 22.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 20.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 20.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 19.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 21.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 23.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 38.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='already long AMZN and hedging is disabled; close the existing position rather than offsetting it' engine=backtest reason=opposing_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='score 31.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='score 19.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='score 17.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='score 24.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 1.20 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 1.06 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='score 10.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='score 22.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='score 34.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='score 27.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='score 17.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='score 15.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='score 14.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='score 25.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='score 36.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='score 32.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='score 26.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='score 42.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='score 52.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='score 51.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='score 52.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='score 31.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='score 32.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='score 21.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='score 13.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='score 21.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='score 23.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='score 24.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='score 49.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='score 13.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='score 12.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='score 21.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='score 51.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='score 52.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='score 52.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='score 43.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='score 43.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='score 35.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='score 24.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='score 44.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='score 39.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='score 40.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='score 52.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='score 45.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='expected reward:risk of 0.93 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='score 15.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='score 48.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='score 47.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='score 47.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='score 26.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='score 18.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='score 38.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='score 25.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='score 53.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='score 11.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='score 13.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='score 10.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='expected reward:risk of 1.09 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='expected reward:risk of 0.99 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:48 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:48 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:48 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:48 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:48 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:48 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:48 [info     ] signal_refused                 detail='score 12.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:48 [info     ] signal_refused                 detail='score 21.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:49 [info     ] signal_refused                 detail='score 20.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:49 [info     ] signal_refused                 detail='score 33.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:49 [info     ] signal_refused                 detail='score 42.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:49 [info     ] signal_refused                 detail='score 15.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:49 [info     ] signal_refused                 detail='score 21.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:49 [info     ] signal_refused                 detail='score 27.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='score 22.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='score 40.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='score 48.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='score 52.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='score 41.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='score 40.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='expected reward:risk of 1.12 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='score 23.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='score 31.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='score 15.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='score 20.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='score 19.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='score 17.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='score 17.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='score 17.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='score 20.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='score 39.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='score 40.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:52 [info     ] signal_refused                 detail='score 23.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:52 [info     ] signal_refused                 detail='score 26.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:52 [info     ] signal_refused                 detail='score 14.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:52 [info     ] signal_refused                 detail='score 13.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:52 [info     ] signal_refused                 detail='score 20.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:52 [info     ] signal_refused                 detail='score 25.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:52 [info     ] signal_refused                 detail='score 25.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:52 [info     ] signal_refused                 detail='expected reward:risk of 1.10 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:52 [info     ] signal_refused                 detail='score 34.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:52 [info     ] signal_refused                 detail='score 34.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:52 [info     ] signal_refused                 detail='score 24.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:52 [info     ] signal_refused                 detail='score 23.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:53 [info     ] signal_refused                 detail='score 11.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:53 [info     ] signal_refused                 detail='score 12.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:53 [info     ] signal_refused                 detail='score 22.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:53 [info     ] signal_refused                 detail='score 10.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:53 [info     ] signal_refused                 detail='score 43.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='score 17.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='score 17.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='score 17.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='score 42.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='score 44.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='score 24.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='score 21.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:55 [info     ] signal_refused                 detail='score 15.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:55 [info     ] signal_refused                 detail='score 17.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:55 [info     ] signal_refused                 detail='score 31.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:55 [info     ] signal_refused                 detail='score 40.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:55 [info     ] signal_refused                 detail='score 45.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:55 [info     ] signal_refused                 detail='score 48.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:55 [info     ] signal_refused                 detail='score 38.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:55 [info     ] signal_refused                 detail='score 34.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:55 [info     ] signal_refused                 detail='score 26.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:55 [info     ] signal_refused                 detail='score 29.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:55 [info     ] signal_refused                 detail='score 27.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:55 [info     ] signal_refused                 detail='score 27.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:55 [info     ] signal_refused                 detail='score 33.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:55 [info     ] signal_refused                 detail='score 49.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:56 [info     ] signal_refused                 detail='score 37.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:56 [info     ] signal_refused                 detail='score 37.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:56 [info     ] signal_refused                 detail='score 37.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:56 [info     ] signal_refused                 detail='score 19.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:57 [info     ] signal_refused                 detail='score 14.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:57 [info     ] signal_refused                 detail='score 15.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:57 [info     ] signal_refused                 detail='score 17.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:57 [info     ] signal_refused                 detail='score 47.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:57 [info     ] signal_refused                 detail='score 37.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:57 [info     ] signal_refused                 detail='score 37.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:58 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:58 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:58 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:58 [info     ] signal_refused                 detail='score 48.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:58 [info     ] signal_refused                 detail='score 26.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:58 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:58 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:58 [info     ] signal_refused                 detail='expected reward:risk of 0.96 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:59 [info     ] signal_refused                 detail='score 24.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:59 [info     ] signal_refused                 detail='score 28.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:59 [info     ] signal_refused                 detail='score 22.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:59 [info     ] signal_refused                 detail='score 24.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:59 [info     ] signal_refused                 detail='score 21.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:59 [info     ] signal_refused                 detail='score 29.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:59 [info     ] signal_refused                 detail='score 12.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:00 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:00 [info     ] signal_refused                 detail='score 21.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:00 [info     ] signal_refused                 detail='score 4.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:00 [info     ] signal_refused                 detail='score 12.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:00 [info     ] signal_refused                 detail='score 26.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:00 [info     ] signal_refused                 detail='score 34.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:00 [info     ] signal_refused                 detail='score 28.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:00 [info     ] signal_refused                 detail='score 16.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:00 [info     ] signal_refused                 detail='score 16.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:00 [info     ] signal_refused                 detail='score 16.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:00 [info     ] signal_refused                 detail='score 15.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:00 [info     ] signal_refused                 detail='score 14.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:01 [info     ] signal_refused                 detail='score 40.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:01 [info     ] signal_refused                 detail='score 17.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:01 [info     ] signal_refused                 detail='score 15.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:01 [info     ] signal_refused                 detail='score 13.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:01 [info     ] signal_refused                 detail='score 14.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:01 [info     ] signal_refused                 detail='score 35.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:01 [info     ] signal_refused                 detail='score 21.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:01 [info     ] signal_refused                 detail='score 33.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:01 [info     ] signal_refused                 detail='score 35.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:01 [info     ] signal_refused                 detail='score 37.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:01 [info     ] signal_refused                 detail='score 33.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:01 [info     ] signal_refused                 detail='score 35.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:01 [info     ] signal_refused                 detail='score 44.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:01 [info     ] signal_refused                 detail='score 35.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:01 [info     ] signal_refused                 detail='score 31.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:01 [info     ] signal_refused                 detail='score 33.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:01 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:01 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:01 [info     ] signal_refused                 detail='score 26.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:02 [info     ] signal_refused                 detail='score 24.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:02 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:02 [info     ] signal_refused                 detail='score 32.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:02 [info     ] signal_refused                 detail='score 30.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:02 [info     ] signal_refused                 detail='score 29.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:03 [info     ] signal_refused                 detail='score 25.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:03 [info     ] signal_refused                 detail='score 28.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:03 [info     ] signal_refused                 detail='score 30.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:03 [info     ] signal_refused                 detail='score 26.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:03 [info     ] signal_refused                 detail='score 32.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:03 [info     ] signal_refused                 detail='score 27.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:03 [info     ] signal_refused                 detail='score 27.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:03 [info     ] signal_refused                 detail='score 27.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:03 [info     ] signal_refused                 detail='score 24.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:03 [info     ] signal_refused                 detail='score 22.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:03 [info     ] signal_refused                 detail='score 19.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:03 [info     ] signal_refused                 detail='score 20.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:03 [info     ] signal_refused                 detail='score 18.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:04 [info     ] signal_refused                 detail='score 20.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:04 [info     ] signal_refused                 detail='score 20.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:04 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:04 [info     ] signal_refused                 detail='score 54.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:04 [info     ] signal_refused                 detail='score 54.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:04 [info     ] signal_refused                 detail='score 34.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:04 [info     ] signal_refused                 detail='score 27.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:04 [info     ] signal_refused                 detail='score 24.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:04 [info     ] signal_refused                 detail='score 24.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:04 [info     ] signal_refused                 detail='score 24.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:04 [info     ] signal_refused                 detail='score 30.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:04 [info     ] signal_refused                 detail='score 31.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:04 [info     ] signal_refused                 detail='score 29.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:04 [info     ] signal_refused                 detail='score 36.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:04 [info     ] signal_refused                 detail='score 12.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:05 [info     ] signal_refused                 detail='score 25.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:05 [info     ] signal_refused                 detail='score 23.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:05 [info     ] signal_refused                 detail='score 13.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:05 [info     ] signal_refused                 detail='score 14.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:05 [info     ] signal_refused                 detail='score 22.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:05 [info     ] signal_refused                 detail='score 26.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:06 [info     ] signal_refused                 detail='score 40.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:06 [info     ] signal_refused                 detail='score 40.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:06 [info     ] signal_refused                 detail='score 39.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:07 [info     ] signal_refused                 detail='score 41.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:07 [info     ] signal_refused                 detail='score 27.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:07 [info     ] signal_refused                 detail='score 30.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:07 [info     ] signal_refused                 detail='score 26.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:07 [info     ] signal_refused                 detail='score 27.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:07 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:07 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:08 [info     ] signal_refused                 detail='score 41.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:09 [info     ] signal_refused                 detail='score 13.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:09 [info     ] signal_refused                 detail='score 26.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:09 [info     ] signal_refused                 detail='score 17.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:09 [info     ] signal_refused                 detail='score 24.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:10 [info     ] signal_refused                 detail='score 38.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:10 [info     ] signal_refused                 detail='score 40.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:10 [info     ] signal_refused                 detail='score 51.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:11 [info     ] signal_refused                 detail='score 23.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:11 [info     ] signal_refused                 detail='score 23.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:11 [info     ] signal_refused                 detail='score 22.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:11 [info     ] signal_refused                 detail='score 22.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:11 [info     ] signal_refused                 detail='score 25.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:11 [info     ] signal_refused                 detail='score 28.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:12 [info     ] signal_refused                 detail='score 17.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:12 [info     ] signal_refused                 detail='score 25.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+2026-08-22 18:00:12 [info     ] signal_refused                 detail='score 15.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AMZN
+
+  AMZN · 13411 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  2 trades over 1915 days
+return -2.08%, max drawdown 2.25%
+net -2082.46 USD, costs 0 USD
+win rate 0.0%
+expectancy -1.005R per trade
+  cycles run          13111
+  signals generated   325
+  2 trades were taken
+  refused by risk control:
+    low_score                    263
+    poor_reward_risk             48
+    duplicate_position           11
+    opposing_position            1
+  ! only 2 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=patterns symbol=AMZN gate=55

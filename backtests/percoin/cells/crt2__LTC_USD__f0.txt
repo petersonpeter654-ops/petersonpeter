@@ -1,0 +1,20 @@
+
+  LTC_USD · 6000 H1 bars (stored) · crt2
+  ────────────────────────────────────────────────────────────
+  132 trades over 220 days
+return -17.31%, max drawdown 18.88%
+net -17313.4378 USD, costs 0 USD
+win rate 39.7%
+expectancy -0.138R per trade
+  buy & hold  return -37.22%, max drawdown 55.59%
+  cycles run          5100
+  signals generated   179
+  132 trades were taken
+  refused by risk control:
+    duplicate_position           40
+    opposing_position            7
+  ! the run covers 220 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

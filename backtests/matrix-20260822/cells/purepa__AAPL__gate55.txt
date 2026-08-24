@@ -1,0 +1,165 @@
+2026-08-22 17:47:30 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:30 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:31 [info     ] signal_refused                 detail='score 53.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:31 [info     ] signal_refused                 detail='score 47.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:31 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:31 [info     ] signal_refused                 detail='score 54.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:31 [info     ] signal_refused                 detail='score 54.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:31 [info     ] signal_refused                 detail='score 51.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:31 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:32 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:32 [info     ] signal_refused                 detail='score 47.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:33 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:33 [info     ] signal_refused                 detail='score 52.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:33 [info     ] signal_refused                 detail='score 52.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:34 [info     ] signal_refused                 detail='score 45.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:34 [info     ] signal_refused                 detail='score 55.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:34 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:34 [info     ] signal_refused                 detail='score 43.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:34 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:34 [info     ] signal_refused                 detail='score 43.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:35 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:36 [info     ] signal_refused                 detail='score 53.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:36 [info     ] signal_refused                 detail='score 54.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:37 [info     ] signal_refused                 detail='score 46.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:37 [info     ] signal_refused                 detail='score 46.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:37 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:37 [info     ] signal_refused                 detail='score 51.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:37 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:37 [info     ] signal_refused                 detail='score 50.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:37 [info     ] signal_refused                 detail='score 45.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:37 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:38 [info     ] signal_refused                 detail='score 45.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:38 [info     ] signal_refused                 detail='score 45.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:38 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:38 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:39 [info     ] signal_refused                 detail='score 45.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:39 [info     ] signal_refused                 detail='score 48.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:39 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:39 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:40 [info     ] signal_refused                 detail='score 45.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:40 [info     ] signal_refused                 detail='score 46.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:40 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:41 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:42 [info     ] signal_refused                 detail='score 54.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:42 [info     ] signal_refused                 detail='score 54.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:42 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:43 [info     ] signal_refused                 detail='score 45.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:43 [info     ] signal_refused                 detail='score 51.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:43 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:43 [info     ] signal_refused                 detail='score 46.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:43 [info     ] signal_refused                 detail='score 48.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:44 [info     ] signal_refused                 detail='score 43.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:44 [info     ] signal_refused                 detail='score 52.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:45 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:45 [info     ] signal_refused                 detail='score 49.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:45 [info     ] signal_refused                 detail='score 44.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:47 [info     ] signal_refused                 detail='score 45.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:49 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:50 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:50 [info     ] signal_refused                 detail='score 51.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:51 [info     ] signal_refused                 detail='score 46.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:51 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:51 [info     ] signal_refused                 detail='score 43.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:51 [info     ] signal_refused                 detail='score 47.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:51 [info     ] signal_refused                 detail='score 43.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:51 [info     ] signal_refused                 detail='score 53.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:51 [info     ] signal_refused                 detail='score 47.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:52 [info     ] signal_refused                 detail='score 43.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:52 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:52 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:52 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:52 [info     ] signal_refused                 detail='score 48.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:52 [info     ] signal_refused                 detail='score 48.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:53 [info     ] signal_refused                 detail='score 50.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:54 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:54 [info     ] signal_refused                 detail='score 51.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:56 [info     ] signal_refused                 detail='score 50.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:56 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:57 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:57 [info     ] signal_refused                 detail='score 33.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:57 [info     ] signal_refused                 detail='score 48.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:58 [info     ] signal_refused                 detail='score 46.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:58 [info     ] signal_refused                 detail='score 46.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:58 [info     ] signal_refused                 detail='score 51.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:58 [info     ] signal_refused                 detail='score 52.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:58 [info     ] signal_refused                 detail='score 54.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:59 [info     ] signal_refused                 detail='score 49.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:47:59 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:00 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:00 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:00 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:00 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:00 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:01 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:01 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:01 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:01 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:01 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:02 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:02 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:02 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:02 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:02 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:02 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:02 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:02 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:03 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:03 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:03 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:03 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:03 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:03 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:03 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:03 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:03 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:03 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:03 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:04 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:04 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:04 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:04 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:04 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:04 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:04 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:05 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:05 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:05 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:05 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:05 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:06 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:06 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:07 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:07 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:07 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:08 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:08 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:08 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:09 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:12 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:12 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:12 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:12 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:12 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:12 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+2026-08-22 17:48:12 [info     ] signal_refused                 detail='equity is 17.0% below its peak of 112324.86 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=pure_price_action symbol=AAPL
+
+  AAPL · 13479 H1 bars (stored) · purepa
+  ────────────────────────────────────────────────────────────
+  87 trades over 2015 days
+return -6.78%, max drawdown 17.01%
+net -6777.71 USD, costs 0 USD
+win rate 43.7%
+expectancy -0.071R per trade
+  cycles run          13179
+  signals generated   232
+  87 trades were taken
+  refused by risk control:
+    low_score                    77
+    drawdown_limit               57
+    duplicate_position           11
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=purepa symbol=AAPL gate=55

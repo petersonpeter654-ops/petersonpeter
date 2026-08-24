@@ -1,0 +1,19 @@
+
+  BTC_USD · 32000 H1 bars (stored) · breakout
+  ────────────────────────────────────────────────────────────
+  30 trades over 1320 days
+return -12.66%, max drawdown 15.79%
+net -12658.1139279 USD, costs 0 USD
+win rate 23.3%
+expectancy -0.413R per trade
+  cycles run          31700
+  signals generated   767
+  30 trades were taken
+  refused by risk control:
+    drawdown_limit               667
+    low_score                    70
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=breakout symbol=BTC_USD spread=2.0

@@ -1,0 +1,23 @@
+
+  SOL_USD · 6000 H1 bars (stored) · regime+trend
+  ────────────────────────────────────────────────────────────
+  28 trades over 212 days
+return 381.22%, max drawdown 31.93%
+net 381217.94615 USD, costs 0 USD
+win rate 21.4%
+expectancy 3.506R per trade
+  buy & hold  return 390.57%, max drawdown 40.78%
+  ! buy & hold returned 390.57% against the strategy's 381.22% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   3443
+  28 trades were taken
+  refused by risk control:
+    duplicate_position           3399
+    opposing_position            16
+  ! only 28 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 212 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 31.9%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

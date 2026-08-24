@@ -1,0 +1,21 @@
+
+  AAPL · 5958 H1 bars (stored) · trend
+  ────────────────────────────────────────────────────────────
+  33 trades over 738 days
+return 11.45%, max drawdown 3.96%
+net 11447.44 USD, costs 0 USD
+win rate 60.6%
+expectancy 0.329R per trade
+  buy & hold  return 166.99%, max drawdown 32.62%, CAGR 62.53%, Calmar 1.92
+  strategy    Calmar 1.39
+  ! buy & hold returned 166.99% against the strategy's 11.45% — this run did not beat owning the instrument
+  cycles run          5058
+  signals generated   108
+  33 trades were taken
+  refused by risk control:
+    duplicate_position           72
+    opposing_position            3
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,21 @@
+
+  LTC_USD · 9000 H1 bars (stored) · reversion
+  ────────────────────────────────────────────────────────────
+  6 trades over 337 days
+return 0.71%, max drawdown 3.24%
+net 709.8279 USD, costs 0 USD
+win rate 66.7%
+expectancy 0.299R per trade
+  buy & hold  return 25.13%, max drawdown 55.76%
+  ! buy & hold returned 25.13% against the strategy's 0.71% — this run did not beat owning the instrument
+  cycles run          8100
+  signals generated   7
+  6 trades were taken
+  refused by risk control:
+    poor_reward_risk             1
+  ! only 6 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 337 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

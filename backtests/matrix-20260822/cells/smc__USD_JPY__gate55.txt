@@ -1,0 +1,38 @@
+2026-08-22 17:35:26 [info     ] signal_refused                 detail='score 37.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=USD_JPY
+2026-08-22 17:35:26 [info     ] signal_refused                 detail='score 36.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=USD_JPY
+2026-08-22 17:35:26 [info     ] signal_refused                 detail='score 36.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=USD_JPY
+2026-08-22 17:35:32 [info     ] signal_refused                 detail='score 47.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=USD_JPY
+2026-08-22 17:35:32 [info     ] signal_refused                 detail='score 48.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=USD_JPY
+2026-08-22 17:35:40 [info     ] signal_refused                 detail='score 38.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=USD_JPY
+2026-08-22 17:35:40 [info     ] signal_refused                 detail='score 37.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=USD_JPY
+2026-08-22 17:35:50 [info     ] signal_refused                 detail='score 43.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=USD_JPY
+2026-08-22 17:35:58 [info     ] signal_refused                 detail='score 37.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=USD_JPY
+2026-08-22 17:35:58 [info     ] signal_refused                 detail='score 32.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=USD_JPY
+2026-08-22 17:35:58 [info     ] signal_refused                 detail='score 32.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=USD_JPY
+2026-08-22 17:36:30 [info     ] signal_refused                 detail='score 43.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=USD_JPY
+2026-08-22 17:37:21 [info     ] signal_refused                 detail='score 36.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=USD_JPY
+2026-08-22 17:37:21 [info     ] signal_refused                 detail='score 34.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=USD_JPY
+2026-08-22 17:37:21 [info     ] signal_refused                 detail='score 33.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=USD_JPY
+2026-08-22 17:37:21 [info     ] signal_refused                 detail='score 33.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=USD_JPY
+2026-08-22 17:38:12 [info     ] signal_refused                 detail='score 35.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=USD_JPY
+2026-08-22 17:38:47 [info     ] signal_refused                 detail='score 32.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=USD_JPY
+2026-08-22 17:39:29 [info     ] signal_refused                 detail='score 47.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=USD_JPY
+
+  USD_JPY · 32000 H1 bars (stored) · smc
+  ────────────────────────────────────────────────────────────
+  2 trades over 1857 days
+return -0.03%, max drawdown 0.94%
+net -29.1580067835356681106621974 USD, costs 0E-30 USD
+win rate 50.0%
+expectancy 0.043R per trade
+  cycles run          31700
+  signals generated   21
+  2 trades were taken
+  refused by risk control:
+    low_score                    19
+  ! only 2 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=smc symbol=USD_JPY gate=55

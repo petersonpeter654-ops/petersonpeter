@@ -1,0 +1,21 @@
+
+  SOL_USD · 6000 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  4 trades over 212 days
+return -4.93%, max drawdown 7.87%
+net -4930.00570 USD, costs 0 USD
+win rate 25.0%
+expectancy -0.274R per trade
+  buy & hold  return -48.26%, max drawdown 80.11%
+  cycles run          5100
+  signals generated   149
+  4 trades were taken
+  refused by risk control:
+    poor_reward_risk             139
+    duplicate_position           6
+  ! only 4 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 212 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

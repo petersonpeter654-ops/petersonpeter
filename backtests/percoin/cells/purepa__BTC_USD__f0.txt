@@ -1,0 +1,19 @@
+
+  BTC_USD · 6000 H1 bars (stored) · purepa
+  ────────────────────────────────────────────────────────────
+  88 trades over 212 days
+return -8.07%, max drawdown 12.82%
+net -8070.9312001 USD, costs 0 USD
+win rate 33.0%
+expectancy -0.137R per trade
+  buy & hold  return -30.46%, max drawdown 40.39%
+  cycles run          5100
+  signals generated   109
+  88 trades were taken
+  refused by risk control:
+    duplicate_position           21
+  ! the run covers 212 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,27 @@
+2026-08-22 17:36:54 [info     ] signal_refused                 detail='already holding 1 position(s) in BTC_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=smc_reversal symbol=BTC_USD
+2026-08-22 17:37:08 [info     ] signal_refused                 detail='already holding 1 position(s) in BTC_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=smc_reversal symbol=BTC_USD
+2026-08-22 17:37:12 [info     ] signal_refused                 detail='already holding 1 position(s) in BTC_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=smc_reversal symbol=BTC_USD
+2026-08-22 17:37:22 [info     ] signal_refused                 detail='already holding 1 position(s) in BTC_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=smc_reversal symbol=BTC_USD
+2026-08-22 17:37:22 [info     ] signal_refused                 detail='already holding 1 position(s) in BTC_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=smc_reversal symbol=BTC_USD
+2026-08-22 17:38:18 [info     ] signal_refused                 detail='already holding 1 position(s) in BTC_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=smc_reversal symbol=BTC_USD
+2026-08-22 17:38:18 [info     ] signal_refused                 detail='already holding 1 position(s) in BTC_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=smc_reversal symbol=BTC_USD
+2026-08-22 17:40:13 [info     ] signal_refused                 detail='already holding 1 position(s) in BTC_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=smc_reversal symbol=BTC_USD
+
+  BTC_USD · 32000 H1 bars (stored) · smc
+  ────────────────────────────────────────────────────────────
+  12 trades over 1320 days
+return 1.89%, max drawdown 3.34%
+net 1885.7898298 USD, costs 0 USD
+win rate 41.7%
+expectancy 0.135R per trade
+  cycles run          31700
+  signals generated   20
+  12 trades were taken
+  refused by risk control:
+    duplicate_position           8
+  ! only 12 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=smc symbol=BTC_USD gate=0

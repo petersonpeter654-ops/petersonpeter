@@ -1,0 +1,22 @@
+
+  USD_JPY · 32000 H1 bars (stored) · regime
+  ────────────────────────────────────────────────────────────
+  4 trades over 1822 days
+return 119.71%, max drawdown 26.56%
+net 119714.7396134563863873649354 USD, costs 0E-30 USD
+win rate 25.0%
+expectancy 29.301R per trade
+  buy & hold  return 50.28%, max drawdown 15.94%, CAGR 8.50%, Calmar 0.53
+  strategy    Calmar 0.64
+  cycles run          31100
+  signals generated   20767
+  4 trades were taken
+  refused by risk control:
+    duplicate_position           19610
+    drawdown_limit               1153
+  ! only 4 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! peak-to-trough drawdown reached 26.6%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

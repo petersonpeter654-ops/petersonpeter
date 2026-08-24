@@ -1,0 +1,39 @@
+[error    ] command_failed                 [apex.cli] command=backtest ts=2026-08-23T18:17:19.752752Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/cli.py", line 874, in main
+    return asyncio.run(asynchronous[args.command](args))
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 196, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 119, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/cli.py", line 606, in cmd_backtest
+    result = await runner.run(warmup_bars=args.warmup)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/peterson/newpro/src/apex/backtest/runner.py", line 194, in run
+    result = await self.engine.run_cycle(session)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 251, in run_cycle
+    await self._act_on_signals(proposals, session, now, result)
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 482, in _act_on_signals
+    state = self.portfolio.to_risk_state(session, at=now, prices=prices)
+  File "/home/peterson/newpro/src/apex/application/portfolio.py", line 184, in to_risk_state
+    return RiskState(
+        equity=snapshot.equity,
+    ...<6 lines>...
+        open_notional=self.open_notional(at, prices=prices),
+    )
+  File "<string>", line 11, in __init__
+  File "/home/peterson/newpro/src/apex/domain/risk/manager.py", line 95, in __post_init__
+    raise DomainError(
+        f"equity must be positive to size anything, got {self.equity}"
+    )
+apex.errors.DomainError: equity must be positive to size anything, got -4250.3980 USD
+error: equity must be positive to size anything, got -4250.3980 USD
+
+EXIT_CODE=1

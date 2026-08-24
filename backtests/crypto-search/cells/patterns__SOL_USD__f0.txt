@@ -1,0 +1,22 @@
+
+  SOL_USD · 9000 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  8 trades over 803 days
+return 12.03%, max drawdown 7.22%
+net 12031.08929 USD, costs 0 USD
+win rate 50.0%
+expectancy 0.109R per trade
+  buy & hold  return -34.44%, max drawdown 74.40%, CAGR -17.46%, Calmar -0.23
+  strategy    Calmar 0.73
+  cycles run          8100
+  signals generated   203
+  8 trades were taken
+  refused by risk control:
+    poor_reward_risk             172
+    duplicate_position           19
+    opposing_position            4
+  ! only 8 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

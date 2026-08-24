@@ -1,0 +1,21 @@
+
+  XAG_USD · 9000 H1 bars (stored) · regime
+  ────────────────────────────────────────────────────────────
+  70 trades over 502 days
+return 0.37%, max drawdown 21.33%
+net 370.599 USD, costs 0 USD
+win rate 11.4%
+expectancy -0.067R per trade
+  buy & hold  return 36.23%, max drawdown 17.75%, CAGR 25.21%, Calmar 1.42
+  strategy    Calmar 0.01
+  ! buy & hold returned 36.23% against the strategy's 0.37% — this run did not beat owning the instrument
+  cycles run          8100
+  signals generated   4768
+  70 trades were taken
+  refused by risk control:
+    duplicate_position           4698
+  ! peak-to-trough drawdown reached 21.3%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

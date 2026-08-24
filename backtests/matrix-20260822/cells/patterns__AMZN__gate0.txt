@@ -1,0 +1,334 @@
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 1.48 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 1.46 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 1.27 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:21 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:21 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:21 [info     ] signal_refused                 detail='expected reward:risk of 0.80 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.92 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.80 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 1.11 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 1.04 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 1.27 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 1.25 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 1.11 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='expected reward:risk of 0.92 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='expected reward:risk of 0.80 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='expected reward:risk of 0.94 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='already long AMZN and hedging is disabled; close the existing position rather than offsetting it' engine=backtest reason=opposing_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='expected reward:risk of 1.47 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='expected reward:risk of 1.20 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='expected reward:risk of 1.06 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='expected reward:risk of 0.96 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='expected reward:risk of 0.94 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='expected reward:risk of 0.99 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 1.23 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='expected reward:risk of 1.35 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='expected reward:risk of 1.08 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='expected reward:risk of 0.92 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='expected reward:risk of 1.43 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='expected reward:risk of 1.04 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='expected reward:risk of 1.00 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='expected reward:risk of 0.98 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='expected reward:risk of 0.94 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='expected reward:risk of 0.92 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='expected reward:risk of 0.93 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='expected reward:risk of 0.80 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='expected reward:risk of 1.45 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:29 [info     ] signal_refused                 detail='expected reward:risk of 0.98 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:29 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:29 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:29 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:29 [info     ] signal_refused                 detail='expected reward:risk of 0.92 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:29 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:29 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 1.09 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.99 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 1.21 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 1.00 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='expected reward:risk of 1.09 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='expected reward:risk of 1.08 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 1.12 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 1.33 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 0.94 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 1.29 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:32 [info     ] signal_refused                 detail='expected reward:risk of 1.20 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='expected reward:risk of 1.16 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='expected reward:risk of 1.26 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='expected reward:risk of 1.10 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='expected reward:risk of 0.80 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:34 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:34 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:34 [info     ] signal_refused                 detail='expected reward:risk of 1.00 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:34 [info     ] signal_refused                 detail='expected reward:risk of 1.02 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:34 [info     ] signal_refused                 detail='expected reward:risk of 1.04 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:34 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:34 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='expected reward:risk of 1.06 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='expected reward:risk of 0.99 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='expected reward:risk of 1.07 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='expected reward:risk of 0.93 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:37 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:37 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:37 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:37 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:37 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='expected reward:risk of 1.09 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='expected reward:risk of 0.80 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='expected reward:risk of 0.96 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='expected reward:risk of 0.93 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 1.43 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 0.93 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 0.93 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 1.10 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 0.80 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 1.18 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 1.17 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='already holding 1 position(s) in AMZN; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 1.25 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 1.05 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 1.16 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.92 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.94 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.94 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.93 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.80 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 1.29 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 1.31 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 1.34 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='expected reward:risk of 1.07 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='expected reward:risk of 1.09 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='expected reward:risk of 0.80 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='expected reward:risk of 0.80 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='already long AMZN and hedging is disabled; close the existing position rather than offsetting it' engine=backtest reason=opposing_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='already long AMZN and hedging is disabled; close the existing position rather than offsetting it' engine=backtest reason=opposing_position strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='expected reward:risk of 1.12 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:48 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:48 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:48 [info     ] signal_refused                 detail='expected reward:risk of 0.85 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:48 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:48 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:48 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:48 [info     ] signal_refused                 detail='expected reward:risk of 1.01 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:49 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:49 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+2026-08-22 17:59:49 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AMZN
+
+  AMZN · 13411 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  12 trades over 1915 days
+return 2.98%, max drawdown 3.75%
+net 2981.10 USD, costs 0 USD
+win rate 58.3%
+expectancy 0.151R per trade
+  cycles run          13111
+  signals generated   325
+  12 trades were taken
+  refused by risk control:
+    poor_reward_risk             287
+    duplicate_position           23
+    opposing_position            3
+  ! only 12 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=patterns symbol=AMZN gate=0

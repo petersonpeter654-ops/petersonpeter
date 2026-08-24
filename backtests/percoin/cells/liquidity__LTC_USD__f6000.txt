@@ -1,0 +1,22 @@
+
+  LTC_USD · 6000 H1 bars (stored) · liquidity
+  ────────────────────────────────────────────────────────────
+  192 trades over 230 days
+return -22.51%, max drawdown 49.42%
+net -22506.5447 USD, costs 0 USD
+win rate 49.0%
+expectancy 0.036R per trade
+  buy & hold  return -33.72%, max drawdown 50.71%
+  cycles run          5100
+  signals generated   461
+  192 trades were taken
+  refused by risk control:
+    duplicate_position           161
+    poor_reward_risk             65
+    opposing_position            43
+  ! the run covers 230 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 49.4%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

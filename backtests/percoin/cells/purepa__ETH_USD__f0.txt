@@ -1,0 +1,20 @@
+
+  ETH_USD · 6000 H1 bars (stored) · purepa
+  ────────────────────────────────────────────────────────────
+  88 trades over 212 days
+return -1.53%, max drawdown 16.27%
+net -1533.283822 USD, costs 0 USD
+win rate 38.6%
+expectancy -0.067R per trade
+  buy & hold  return -41.00%, max drawdown 55.03%
+  cycles run          5100
+  signals generated   106
+  88 trades were taken
+  refused by risk control:
+    duplicate_position           17
+    opposing_position            1
+  ! the run covers 212 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

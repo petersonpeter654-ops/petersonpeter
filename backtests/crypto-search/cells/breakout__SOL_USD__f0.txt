@@ -1,0 +1,21 @@
+
+  SOL_USD · 9000 H1 bars (stored) · breakout
+  ────────────────────────────────────────────────────────────
+  164 trades over 803 days
+return 1.65%, max drawdown 30.40%
+net 1652.71713 USD, costs 0 USD
+win rate 40.9%
+expectancy -0.010R per trade
+  buy & hold  return -34.44%, max drawdown 74.40%, CAGR -17.46%, Calmar -0.23
+  strategy    Calmar 0.02
+  cycles run          8100
+  signals generated   209
+  164 trades were taken
+  refused by risk control:
+    duplicate_position           40
+    opposing_position            5
+  ! peak-to-trough drawdown reached 30.4%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

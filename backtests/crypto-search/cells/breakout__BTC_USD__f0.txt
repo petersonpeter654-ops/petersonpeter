@@ -1,0 +1,21 @@
+
+  BTC_USD · 9000 H1 bars (stored) · breakout
+  ────────────────────────────────────────────────────────────
+  172 trades over 337 days
+return -4.20%, max drawdown 26.22%
+net -4203.5503938 USD, costs 0 USD
+win rate 40.1%
+expectancy -0.040R per trade
+  buy & hold  return -44.88%, max drawdown 53.83%
+  cycles run          8100
+  signals generated   222
+  172 trades were taken
+  refused by risk control:
+    duplicate_position           43
+    opposing_position            7
+  ! the run covers 337 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 26.2%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

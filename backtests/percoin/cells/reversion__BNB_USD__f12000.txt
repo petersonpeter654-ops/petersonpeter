@@ -1,0 +1,20 @@
+
+  BNB_USD · 6000 H1 bars (stored) · reversion
+  ────────────────────────────────────────────────────────────
+  3 trades over 212 days
+return 0.35%, max drawdown 0.88%
+net 354.6198 USD, costs 0 USD
+win rate 33.3%
+expectancy -0.324R per trade
+  buy & hold  return -7.81%, max drawdown 40.90%
+  cycles run          5100
+  signals generated   4
+  3 trades were taken
+  refused by risk control:
+    duplicate_position           1
+  ! only 3 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 212 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

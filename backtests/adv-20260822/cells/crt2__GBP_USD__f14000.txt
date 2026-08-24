@@ -1,0 +1,22 @@
+
+  GBP_USD · 7000 H1 bars (stored) · crt2
+  ────────────────────────────────────────────────────────────
+  64 trades over 388 days
+return -14.25%, max drawdown 15.10%
+net -14247.34090 USD, costs 0 USD
+win rate 30.2%
+expectancy -0.361R per trade
+  buy & hold  return 2.18%, max drawdown 8.25%, CAGR 2.05%, Calmar 0.25
+  strategy    Calmar -0.89
+  ! buy & hold returned 2.18% against the strategy's -14.25% — this run did not beat owning the instrument
+  cycles run          6600
+  signals generated   196
+  64 trades were taken
+  refused by risk control:
+    drawdown_limit               107
+    duplicate_position           24
+    opposing_position            1
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

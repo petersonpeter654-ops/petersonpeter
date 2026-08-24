@@ -1,0 +1,23 @@
+
+  EUR_USD · 7000 H1 bars (stored) · liquidity
+  ────────────────────────────────────────────────────────────
+  83 trades over 388 days
+return -11.39%, max drawdown 15.16%
+net -11393.31539 USD, costs 0 USD
+win rate 39.8%
+expectancy -0.204R per trade
+  buy & hold  return -0.35%, max drawdown 7.15%, CAGR -0.33%, Calmar -0.05
+  strategy    Calmar -0.71
+  ! buy & hold returned -0.35% against the strategy's -11.39% — this run did not beat owning the instrument
+  cycles run          6600
+  signals generated   475
+  83 trades were taken
+  refused by risk control:
+    drawdown_limit               290
+    duplicate_position           47
+    opposing_position            31
+    poor_reward_risk             24
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

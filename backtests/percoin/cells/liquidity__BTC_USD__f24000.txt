@@ -1,0 +1,23 @@
+
+  BTC_USD · 6000 H1 bars (stored) · liquidity
+  ────────────────────────────────────────────────────────────
+  208 trades over 212 days
+return -23.19%, max drawdown 26.30%
+net -23191.1871467 USD, costs 0 USD
+win rate 37.0%
+expectancy -0.179R per trade
+  buy & hold  return 35.16%, max drawdown 20.97%
+  ! buy & hold returned 35.16% against the strategy's -23.19% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   582
+  208 trades were taken
+  refused by risk control:
+    duplicate_position           221
+    opposing_position            91
+    poor_reward_risk             62
+  ! the run covers 212 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 26.3%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

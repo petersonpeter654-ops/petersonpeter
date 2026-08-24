@@ -1,0 +1,56 @@
+2026-08-22 17:29:26 [info     ] signal_refused                 detail='already holding 1 position(s) in USD_JPY; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:29:30 [info     ] signal_refused                 detail='already holding 1 position(s) in USD_JPY; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:29:31 [info     ] signal_refused                 detail='already holding 1 position(s) in USD_JPY; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:29:32 [info     ] signal_refused                 detail='already holding 1 position(s) in USD_JPY; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:29:50 [info     ] signal_refused                 detail='expected reward:risk of 0.95 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:30:20 [info     ] signal_refused                 detail='expected reward:risk of 1.38 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:30:30 [info     ] signal_refused                 detail='already holding 1 position(s) in USD_JPY; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:30:31 [info     ] signal_refused                 detail='already holding 1 position(s) in USD_JPY; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:30:44 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:30:52 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:30:52 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:30:53 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:30:53 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:30:53 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:30:53 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:30:53 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:30:58 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:31:20 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:31:39 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:32:03 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:32:10 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:32:11 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:32:12 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:32:12 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:32:17 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:32:17 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:32:17 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:32:19 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:32:19 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:32:19 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:32:20 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:32:41 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:32:46 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:32:50 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:33:20 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+2026-08-22 17:33:27 [info     ] signal_refused                 detail='equity is 15.2% below its peak of 100000 USD, at or past the 15.0% limit' engine=backtest reason=drawdown_limit strategy=mean_reversion symbol=USD_JPY
+
+  USD_JPY · 32000 H1 bars (stored) · reversion
+  ────────────────────────────────────────────────────────────
+  37 trades over 1857 days
+return -15.21%, max drawdown 15.21%
+net -15205.72795380634500958257544 USD, costs 0E-30 USD
+win rate 21.6%
+expectancy -0.583R per trade
+  cycles run          31700
+  signals generated   73
+  37 trades were taken
+  refused by risk control:
+    drawdown_limit               28
+    duplicate_position           6
+    poor_reward_risk             2
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=reversion symbol=USD_JPY gate=0

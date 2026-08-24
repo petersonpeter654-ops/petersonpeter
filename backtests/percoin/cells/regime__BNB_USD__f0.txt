@@ -1,0 +1,20 @@
+
+  BNB_USD · 6000 H1 bars (stored) · regime
+  ────────────────────────────────────────────────────────────
+  57 trades over 234 days
+return -4.77%, max drawdown 27.68%
+net -4770.4697 USD, costs 0 USD
+win rate 7.0%
+expectancy 0.018R per trade
+  buy & hold  return -30.60%, max drawdown 45.82%
+  cycles run          5100
+  signals generated   2571
+  57 trades were taken
+  refused by risk control:
+    duplicate_position           2514
+  ! the run covers 234 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 27.7%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

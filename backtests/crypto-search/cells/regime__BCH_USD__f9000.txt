@@ -1,0 +1,21 @@
+
+  BCH_USD · 9000 H1 bars (stored) · regime
+  ────────────────────────────────────────────────────────────
+  82 trades over 337 days
+return -16.69%, max drawdown 54.09%
+net -16689.0804 USD, costs 0 USD
+win rate 9.8%
+expectancy -0.010R per trade
+  buy & hold  return 39.21%, max drawdown 60.67%
+  ! buy & hold returned 39.21% against the strategy's -16.69% — this run did not beat owning the instrument
+  cycles run          8100
+  signals generated   4323
+  82 trades were taken
+  refused by risk control:
+    duplicate_position           4241
+  ! the run covers 337 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 54.1%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,28 @@
+2026-08-22 17:35:22 [info     ] signal_refused                 detail='score 37.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=EUR_USD
+2026-08-22 17:35:22 [info     ] signal_refused                 detail='score 33.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=EUR_USD
+2026-08-22 17:35:22 [info     ] signal_refused                 detail='score 33.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=EUR_USD
+2026-08-22 17:35:22 [info     ] signal_refused                 detail='score 33.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=EUR_USD
+2026-08-22 17:35:27 [info     ] signal_refused                 detail='score 34.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=EUR_USD
+2026-08-22 17:35:30 [info     ] signal_refused                 detail='score 35.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=EUR_USD
+2026-08-22 17:35:41 [info     ] signal_refused                 detail='score 48.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=EUR_USD
+2026-08-22 17:38:02 [info     ] signal_refused                 detail='score 36.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=EUR_USD
+2026-08-22 17:38:43 [info     ] signal_refused                 detail='score 54.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=smc_reversal symbol=EUR_USD
+
+  EUR_USD · 32000 H1 bars (stored) · smc
+  ────────────────────────────────────────────────────────────
+  5 trades over 1857 days
+return -2.31%, max drawdown 2.50%
+net -2310.78017 USD, costs 0 USD
+win rate 20.0%
+expectancy -0.563R per trade
+  cycles run          31700
+  signals generated   14
+  5 trades were taken
+  refused by risk control:
+    low_score                    9
+  ! only 5 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=smc symbol=EUR_USD gate=55

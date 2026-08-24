@@ -1,0 +1,22 @@
+
+  LTC_USD · 6000 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  9 trades over 230 days
+return -8.08%, max drawdown 19.60%
+net -8078.0393 USD, costs 0 USD
+win rate 66.7%
+expectancy -0.660R per trade
+  buy & hold  return -33.72%, max drawdown 50.71%
+  cycles run          5100
+  signals generated   166
+  9 trades were taken
+  refused by risk control:
+    poor_reward_risk             130
+    duplicate_position           26
+    opposing_position            1
+  ! only 9 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 230 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

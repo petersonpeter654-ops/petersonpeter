@@ -1,0 +1,146 @@
+[project]
+name = "apex"
+version = "0.1.0"
+description = "Multi-engine algorithmic trading system (forex, equities, crypto) with a web control plane."
+requires-python = ">=3.12"
+license = { text = "Proprietary" }
+
+dependencies = [
+    # ── Configuration & validation ──────────────────────────────
+    "pydantic>=2.9",
+    "pydantic-settings>=2.5",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+    # ── Logging ─────────────────────────────────────────────────
+    "structlog>=24.4",
+    # ── Persistence and web ─────────────────────────────────────
+    # Django owns both. The ORM defines the schema and its migrations apply it;
+    # the same models back the dashboard, the control plane and the admin.
+    "django>=5.1",
+    "psycopg[binary]>=3.2",
+    # ── Web ─────────────────────────────────────────────────────
+    "uvicorn[standard]>=0.32",
+    "argon2-cffi>=23.1",
+    # ── HTTP client ─────────────────────────────────────────────
+    "httpx>=0.27",
+    # ── Timezone data (not guaranteed present on slim images) ───
+    "tzdata>=2024.2",
+    "whitenoise>=6.12.0",
+]
+
+[project.scripts]
+apex = "apex.cli:main"
+
+[project.optional-dependencies]
+brokers = [
+    "oandapyV20>=0.7.2",
+    "alpaca-py>=0.34",
+]
+# MetaTrader5 itself is absent from every extra on purpose: it is Windows-only
+# and would make `uv sync` fail on the Linux hosts that run everything else.
+# A Windows host installs it directly; a Linux host installs this instead and
+# reaches a terminal under Wine over the bridge.
+mt5-bridge = [
+    # Pinned exactly, not floored. 1.0.3 is a thin RPyC client that connects to a
+    # server already listening; 1.1.x replaced that with a container manager that
+    # builds and starts its own MT5 image, which is a different deployment model
+    # and would take over process lifecycle this system owns elsewhere.
+    "mt5linux==1.0.3",
+]
+dev = [
+    "pytest>=8.3",
+    "pytest-asyncio>=0.24",
+    "pytest-cov>=6.0",
+    "ruff>=0.7",
+    "mypy>=1.13",
+    "types-PyYAML",
+    "django-stubs[compatible-mypy]>=6.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/apex"]
+
+# ─────────────────────────────────────────────────────────────────
+# Lint
+# ─────────────────────────────────────────────────────────────────
+[tool.ruff]
+# Alembic writes these; reformatting them would obscure what it generated.
+extend-exclude = [
+    # Django writes migrations; reformatting them would obscure what was
+    # generated, and a hand-edited migration is a migration nobody can
+    # regenerate to check.
+    "src/apex/storage/migrations",
+]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E", "W",   # pycodestyle
+    "F",        # pyflakes
+    "I",        # isort
+    "N",        # pep8-naming
+    "UP",       # pyupgrade
+    "B",        # bugbear
+    "C4",       # comprehensions
+    "SIM",      # simplify
+    "RET",      # return
+    "ARG",      # unused arguments
+    "PTH",      # use pathlib
+    "ERA",      # commented-out code
+    "TRY",      # exception anti-patterns
+    "RUF",
+]
+ignore = [
+    "TRY003",   # long messages outside exception class — we want readable errors
+    "B008",     # function call in default arg — FastAPI Depends() idiom
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["ARG", "S101"]
+# Django's Meta is a class of mutable defaults by design, and its settings
+# module is a flat namespace of them. RUF012 wants ClassVar on every one, which
+# would put a type annotation on configuration nobody reads as typed.
+"src/apex/storage/models.py" = ["RUF012"]
+"src/apex/settings.py" = ["RUF012"]
+
+# ─────────────────────────────────────────────────────────────────
+# Types
+# ─────────────────────────────────────────────────────────────────
+[tool.mypy]
+python_version = "3.12"
+strict = true
+# Tests are type-checked too. They are the executable specification of every
+# invariant in this system, and an untyped test can assert against a value
+# whose type nobody checked.
+files = ["src", "tests"]
+# Generated, checked in as generated, and annotating them would mean
+# hand-editing files whose whole value is that they can be regenerated and
+# compared against the models.
+exclude = ["^src/apex/storage/migrations/"]
+warn_unreachable = true
+disallow_any_generics = true
+plugins = ["pydantic.mypy", "mypy_django_plugin.main"]
+
+[tool.django-stubs]
+django_settings_module = "apex.settings"
+
+[[tool.mypy.overrides]]
+module = ["oandapyV20.*", "alpaca.*", "MetaTrader5.*", "mt5linux.*"]
+ignore_missing_imports = true
+
+# ─────────────────────────────────────────────────────────────────
+# Tests
+# ─────────────────────────────────────────────────────────────────
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+markers = [
+    "integration: requires a live database or network",
+]

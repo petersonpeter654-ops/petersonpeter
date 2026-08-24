@@ -1,0 +1,21 @@
+
+  EUR_USD · 32000 H1 bars (stored) · breakout
+  ────────────────────────────────────────────────────────────
+  93 trades over 1857 days
+return -9.32%, max drawdown 15.94%
+net -9324.59452 USD, costs 0 USD
+win rate 40.9%
+expectancy -0.115R per trade
+  cycles run          31700
+  signals generated   923
+  93 trades were taken
+  refused by risk control:
+    drawdown_limit               471
+    low_score                    326
+    duplicate_position           31
+    opposing_position            2
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=breakout symbol=EUR_USD spread=2.0

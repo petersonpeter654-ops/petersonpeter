@@ -1,0 +1,22 @@
+
+  MSFT · 5822 H1 bars (stored) · smc2
+  ────────────────────────────────────────────────────────────
+  61 trades over 787 days
+return -13.45%, max drawdown 15.12%
+net -13452.06 USD, costs 0 USD
+win rate 29.5%
+expectancy -0.373R per trade
+  buy & hold  return 133.16%, max drawdown 38.20%, CAGR 48.09%, Calmar 1.26
+  strategy    Calmar -0.43
+  ! buy & hold returned 133.16% against the strategy's -13.45% — this run did not beat owning the instrument
+  cycles run          5422
+  signals generated   116
+  61 trades were taken
+  refused by risk control:
+    duplicate_position           51
+    drawdown_limit               3
+    opposing_position            1
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

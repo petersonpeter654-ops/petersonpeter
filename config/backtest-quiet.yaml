@@ -1,0 +1,212 @@
+# ═══════════════════════════════════════════════════════════════════════════
+# apex — the Exness MT5 demo account.
+#
+# mode: demo. Orders leave this process, reach Exness, and fill at their
+# prices — on an account that holds no real money. That is the point: paper
+# fills are ours and prove nothing about the venue, and this is the last stage
+# before `live` where being wrong is free.
+#
+# Reaching the terminal from Linux
+# ────────────────────────────────
+# MT5's vendor package is Windows-only, so the terminal runs under Wine and is
+# reached over the bridge below. Both must be up before the trader starts:
+#
+#   WINEPREFIX=~/.wine3 DISPLAY=:0 wine \
+#     "C:\Program Files\MetaTrader 5\terminal64.exe" /portable &
+#   WINEPREFIX=~/.wine3 DISPLAY=:0 wine \
+#     "C:\users\peterson\AppData\Local\Programs\Python\Python310\python.exe" \
+#     -m mt5linux -p 18814 &
+#
+# The terminal must be logged in and "Algo Trading" must be on. Neither is
+# something this config can assert — but the adapter checks the account it
+# reaches is a demo one before it resolves a single symbol, and stops if it
+# is not.
+#
+# Credentials come from the environment, never from here:
+#   APEX_EXNESS_DEMO_LOGIN, APEX_EXNESS_DEMO_PASSWORD, APEX_EXNESS_DEMO_SERVER
+# ═══════════════════════════════════════════════════════════════════════════
+
+environment: dev
+mode: demo
+
+logging:
+  level: WARNING
+  json_output: false
+
+database:
+  pool_size: 5
+  max_overflow: 2
+  echo_sql: false
+
+web:
+  host: 127.0.0.1
+  port: 8080
+  cors_origins: []
+  registration_open: true
+  require_email_verification: false
+  access_token_ttl_minutes: 60
+  refresh_token_ttl_days: 30
+  login_max_attempts: 5
+  login_lockout_minutes: 15
+  control_actions_per_minute: 10
+  session_idle_timeout_minutes: 240
+
+engines:
+
+  forex:
+    kind: forex
+    enabled: true
+    calendar: fx
+
+    # The engine acts only on closed bars, so waking more often than the bar
+    # interval is wasteful rather than wrong. Fifteen seconds keeps the
+    # dashboard and the heartbeat current without hammering the bridge, which
+    # serialises every call onto one socket.
+    loop_interval_seconds: 15
+    heartbeat_timeout_seconds: 90
+
+    broker:
+      kind: mt5
+      credentials_ref: EXNESS_DEMO
+
+      # Pinned, not inferred. Every symbol on this account carries it, and an
+      # inferred suffix is a guess that happens to be right — BTCUSDm and
+      # BTCUSDTm are both published here, and they are different contracts.
+      symbol_suffix: "m"
+
+      bridge:
+        host: localhost
+        port: 18814
+
+      # The bridge adds a hop and a Wine terminal to every call, and a cold
+      # terminal answers slowly. Longer than the HTTP adapters use, for a
+      # transport that is local but not fast.
+      request_timeout_seconds: 30
+      max_retries: 3
+      backoff_initial_seconds: 2
+      backoff_max_seconds: 64
+
+    # Majors only to start. Verified published on this account as EURUSDm,
+    # GBPUSDm and USDJPYm, with a contract size of 100,000 and a minimum of
+    # 0.01 lots. Gold is deliberately absent: its spread here is 260 points
+    # against 8 on EURUSDm, and a first demo run should not be measuring the
+    # widest instrument on the account.
+    instruments:
+      - EUR_USD
+      - GBP_USD
+      - USD_JPY
+
+    max_spread_ratio: 0.25
+
+    risk:
+      # Half the demo template's risk. The account is unfunded, so the number
+      # that matters is not what it can lose but whether the sizing arithmetic
+      # is right — and a smaller unit makes a sizing bug show up as a small
+      # wrong number rather than a margin call that ends the test.
+      risk_per_trade_pct: 0.25
+      max_risk_per_trade_pct: 0.5
+      max_concurrent_positions: 2
+      max_positions_per_instrument: 1
+      max_daily_drawdown_pct: 3.0
+      max_weekly_drawdown_pct: 6.0
+      max_total_exposure_pct: 1.0
+      correlation_threshold: 0.75
+      max_correlated_risk_pct: 0.5
+      consecutive_loss_trigger: 3
+      consecutive_loss_size_factor: 0.5
+      consecutive_loss_recovery_trades: 5
+
+      # Forex gaps over the weekend, and a stop is not a guarantee of the loss
+      # taken through one. Sizing against an inflated stop distance prices that
+      # in rather than discovering it on a Sunday open.
+      gap_policy: widen_stop
+      gap_stop_multiplier: 1.5
+
+      pdt_enabled: false
+      pdt_max_day_trades: 3
+      min_reward_risk: 1.5
+
+    strategies:
+      - id: trend_pullback
+        enabled: true
+      - id: breakout
+        enabled: true
+
+  # ── Crypto ───────────────────────────────────────────────────────────────
+  # Added deliberately as the one engine that has something to do outside the
+  # FX week: crypto has no session, so this is the only book here that can
+  # trade a Saturday. It shares the account, the terminal and the bridge with
+  # the forex engine above — one process, two engines, one MT5 session.
+  #
+  # BTCUSDm and ETHUSDm are both published on this account. The suffix is
+  # pinned for the same reason it is above: BTCUSDm and BTCUSDTm are different
+  # contracts and an inferred suffix is a guess that happens to be right.
+  crypto:
+    kind: crypto
+    enabled: true
+    calendar: crypto
+
+    loop_interval_seconds: 15
+    heartbeat_timeout_seconds: 90
+
+    broker:
+      kind: mt5
+      credentials_ref: EXNESS_DEMO
+      symbol_suffix: "m"
+
+      bridge:
+        host: localhost
+        port: 18814
+
+      request_timeout_seconds: 30
+      max_retries: 3
+      backoff_initial_seconds: 2
+      backoff_max_seconds: 64
+
+    instruments:
+      - BTC_USD
+      - ETH_USD
+
+    max_spread_ratio: 0.25
+
+    risk:
+      # Same per-trade risk as forex. The two engines do NOT share a budget:
+      # each carries its own limits and its own drawdown state, so the account
+      # can carry both books' exposure at once — 1% each, 2% combined.
+      risk_per_trade_pct: 0.25
+      max_risk_per_trade_pct: 0.5
+
+      # One position at a time across the whole book, not two. BTC and ETH move
+      # together closely enough that holding both is one directional bet in two
+      # instruments, and this is the first crypto run on this account — the
+      # thing being tested is whether sizing and fills are right, which one
+      # position answers as well as two.
+      max_concurrent_positions: 1
+      max_positions_per_instrument: 1
+
+      max_daily_drawdown_pct: 3.0
+      max_weekly_drawdown_pct: 6.0
+      max_total_exposure_pct: 1.0
+      correlation_threshold: 0.75
+      max_correlated_risk_pct: 0.5
+      consecutive_loss_trigger: 3
+      consecutive_loss_size_factor: 0.5
+      consecutive_loss_recovery_trades: 5
+
+      # Crypto trades continuously, so there is no session gap to size against
+      # and inflating the stop would only shrink the position for a risk this
+      # book does not carry.
+      gap_policy: ignore
+      gap_stop_multiplier: 1.0
+
+      pdt_enabled: false
+      pdt_max_day_trades: 3
+      min_reward_risk: 1.5
+
+    # Only the strategies the live factory can actually build. The five
+    # research strategies are backtest-only and would be rejected at startup.
+    strategies:
+      - id: trend_pullback
+        enabled: true
+      - id: breakout
+        enabled: true

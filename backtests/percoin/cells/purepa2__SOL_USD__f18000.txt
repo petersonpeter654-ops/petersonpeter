@@ -1,0 +1,22 @@
+
+  SOL_USD · 6000 H1 bars (stored) · purepa2
+  ────────────────────────────────────────────────────────────
+  185 trades over 212 days
+return -40.81%, max drawdown 42.47%
+net -40805.50056 USD, costs 0 USD
+win rate 43.2%
+expectancy -0.044R per trade
+  buy & hold  return -48.26%, max drawdown 80.11%
+  cycles run          5100
+  signals generated   613
+  185 trades were taken
+  refused by risk control:
+    duplicate_position           225
+    opposing_position            103
+    poor_reward_risk             100
+  ! the run covers 212 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 42.5%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

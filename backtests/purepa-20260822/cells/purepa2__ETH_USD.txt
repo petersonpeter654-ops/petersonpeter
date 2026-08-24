@@ -1,0 +1,24 @@
+
+  ETH_USD · 32000 H1 bars (stored) · purepa2
+  ────────────────────────────────────────────────────────────
+  35 trades over 1320 days
+return -13.82%, max drawdown 15.11%
+net -13823.892218 USD, costs 0 USD
+win rate 25.7%
+expectancy -0.403R per trade
+  buy & hold  return 57.02%, max drawdown 69.16%, CAGR 13.29%, Calmar 0.19
+  strategy    Calmar -0.27
+  ! buy & hold returned 57.02% against the strategy's -13.82% — this run did not beat owning the instrument
+  cycles run          31700
+  signals generated   3706
+  35 trades were taken
+  refused by risk control:
+    drawdown_limit               3297
+    low_score                    298
+    duplicate_position           34
+    poor_reward_risk             22
+    opposing_position            20
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

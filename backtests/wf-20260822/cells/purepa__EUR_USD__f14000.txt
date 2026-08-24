@@ -1,0 +1,21 @@
+
+  EUR_USD · 7000 H1 bars (stored) · purepa
+  ────────────────────────────────────────────────────────────
+  101 trades over 360 days
+return -12.76%, max drawdown 15.16%
+net -12763.64210 USD, costs 0 USD
+win rate 32.7%
+expectancy -0.257R per trade
+  buy & hold  return -0.35%, max drawdown 7.15%
+  ! buy & hold returned -0.35% against the strategy's -12.76% — this run did not beat owning the instrument
+  cycles run          6100
+  signals generated   170
+  101 trades were taken
+  refused by risk control:
+    drawdown_limit               43
+    duplicate_position           26
+  ! the run covers 360 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

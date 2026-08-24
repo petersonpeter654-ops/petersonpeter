@@ -1,0 +1,898 @@
+/* Apex — the operator's console.
+ *
+ * Designed for one situation: something is happening and somebody needs to know
+ * what, quickly, possibly on a phone, possibly at three in the morning. That
+ * rules a lot in and a lot out.
+ *
+ * In: density, tabular numerals, status you can read at a glance from across a
+ * desk, and a layout that survives a 360px screen.
+ *
+ * Out: decoration that costs a frame, animation that delays information, and
+ * any colour that carries meaning without a shape or a word beside it — about
+ * one man in twelve cannot tell this red from this green.
+ *
+ * Dark by default because that is what a screen left open all day should be,
+ * with a light theme for anyone who disagrees and a system setting for anyone
+ * who has not decided.
+ */
+
+/* ── Tokens ──────────────────────────────────────────────────────────────── */
+
+:root {
+  color-scheme: dark;
+
+  /* Backgrounds, from furthest back to closest. */
+  --bg: #0b0f14;
+  --surface: #121820;
+  --surface-2: #18202b;
+  --surface-3: #1f2937;
+  --line: #26303d;
+  --line-strong: #384759;
+
+  /* Text, in descending order of how much it wants your attention. */
+  --text: #e6edf5;
+  --text-2: #a9b6c6;
+  --text-3: #75849a;
+
+  --accent: #4c8dff;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(76, 141, 255, 0.14);
+
+  --ok: #35c48b;
+  --ok-soft: rgba(53, 196, 139, 0.14);
+  --warn: #e0a244;
+  --warn-soft: rgba(224, 162, 68, 0.14);
+  --danger: #f2635f;
+  --danger-ink: #ffffff;
+  --danger-soft: rgba(242, 99, 95, 0.14);
+  --muted-soft: rgba(160, 175, 195, 0.12);
+
+  --long: #35c48b;
+  --short: #f2635f;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+
+  --radius: 10px;
+  --radius-sm: 6px;
+  --radius-pill: 999px;
+
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.28);
+
+  --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", "JetBrains Mono", "Cascadia Mono", Menlo, Consolas,
+    monospace;
+
+  --header-height: 3.25rem;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --bg: #f4f6f9;
+  --surface: #ffffff;
+  --surface-2: #f7f9fc;
+  --surface-3: #eef2f7;
+  --line: #dde4ed;
+  --line-strong: #c3cedb;
+
+  --text: #101720;
+  --text-2: #46566a;
+  --text-3: #6b7c92;
+
+  --accent: #1d6ff2;
+  --accent-soft: rgba(29, 111, 242, 0.1);
+
+  --ok: #12855c;
+  --ok-soft: rgba(18, 133, 92, 0.12);
+  --warn: #9a6511;
+  --warn-soft: rgba(154, 101, 17, 0.12);
+  --danger: #c8302c;
+  --danger-soft: rgba(200, 48, 44, 0.12);
+  --muted-soft: rgba(70, 86, 106, 0.1);
+
+  --long: #12855c;
+  --short: #c8302c;
+
+  --shadow: 0 1px 2px rgba(16, 23, 32, 0.06), 0 8px 24px rgba(16, 23, 32, 0.08);
+}
+
+/* ── Reset ───────────────────────────────────────────────────────────────── */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  /* Numbers line up column to column. Without this a price column is a ragged
+   * edge and comparing two rows becomes reading rather than seeing. */
+  font-variant-numeric: tabular-nums;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 620;
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  font-size: 1.375rem;
+}
+h2 {
+  font-size: 1rem;
+}
+
+p {
+  margin: 0 0 var(--space-3);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+/* Skip animation for anyone who asked their system to stop moving things. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* ── Header ──────────────────────────────────────────────────────────────── */
+
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  height: var(--header-height);
+  padding: 0 var(--space-4);
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--text);
+}
+
+.brand:hover {
+  text-decoration: none;
+}
+
+.brand::before {
+  content: "";
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+nav {
+  display: flex;
+  gap: var(--space-1);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+nav::-webkit-scrollbar {
+  display: none;
+}
+
+nav a {
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-pill);
+  color: var(--text-2);
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+nav a:hover {
+  background: var(--surface-3);
+  color: var(--text);
+  text-decoration: none;
+}
+
+nav a[aria-current="page"] {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.bar .spacer {
+  flex: 1;
+}
+
+.bar .who {
+  color: var(--text-3);
+  font-size: 0.8125rem;
+  white-space: nowrap;
+}
+
+.inline {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+}
+
+/* ── Layout ──────────────────────────────────────────────────────────────── */
+
+main {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: var(--space-5) var(--space-4) var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.page-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.page-head .sub {
+  color: var(--text-3);
+  font-size: 0.8125rem;
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+}
+
+/* ── Card ────────────────────────────────────────────────────────────────── */
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.card > h2,
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  margin: 0;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface-2);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-2);
+}
+
+.card-body {
+  padding: var(--space-4);
+}
+
+.card-body > :last-child {
+  margin-bottom: 0;
+}
+
+.card.danger {
+  border-color: color-mix(in srgb, var(--danger) 45%, var(--line));
+}
+
+.card.danger > h2,
+.card.danger .card-head {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.note {
+  color: var(--text-3);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.muted {
+  color: var(--text-3);
+}
+
+/* ── Stat tiles ──────────────────────────────────────────────────────────── */
+
+.stat {
+  padding: var(--space-4);
+}
+
+.stat .label {
+  display: block;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+.stat .value {
+  display: block;
+  margin-top: var(--space-1);
+  font-family: var(--mono);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.stat .meta {
+  display: block;
+  margin-top: var(--space-1);
+  font-size: 0.75rem;
+  color: var(--text-3);
+}
+
+.value.ok {
+  color: var(--ok);
+}
+.value.warn {
+  color: var(--warn);
+}
+.value.bad {
+  color: var(--danger);
+}
+
+/* ── Tables ──────────────────────────────────────────────────────────────── */
+
+.table-wrap {
+  /* Wide tables scroll inside their own card. The page itself never scrolls
+   * sideways — on a phone that turns every tap into a guess. */
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: var(--space-2) var(--space-4);
+  text-align: left;
+  white-space: nowrap;
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--line);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+tbody td {
+  padding: var(--space-2) var(--space-4);
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+tbody tr:hover td {
+  background: var(--surface-2);
+}
+
+td.num,
+th.num {
+  text-align: right;
+  font-family: var(--mono);
+  font-size: 0.8125rem;
+}
+
+td.wrap {
+  white-space: normal;
+  min-width: 14rem;
+}
+
+tr.detail td {
+  background: var(--danger-soft);
+  color: var(--danger);
+  font-size: 0.8125rem;
+  white-space: normal;
+}
+
+/* Sortable headers, enhanced by script. Without JS they are plain headers. */
+th[data-sort] {
+  cursor: pointer;
+  user-select: none;
+}
+
+th[data-sort]:hover {
+  color: var(--text);
+}
+
+th[aria-sort]::after {
+  content: "";
+  display: inline-block;
+  margin-left: 0.35em;
+  border: 0.28em solid transparent;
+}
+
+th[aria-sort="ascending"]::after {
+  border-bottom-color: currentColor;
+  transform: translateY(-0.2em);
+}
+
+th[aria-sort="descending"]::after {
+  border-top-color: currentColor;
+  transform: translateY(0.2em);
+}
+
+.empty {
+  padding: var(--space-6) var(--space-4);
+  text-align: center;
+  color: var(--text-3);
+  font-size: 0.875rem;
+}
+
+/* ── Pills and directions ────────────────────────────────────────────────── */
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  padding: 0.15em 0.6em;
+  border-radius: var(--radius-pill);
+  background: var(--muted-soft);
+  color: var(--text-2);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+
+/* A dot as well as a colour, so the state is legible without colour vision. */
+.pill::before {
+  content: "";
+  width: 0.45em;
+  height: 0.45em;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.pill.running {
+  background: var(--ok-soft);
+  color: var(--ok);
+}
+
+.pill.paused,
+.pill.starting {
+  background: var(--warn-soft);
+  color: var(--warn);
+}
+
+.pill.halted {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.pill.stopped {
+  background: var(--muted-soft);
+  color: var(--text-3);
+}
+
+.pill.pending,
+.pill.claimed {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.pill.completed {
+  background: var(--ok-soft);
+  color: var(--ok);
+}
+
+.pill.failed,
+.pill.expired {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.pill.stale {
+  background: var(--warn-soft);
+  color: var(--warn);
+}
+
+.long {
+  color: var(--long);
+  font-weight: 600;
+}
+
+.short {
+  color: var(--short);
+  font-weight: 600;
+}
+
+.win {
+  color: var(--ok);
+}
+
+.loss {
+  color: var(--danger);
+}
+
+/* ── Buttons ─────────────────────────────────────────────────────────────── */
+
+button,
+.button {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface-3);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 550;
+  cursor: pointer;
+  transition: background 120ms ease, border-color 120ms ease;
+}
+
+button:hover:not(:disabled) {
+  background: var(--line);
+  border-color: var(--line-strong);
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+button.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+button.primary:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+
+button.danger {
+  background: var(--danger);
+  border-color: var(--danger);
+  color: var(--danger-ink);
+}
+
+button.danger:hover:not(:disabled) {
+  filter: brightness(1.06);
+}
+
+button.link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-3);
+  font-size: 0.8125rem;
+}
+
+button.link:hover {
+  background: none;
+  color: var(--text);
+  text-decoration: underline;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+/* ── Forms ───────────────────────────────────────────────────────────────── */
+
+label {
+  display: block;
+  margin-bottom: var(--space-3);
+  font-size: 0.8125rem;
+  font-weight: 550;
+  color: var(--text-2);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+select {
+  display: block;
+  width: 100%;
+  margin-top: var(--space-1);
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.875rem;
+}
+
+input:focus {
+  border-color: var(--accent);
+  outline: none;
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.field-row {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.field-row label {
+  flex: 1 1 10rem;
+  margin-bottom: 0;
+}
+
+.narrow {
+  max-width: 26rem;
+  margin: var(--space-6) auto;
+  width: 100%;
+}
+
+/* ── Alerts and toasts ───────────────────────────────────────────────────── */
+
+.alert {
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid;
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+}
+
+.alert.error {
+  border-color: color-mix(in srgb, var(--danger) 45%, transparent);
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.alert.notice {
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.alert-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.alert-list li {
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--line);
+}
+
+.alert-list li:last-child {
+  border-bottom: 0;
+}
+
+.toasts {
+  position: fixed;
+  right: var(--space-4);
+  bottom: var(--space-4);
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  max-width: min(26rem, calc(100vw - 2rem));
+}
+
+.toast {
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface-3);
+  box-shadow: var(--shadow);
+  font-size: 0.875rem;
+  animation: rise 160ms ease-out;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+/* ── Chart ───────────────────────────────────────────────────────────────── */
+
+.chart {
+  display: block;
+  width: 100%;
+  height: 16rem;
+}
+
+.chart .line {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+
+.chart .fill {
+  fill: var(--accent-soft);
+  stroke: none;
+}
+
+.chart .axis {
+  stroke: var(--line);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.chart .tick {
+  fill: var(--text-3);
+  font-size: 10px;
+  font-family: var(--mono);
+}
+
+/* ── Live indicator ──────────────────────────────────────────────────────── */
+
+.live {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  font-size: 0.75rem;
+  color: var(--text-3);
+}
+
+.live::before {
+  content: "";
+  width: 0.45em;
+  height: 0.45em;
+  border-radius: 50%;
+  background: var(--ok);
+  animation: pulse 2.4s ease-in-out infinite;
+}
+
+.live[data-state="paused"]::before,
+.live[data-state="error"]::before {
+  background: var(--warn);
+  animation: none;
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.25;
+  }
+}
+
+/* ── Utility ─────────────────────────────────────────────────────────────── */
+
+.mono {
+  font-family: var(--mono);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* ── Small screens ───────────────────────────────────────────────────────── */
+
+@media (max-width: 46rem) {
+  .bar {
+    height: auto;
+    flex-wrap: wrap;
+    padding: var(--space-2) var(--space-3);
+    gap: var(--space-2);
+  }
+
+  .bar .who {
+    display: none;
+  }
+
+  nav {
+    order: 3;
+    width: 100%;
+    padding-bottom: var(--space-1);
+  }
+
+  main {
+    padding: var(--space-4) var(--space-3) var(--space-6);
+  }
+
+  h1 {
+    font-size: 1.125rem;
+  }
+
+  .stat .value {
+    font-size: 1.25rem;
+  }
+
+  thead th,
+  tbody td {
+    padding-left: var(--space-3);
+    padding-right: var(--space-3);
+  }
+}
+
+@media print {
+  .bar,
+  .actions,
+  .toasts,
+  form {
+    display: none !important;
+  }
+
+  .card {
+    break-inside: avoid;
+    box-shadow: none;
+  }
+}

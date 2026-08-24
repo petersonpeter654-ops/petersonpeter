@@ -1,0 +1,33 @@
+2026-08-22 17:29:25 [info     ] signal_refused                 detail='score 49.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=mean_reversion symbol=GBP_USD
+2026-08-22 17:29:27 [info     ] signal_refused                 detail='already holding 1 position(s) in GBP_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=mean_reversion symbol=GBP_USD
+2026-08-22 17:29:29 [info     ] signal_refused                 detail='already holding 1 position(s) in GBP_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=mean_reversion symbol=GBP_USD
+2026-08-22 17:29:30 [info     ] signal_refused                 detail='score 54.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=mean_reversion symbol=GBP_USD
+2026-08-22 17:29:30 [info     ] signal_refused                 detail='already holding 1 position(s) in GBP_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=mean_reversion symbol=GBP_USD
+2026-08-22 17:29:35 [info     ] signal_refused                 detail='score 37.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=mean_reversion symbol=GBP_USD
+2026-08-22 17:29:43 [info     ] signal_refused                 detail='score 50.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=mean_reversion symbol=GBP_USD
+2026-08-22 17:30:40 [info     ] signal_refused                 detail='score 54.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=mean_reversion symbol=GBP_USD
+2026-08-22 17:30:49 [info     ] signal_refused                 detail='score 52.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=mean_reversion symbol=GBP_USD
+2026-08-22 17:30:57 [info     ] signal_refused                 detail='score 52.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=mean_reversion symbol=GBP_USD
+2026-08-22 17:31:10 [info     ] signal_refused                 detail='score 40.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=mean_reversion symbol=GBP_USD
+2026-08-22 17:32:11 [info     ] signal_refused                 detail='score 54.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=mean_reversion symbol=GBP_USD
+2026-08-22 17:32:39 [info     ] signal_refused                 detail='score 46.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=mean_reversion symbol=GBP_USD
+2026-08-22 17:33:49 [info     ] signal_refused                 detail='score 49.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=mean_reversion symbol=GBP_USD
+
+  GBP_USD · 32000 H1 bars (stored) · reversion
+  ────────────────────────────────────────────────────────────
+  39 trades over 1854 days
+return 2.95%, max drawdown 4.45%
+net 2945.04400 USD, costs 0 USD
+win rate 46.2%
+expectancy 0.086R per trade
+  cycles run          31700
+  signals generated   53
+  39 trades were taken
+  refused by risk control:
+    low_score                    11
+    duplicate_position           3
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=reversion symbol=GBP_USD gate=55

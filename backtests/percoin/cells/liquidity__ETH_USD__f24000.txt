@@ -1,0 +1,23 @@
+
+  ETH_USD · 6000 H1 bars (stored) · liquidity
+  ────────────────────────────────────────────────────────────
+  183 trades over 212 days
+return -9.44%, max drawdown 21.17%
+net -9444.608477 USD, costs 0 USD
+win rate 41.0%
+expectancy -0.106R per trade
+  buy & hold  return 13.66%, max drawdown 28.04%
+  ! buy & hold returned 13.66% against the strategy's -9.44% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   574
+  183 trades were taken
+  refused by risk control:
+    duplicate_position           224
+    opposing_position            117
+    poor_reward_risk             49
+  ! the run covers 212 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 21.2%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

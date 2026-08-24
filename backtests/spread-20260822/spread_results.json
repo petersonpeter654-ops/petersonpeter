@@ -1,0 +1,372 @@
+{
+  "breakout|BTC_USD": {
+    "10.0": {
+      "trades": 28,
+      "expectancy_r": -0.439,
+      "return_pct": -13.24,
+      "total_r": -12.292,
+      "exit_code": 0
+    },
+    "15.0": {
+      "trades": 28,
+      "expectancy_r": -0.429,
+      "return_pct": -13.39,
+      "total_r": -12.012,
+      "exit_code": 0
+    },
+    "2.0": {
+      "trades": 30,
+      "expectancy_r": -0.413,
+      "return_pct": -12.66,
+      "total_r": -12.389999999999999,
+      "exit_code": 0
+    },
+    "5.0": {
+      "trades": 29,
+      "expectancy_r": -0.419,
+      "return_pct": -12.68,
+      "total_r": -12.151,
+      "exit_code": 0
+    },
+    "6.9": {
+      "trades": 28,
+      "expectancy_r": -0.413,
+      "return_pct": -12.26,
+      "total_r": -11.564,
+      "exit_code": 0
+    }
+  },
+  "breakout|ETH_USD": {
+    "10.0": {
+      "trades": 38,
+      "expectancy_r": -0.162,
+      "return_pct": -5.93,
+      "total_r": -6.156000000000001,
+      "exit_code": 0
+    },
+    "15.0": {
+      "trades": 34,
+      "expectancy_r": -0.174,
+      "return_pct": -6.08,
+      "total_r": -5.9159999999999995,
+      "exit_code": 0
+    },
+    "2.0": {
+      "trades": 117,
+      "expectancy_r": -0.015,
+      "return_pct": -1.43,
+      "total_r": -1.755,
+      "exit_code": 0
+    },
+    "5.0": {
+      "trades": 116,
+      "expectancy_r": -0.048,
+      "return_pct": -5.19,
+      "total_r": -5.5680000000000005,
+      "exit_code": 0
+    },
+    "6.9": {
+      "trades": 42,
+      "expectancy_r": -0.156,
+      "return_pct": -6.29,
+      "total_r": -6.552,
+      "exit_code": 0
+    }
+  },
+  "breakout|EUR_USD": {
+    "10.0": {
+      "trades": 39,
+      "expectancy_r": -0.353,
+      "return_pct": -13.57,
+      "total_r": -13.767,
+      "exit_code": 0
+    },
+    "15.0": {
+      "trades": 31,
+      "expectancy_r": -0.489,
+      "return_pct": -15.74,
+      "total_r": -15.158999999999999,
+      "exit_code": 0
+    },
+    "2.0": {
+      "trades": 93,
+      "expectancy_r": -0.115,
+      "return_pct": -9.32,
+      "total_r": -10.695,
+      "exit_code": 0
+    },
+    "5.0": {
+      "trades": 52,
+      "expectancy_r": -0.185,
+      "return_pct": -9.1,
+      "total_r": -9.62,
+      "exit_code": 0
+    },
+    "6.9": {
+      "trades": 50,
+      "expectancy_r": -0.246,
+      "return_pct": -11.66,
+      "total_r": -12.3,
+      "exit_code": 0
+    }
+  },
+  "breakout|GBP_USD": {
+    "10.0": {
+      "trades": 25,
+      "expectancy_r": -0.565,
+      "return_pct": -14.59,
+      "total_r": -14.124999999999998,
+      "exit_code": 0
+    },
+    "15.0": {
+      "trades": 20,
+      "expectancy_r": -0.645,
+      "return_pct": -14.4,
+      "total_r": -12.9,
+      "exit_code": 0
+    },
+    "2.0": {
+      "trades": 100,
+      "expectancy_r": -0.103,
+      "return_pct": -8.3,
+      "total_r": -10.299999999999999,
+      "exit_code": 0
+    },
+    "5.0": {
+      "trades": 76,
+      "expectancy_r": -0.168,
+      "return_pct": -11.92,
+      "total_r": -12.768,
+      "exit_code": 0
+    },
+    "6.9": {
+      "trades": 71,
+      "expectancy_r": -0.195,
+      "return_pct": -13.31,
+      "total_r": -13.845,
+      "exit_code": 0
+    }
+  },
+  "breakout|USD_JPY": {
+    "10.0": {
+      "trades": 22,
+      "expectancy_r": -0.677,
+      "return_pct": -14.85,
+      "total_r": -14.894000000000002,
+      "exit_code": 0
+    },
+    "15.0": {
+      "trades": 18,
+      "expectancy_r": -0.746,
+      "return_pct": -15.54,
+      "total_r": -13.428,
+      "exit_code": 0
+    },
+    "2.0": {
+      "trades": 160,
+      "expectancy_r": 0.037,
+      "return_pct": 2.69,
+      "total_r": 5.92,
+      "exit_code": 0
+    },
+    "5.0": {
+      "trades": 88,
+      "expectancy_r": -0.015,
+      "return_pct": -4.58,
+      "total_r": -1.3199999999999998,
+      "exit_code": 0
+    },
+    "6.9": {
+      "trades": 86,
+      "expectancy_r": -0.102,
+      "return_pct": -11.78,
+      "total_r": -8.772,
+      "exit_code": 0
+    }
+  },
+  "trend|BTC_USD": {
+    "10.0": {
+      "trades": 92,
+      "expectancy_r": -0.008,
+      "return_pct": -1.69,
+      "total_r": -0.736,
+      "exit_code": 0
+    },
+    "15.0": {
+      "trades": 92,
+      "expectancy_r": -0.032,
+      "return_pct": -4.02,
+      "total_r": -2.944,
+      "exit_code": 0
+    },
+    "2.0": {
+      "trades": 92,
+      "expectancy_r": 0.029,
+      "return_pct": 1.97,
+      "total_r": 2.668,
+      "exit_code": 0
+    },
+    "5.0": {
+      "trades": 92,
+      "expectancy_r": 0.013,
+      "return_pct": 0.44,
+      "total_r": 1.196,
+      "exit_code": 0
+    },
+    "6.9": {
+      "trades": 92,
+      "expectancy_r": 0.004,
+      "return_pct": -0.46,
+      "total_r": 0.368,
+      "exit_code": 0
+    }
+  },
+  "trend|ETH_USD": {
+    "10.0": {
+      "trades": 83,
+      "expectancy_r": 0.033,
+      "return_pct": 2.48,
+      "total_r": 2.7390000000000003,
+      "exit_code": 0
+    },
+    "15.0": {
+      "trades": 83,
+      "expectancy_r": 0.013,
+      "return_pct": 0.9,
+      "total_r": 1.079,
+      "exit_code": 0
+    },
+    "2.0": {
+      "trades": 84,
+      "expectancy_r": 0.053,
+      "return_pct": 4.13,
+      "total_r": 4.452,
+      "exit_code": 0
+    },
+    "5.0": {
+      "trades": 84,
+      "expectancy_r": 0.057,
+      "return_pct": 4.62,
+      "total_r": 4.788,
+      "exit_code": 0
+    },
+    "6.9": {
+      "trades": 84,
+      "expectancy_r": 0.05,
+      "return_pct": 4.0,
+      "total_r": 4.2,
+      "exit_code": 0
+    }
+  },
+  "trend|EUR_USD": {
+    "10.0": {
+      "trades": 38,
+      "expectancy_r": -0.373,
+      "return_pct": -15.36,
+      "total_r": -14.174,
+      "exit_code": 0
+    },
+    "15.0": {
+      "trades": 21,
+      "expectancy_r": -0.646,
+      "return_pct": -15.42,
+      "total_r": -13.566,
+      "exit_code": 0
+    },
+    "2.0": {
+      "trades": 50,
+      "expectancy_r": -0.313,
+      "return_pct": -15.11,
+      "total_r": -15.65,
+      "exit_code": 0
+    },
+    "5.0": {
+      "trades": 42,
+      "expectancy_r": -0.357,
+      "return_pct": -15.1,
+      "total_r": -14.994,
+      "exit_code": 0
+    },
+    "6.9": {
+      "trades": 41,
+      "expectancy_r": -0.37,
+      "return_pct": -15.64,
+      "total_r": -15.17,
+      "exit_code": 0
+    }
+  },
+  "trend|GBP_USD": {
+    "10.0": {
+      "trades": 43,
+      "expectancy_r": -0.334,
+      "return_pct": -15.42,
+      "total_r": -14.362,
+      "exit_code": 0
+    },
+    "15.0": {
+      "trades": 33,
+      "expectancy_r": -0.434,
+      "return_pct": -16.01,
+      "total_r": -14.322,
+      "exit_code": 0
+    },
+    "2.0": {
+      "trades": 57,
+      "expectancy_r": -0.164,
+      "return_pct": -9.56,
+      "total_r": -9.348,
+      "exit_code": 0
+    },
+    "5.0": {
+      "trades": 57,
+      "expectancy_r": -0.2,
+      "return_pct": -11.86,
+      "total_r": -11.4,
+      "exit_code": 0
+    },
+    "6.9": {
+      "trades": 49,
+      "expectancy_r": -0.291,
+      "return_pct": -14.84,
+      "total_r": -14.258999999999999,
+      "exit_code": 0
+    }
+  },
+  "trend|USD_JPY": {
+    "10.0": {
+      "trades": 45,
+      "expectancy_r": -0.109,
+      "return_pct": -6.22,
+      "total_r": -4.905,
+      "exit_code": 0
+    },
+    "15.0": {
+      "trades": 45,
+      "expectancy_r": -0.146,
+      "return_pct": -8.47,
+      "total_r": -6.569999999999999,
+      "exit_code": 0
+    },
+    "2.0": {
+      "trades": 45,
+      "expectancy_r": -0.043,
+      "return_pct": -2.48,
+      "total_r": -1.9349999999999998,
+      "exit_code": 0
+    },
+    "5.0": {
+      "trades": 45,
+      "expectancy_r": -0.076,
+      "return_pct": -4.2,
+      "total_r": -3.42,
+      "exit_code": 0
+    },
+    "6.9": {
+      "trades": 45,
+      "expectancy_r": -0.091,
+      "return_pct": -5.11,
+      "total_r": -4.095,
+      "exit_code": 0
+    }
+  }
+}

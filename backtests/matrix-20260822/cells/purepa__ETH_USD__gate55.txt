@@ -1,0 +1,507 @@
+2026-08-22 17:42:33 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:33 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:34 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:34 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:34 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:34 [info     ] signal_refused                 detail='score 52.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:34 [info     ] signal_refused                 detail='score 52.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:34 [info     ] signal_refused                 detail='score 52.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:34 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:34 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:34 [info     ] signal_refused                 detail='score 46.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:34 [info     ] signal_refused                 detail='score 52.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:34 [info     ] signal_refused                 detail='score 51.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:35 [info     ] signal_refused                 detail='score 44.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:35 [info     ] signal_refused                 detail='score 49.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:35 [info     ] signal_refused                 detail='score 51.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:35 [info     ] signal_refused                 detail='score 51.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:35 [info     ] signal_refused                 detail='score 54.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:35 [info     ] signal_refused                 detail='score 53.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:35 [info     ] signal_refused                 detail='score 52.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:36 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:36 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:36 [info     ] signal_refused                 detail='score 44.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:36 [info     ] signal_refused                 detail='score 48.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:36 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:36 [info     ] signal_refused                 detail='score 52.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:37 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:37 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:37 [info     ] signal_refused                 detail='score 44.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:37 [info     ] signal_refused                 detail='score 47.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:38 [info     ] signal_refused                 detail='score 50.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:38 [info     ] signal_refused                 detail='score 48.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:38 [info     ] signal_refused                 detail='score 49.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:38 [info     ] signal_refused                 detail='score 49.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:38 [info     ] signal_refused                 detail='score 50.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:38 [info     ] signal_refused                 detail='score 44.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:38 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:38 [info     ] signal_refused                 detail='score 43.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:38 [info     ] signal_refused                 detail='score 45.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:38 [info     ] signal_refused                 detail='score 48.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:38 [info     ] signal_refused                 detail='score 48.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:38 [info     ] signal_refused                 detail='score 43.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:38 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:38 [info     ] signal_refused                 detail='score 50.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:38 [info     ] signal_refused                 detail='score 50.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:38 [info     ] signal_refused                 detail='score 48.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:38 [info     ] signal_refused                 detail='score 44.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:39 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:39 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:40 [info     ] signal_refused                 detail='score 45.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:40 [info     ] signal_refused                 detail='score 43.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:40 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:40 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:40 [info     ] signal_refused                 detail='score 47.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:40 [info     ] signal_refused                 detail='score 44.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:41 [info     ] signal_refused                 detail='score 50.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:41 [info     ] signal_refused                 detail='score 49.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:41 [info     ] signal_refused                 detail='score 47.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:41 [info     ] signal_refused                 detail='score 42.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:41 [info     ] signal_refused                 detail='score 46.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:41 [info     ] signal_refused                 detail='score 44.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:41 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:41 [info     ] signal_refused                 detail='score 46.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:41 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:41 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:41 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:41 [info     ] signal_refused                 detail='score 52.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:42 [info     ] signal_refused                 detail='score 43.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:42 [info     ] signal_refused                 detail='score 32.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:42 [info     ] signal_refused                 detail='score 34.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:42 [info     ] signal_refused                 detail='score 54.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:42 [info     ] signal_refused                 detail='score 50.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:42 [info     ] signal_refused                 detail='score 45.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:42 [info     ] signal_refused                 detail='score 50.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:42 [info     ] signal_refused                 detail='score 49.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:42 [info     ] signal_refused                 detail='score 45.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:42 [info     ] signal_refused                 detail='score 41.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:42 [info     ] signal_refused                 detail='score 33.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:43 [info     ] signal_refused                 detail='score 45.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:43 [info     ] signal_refused                 detail='score 47.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:43 [info     ] signal_refused                 detail='score 48.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:43 [info     ] signal_refused                 detail='score 50.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:43 [info     ] signal_refused                 detail='score 50.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:44 [info     ] signal_refused                 detail='score 51.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:44 [info     ] signal_refused                 detail='score 39.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:44 [info     ] signal_refused                 detail='score 39.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:44 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:44 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:44 [info     ] signal_refused                 detail='score 42.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:44 [info     ] signal_refused                 detail='score 47.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:44 [info     ] signal_refused                 detail='score 44.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:44 [info     ] signal_refused                 detail='score 46.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:44 [info     ] signal_refused                 detail='score 48.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:45 [info     ] signal_refused                 detail='score 49.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:45 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:45 [info     ] signal_refused                 detail='score 50.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:45 [info     ] signal_refused                 detail='score 52.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:45 [info     ] signal_refused                 detail='score 54.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:45 [info     ] signal_refused                 detail='score 52.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:45 [info     ] signal_refused                 detail='score 40.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:45 [info     ] signal_refused                 detail='score 40.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:45 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:45 [info     ] signal_refused                 detail='score 54.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:46 [info     ] signal_refused                 detail='score 46.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:46 [info     ] signal_refused                 detail='score 39.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:46 [info     ] signal_refused                 detail='score 38.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:47 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:47 [info     ] signal_refused                 detail='score 44.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:47 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:47 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:48 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:48 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:48 [info     ] signal_refused                 detail='score 46.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:48 [info     ] signal_refused                 detail='score 43.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:48 [info     ] signal_refused                 detail='score 43.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:49 [info     ] signal_refused                 detail='score 48.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:49 [info     ] signal_refused                 detail='score 48.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:49 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:49 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:50 [info     ] signal_refused                 detail='score 44.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:50 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:50 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:50 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:51 [info     ] signal_refused                 detail='score 43.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:51 [info     ] signal_refused                 detail='score 51.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:51 [info     ] signal_refused                 detail='score 52.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:51 [info     ] signal_refused                 detail='score 52.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:51 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:51 [info     ] signal_refused                 detail='score 48.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:51 [info     ] signal_refused                 detail='score 51.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:51 [info     ] signal_refused                 detail='score 51.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:52 [info     ] signal_refused                 detail='score 43.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:52 [info     ] signal_refused                 detail='score 43.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:52 [info     ] signal_refused                 detail='score 50.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:52 [info     ] signal_refused                 detail='score 51.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:53 [info     ] signal_refused                 detail='score 51.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:53 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:53 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:54 [info     ] signal_refused                 detail='score 43.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:54 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:54 [info     ] signal_refused                 detail='score 44.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:54 [info     ] signal_refused                 detail='score 43.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:54 [info     ] signal_refused                 detail='score 43.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:54 [info     ] signal_refused                 detail='score 43.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:54 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:55 [info     ] signal_refused                 detail='score 44.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:55 [info     ] signal_refused                 detail='score 47.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:55 [info     ] signal_refused                 detail='score 45.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:55 [info     ] signal_refused                 detail='score 45.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:55 [info     ] signal_refused                 detail='score 44.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:55 [info     ] signal_refused                 detail='score 50.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:55 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:56 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:56 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:58 [info     ] signal_refused                 detail='score 37.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:58 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:58 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:58 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:58 [info     ] signal_refused                 detail='score 45.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:58 [info     ] signal_refused                 detail='score 46.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:58 [info     ] signal_refused                 detail='score 44.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:59 [info     ] signal_refused                 detail='score 42.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:59 [info     ] signal_refused                 detail='score 54.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:59 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:42:59 [info     ] signal_refused                 detail='score 53.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:00 [info     ] signal_refused                 detail='score 54.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:00 [info     ] signal_refused                 detail='score 47.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:00 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:00 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:00 [info     ] signal_refused                 detail='score 45.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:00 [info     ] signal_refused                 detail='score 52.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:00 [info     ] signal_refused                 detail='score 53.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:01 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:01 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:01 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:01 [info     ] signal_refused                 detail='score 49.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:01 [info     ] signal_refused                 detail='score 45.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:01 [info     ] signal_refused                 detail='score 43.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:01 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:01 [info     ] signal_refused                 detail='score 53.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:02 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:02 [info     ] signal_refused                 detail='score 44.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:03 [info     ] signal_refused                 detail='score 54.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:03 [info     ] signal_refused                 detail='score 49.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:03 [info     ] signal_refused                 detail='score 45.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:03 [info     ] signal_refused                 detail='score 45.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:03 [info     ] signal_refused                 detail='score 45.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:03 [info     ] signal_refused                 detail='score 46.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:04 [info     ] signal_refused                 detail='score 54.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:04 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:05 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:05 [info     ] signal_refused                 detail='score 45.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:05 [info     ] signal_refused                 detail='score 48.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:05 [info     ] signal_refused                 detail='score 44.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:06 [info     ] signal_refused                 detail='score 48.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:06 [info     ] signal_refused                 detail='score 51.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:06 [info     ] signal_refused                 detail='score 51.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:06 [info     ] signal_refused                 detail='score 51.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:06 [info     ] signal_refused                 detail='score 50.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:07 [info     ] signal_refused                 detail='score 49.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:09 [info     ] signal_refused                 detail='already long ETH_USD and hedging is disabled; close the existing position rather than offsetting it' engine=backtest reason=opposing_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:09 [info     ] signal_refused                 detail='score 45.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:10 [info     ] signal_refused                 detail='score 51.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:10 [info     ] signal_refused                 detail='score 52.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:10 [info     ] signal_refused                 detail='score 52.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:11 [info     ] signal_refused                 detail='score 49.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:11 [info     ] signal_refused                 detail='score 49.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:11 [info     ] signal_refused                 detail='score 52.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:11 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:12 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:12 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:12 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:15 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:15 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:15 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:15 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:15 [info     ] signal_refused                 detail='score 43.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:16 [info     ] signal_refused                 detail='score 44.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:16 [info     ] signal_refused                 detail='score 52.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:16 [info     ] signal_refused                 detail='score 48.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:18 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:18 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:19 [info     ] signal_refused                 detail='score 44.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:19 [info     ] signal_refused                 detail='score 45.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:20 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:20 [info     ] signal_refused                 detail='score 46.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:21 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:21 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:21 [info     ] signal_refused                 detail='score 43.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:22 [info     ] signal_refused                 detail='score 53.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:22 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:22 [info     ] signal_refused                 detail='score 44.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:22 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:22 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:22 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:23 [info     ] signal_refused                 detail='score 52.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:24 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:25 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:25 [info     ] signal_refused                 detail='score 45.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:26 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:26 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:26 [info     ] signal_refused                 detail='score 46.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:27 [info     ] signal_refused                 detail='score 44.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:27 [info     ] signal_refused                 detail='score 44.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:28 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:28 [info     ] signal_refused                 detail='score 45.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:29 [info     ] signal_refused                 detail='score 45.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:29 [info     ] signal_refused                 detail='score 52.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:30 [info     ] signal_refused                 detail='score 52.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:30 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:30 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:31 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:31 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:31 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:32 [info     ] signal_refused                 detail='score 54.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:34 [info     ] signal_refused                 detail='score 45.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:34 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:35 [info     ] signal_refused                 detail='score 47.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:35 [info     ] signal_refused                 detail='score 47.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:37 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:38 [info     ] signal_refused                 detail='score 47.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:38 [info     ] signal_refused                 detail='score 46.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:42 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:42 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:42 [info     ] signal_refused                 detail='score 43.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:42 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:42 [info     ] signal_refused                 detail='score 54.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:43 [info     ] signal_refused                 detail='score 51.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:46 [info     ] signal_refused                 detail='score 54.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:46 [info     ] signal_refused                 detail='score 54.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:47 [info     ] signal_refused                 detail='score 48.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:47 [info     ] signal_refused                 detail='score 51.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:49 [info     ] signal_refused                 detail='score 51.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:50 [info     ] signal_refused                 detail='score 54.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:52 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:53 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:54 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:54 [info     ] signal_refused                 detail='score 47.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:54 [info     ] signal_refused                 detail='score 47.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:55 [info     ] signal_refused                 detail='score 46.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:55 [info     ] signal_refused                 detail='score 48.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:55 [info     ] signal_refused                 detail='score 48.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:55 [info     ] signal_refused                 detail='score 45.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:57 [info     ] signal_refused                 detail='score 53.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:43:59 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:00 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:01 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:01 [info     ] signal_refused                 detail='score 46.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:04 [info     ] signal_refused                 detail='score 48.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:04 [info     ] signal_refused                 detail='score 51.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:08 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:09 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:16 [info     ] signal_refused                 detail='score 48.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:16 [info     ] signal_refused                 detail='score 45.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:16 [info     ] signal_refused                 detail='score 44.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:16 [info     ] signal_refused                 detail='score 44.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:17 [info     ] signal_refused                 detail='score 50.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:17 [info     ] signal_refused                 detail='score 52.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:19 [info     ] signal_refused                 detail='score 45.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:21 [info     ] signal_refused                 detail='score 52.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:22 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:22 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:23 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:24 [info     ] signal_refused                 detail='score 44.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:24 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:24 [info     ] signal_refused                 detail='score 49.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:25 [info     ] signal_refused                 detail='score 55.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:26 [info     ] signal_refused                 detail='score 40.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:27 [info     ] signal_refused                 detail='score 40.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:28 [info     ] signal_refused                 detail='score 54.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:30 [info     ] signal_refused                 detail='score 45.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:30 [info     ] signal_refused                 detail='score 47.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:30 [info     ] signal_refused                 detail='score 48.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:31 [info     ] signal_refused                 detail='score 54.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:32 [info     ] signal_refused                 detail='score 44.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:32 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:34 [info     ] signal_refused                 detail='score 43.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:37 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:37 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:38 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:38 [info     ] signal_refused                 detail='score 46.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:38 [info     ] signal_refused                 detail='score 46.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:39 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:39 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:39 [info     ] signal_refused                 detail='score 47.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:39 [info     ] signal_refused                 detail='score 47.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:40 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:40 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:43 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:44 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:44 [info     ] signal_refused                 detail='score 46.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:51 [info     ] signal_refused                 detail='score 43.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:52 [info     ] signal_refused                 detail='score 45.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:52 [info     ] signal_refused                 detail='score 46.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:53 [info     ] signal_refused                 detail='score 48.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:54 [info     ] signal_refused                 detail='score 50.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:56 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:56 [info     ] signal_refused                 detail='score 52.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:56 [info     ] signal_refused                 detail='score 51.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:56 [info     ] signal_refused                 detail='score 47.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:56 [info     ] signal_refused                 detail='score 48.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:57 [info     ] signal_refused                 detail='score 48.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:57 [info     ] signal_refused                 detail='score 47.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:58 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:44:58 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:01 [info     ] signal_refused                 detail='score 49.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:02 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:03 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:03 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:04 [info     ] signal_refused                 detail='score 48.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:04 [info     ] signal_refused                 detail='score 48.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:04 [info     ] signal_refused                 detail='score 48.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:06 [info     ] signal_refused                 detail='score 52.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:08 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:13 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:14 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:16 [info     ] signal_refused                 detail='already long ETH_USD and hedging is disabled; close the existing position rather than offsetting it' engine=backtest reason=opposing_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:16 [info     ] signal_refused                 detail='score 44.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:17 [info     ] signal_refused                 detail='score 43.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:19 [info     ] signal_refused                 detail='score 48.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:25 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:29 [info     ] signal_refused                 detail='score 49.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:29 [info     ] signal_refused                 detail='score 52.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:33 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:33 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:35 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:35 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:38 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:38 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:39 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:39 [info     ] signal_refused                 detail='score 45.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:39 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:40 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:45 [info     ] signal_refused                 detail='score 54.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:45 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:45 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:46 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:46 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:48 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:48 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:50 [info     ] signal_refused                 detail='score 50.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:50 [info     ] signal_refused                 detail='score 41.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:50 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:51 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:52 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:53 [info     ] signal_refused                 detail='score 48.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:54 [info     ] signal_refused                 detail='score 54.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:55 [info     ] signal_refused                 detail='score 50.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:56 [info     ] signal_refused                 detail='score 50.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:56 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:45:59 [info     ] signal_refused                 detail='score 45.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:01 [info     ] signal_refused                 detail='score 50.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:01 [info     ] signal_refused                 detail='score 50.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:02 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:04 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:08 [info     ] signal_refused                 detail='score 48.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:09 [info     ] signal_refused                 detail='score 48.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:09 [info     ] signal_refused                 detail='score 51.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:10 [info     ] signal_refused                 detail='score 53.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:11 [info     ] signal_refused                 detail='score 51.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:12 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:13 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:13 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:14 [info     ] signal_refused                 detail='score 50.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:17 [info     ] signal_refused                 detail='score 44.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:20 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:20 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:21 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:21 [info     ] signal_refused                 detail='score 45.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:22 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:22 [info     ] signal_refused                 detail='score 49.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:22 [info     ] signal_refused                 detail='score 48.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:23 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:23 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:25 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:26 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:26 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:35 [info     ] signal_refused                 detail='score 38.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:39 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:41 [info     ] signal_refused                 detail='score 53.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:47 [info     ] signal_refused                 detail='already short ETH_USD and hedging is disabled; close the existing position rather than offsetting it' engine=backtest reason=opposing_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:51 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:51 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:52 [info     ] signal_refused                 detail='score 53.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:52 [info     ] signal_refused                 detail='score 52.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:56 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:58 [info     ] signal_refused                 detail='score 46.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:46:58 [info     ] signal_refused                 detail='score 45.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:00 [info     ] signal_refused                 detail='score 51.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:01 [info     ] signal_refused                 detail='score 51.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:01 [info     ] signal_refused                 detail='score 53.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:03 [info     ] signal_refused                 detail='score 50.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:04 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:06 [info     ] signal_refused                 detail='score 45.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:06 [info     ] signal_refused                 detail='score 48.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:06 [info     ] signal_refused                 detail='score 47.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:09 [info     ] signal_refused                 detail='score 54.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:09 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:10 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:18 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:20 [info     ] signal_refused                 detail='score 50.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:21 [info     ] signal_refused                 detail='score 46.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:21 [info     ] signal_refused                 detail='score 46.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:22 [info     ] signal_refused                 detail='score 45.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:22 [info     ] signal_refused                 detail='score 53.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:23 [info     ] signal_refused                 detail='score 48.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:23 [info     ] signal_refused                 detail='score 47.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:24 [info     ] signal_refused                 detail='score 49.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:24 [info     ] signal_refused                 detail='score 50.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:26 [info     ] signal_refused                 detail='score 43.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:27 [info     ] signal_refused                 detail='score 53.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:28 [info     ] signal_refused                 detail='score 51.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:28 [info     ] signal_refused                 detail='score 49.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:28 [info     ] signal_refused                 detail='score 47.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:31 [info     ] signal_refused                 detail='score 51.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:33 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:38 [info     ] signal_refused                 detail='score 44.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:41 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:41 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:43 [info     ] signal_refused                 detail='score 43.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:44 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:44 [info     ] signal_refused                 detail='already holding 1 position(s) in ETH_USD; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:45 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:45 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:45 [info     ] signal_refused                 detail='score 46.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:46 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:46 [info     ] signal_refused                 detail='score 47.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:48 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:48 [info     ] signal_refused                 detail='score 45.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:49 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:49 [info     ] signal_refused                 detail='score 48.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:50 [info     ] signal_refused                 detail='score 51.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:52 [info     ] signal_refused                 detail='score 42.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:53 [info     ] signal_refused                 detail='score 51.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:53 [info     ] signal_refused                 detail='score 47.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:53 [info     ] signal_refused                 detail='score 46.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:53 [info     ] signal_refused                 detail='score 49.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:54 [info     ] signal_refused                 detail='score 50.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:54 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:54 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:54 [info     ] signal_refused                 detail='score 53.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:55 [info     ] signal_refused                 detail='score 46.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:56 [info     ] signal_refused                 detail='score 49.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:56 [info     ] signal_refused                 detail='score 45.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:56 [info     ] signal_refused                 detail='score 46.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:57 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+2026-08-22 17:47:57 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=pure_price_action symbol=ETH_USD
+
+  ETH_USD · 32000 H1 bars (stored) · purepa
+  ────────────────────────────────────────────────────────────
+  248 trades over 1320 days
+return -4.52%, max drawdown 14.43%
+net -4518.798542 USD, costs 0 USD
+win rate 42.3%
+expectancy -0.005R per trade
+  cycles run          31700
+  signals generated   735
+  248 trades were taken
+  refused by risk control:
+    low_score                    417
+    duplicate_position           67
+    opposing_position            3
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=purepa symbol=ETH_USD gate=55

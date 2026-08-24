@@ -1,0 +1,56 @@
+{% extends "web/base.html" %}
+{% block content %}
+<div class="page-head">
+  <h1>Signals</h1>
+  <label class="visually-hidden" for="filter">Filter signals</label>
+  <input id="filter" type="text" placeholder="Filter…" data-filter="#signals" style="max-width:14rem">
+</div>
+
+<section class="card">
+  <h2>Refusals <span class="muted">last 7 days</span></h2>
+  <div class="table-wrap">
+    <table data-sortable>
+      <thead><tr><th>Reason</th><th class="num">Count</th></tr></thead>
+      <tbody>
+        {% for reason, count in refusals %}
+        <tr><td>{{ reason|default:"unspecified" }}</td><td class="num">{{ count }}</td></tr>
+        {% empty %}
+        <tr><td colspan="2" class="empty">Nothing was refused.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Proposals</h2>
+  <div class="table-wrap">
+    <table id="signals" data-sortable>
+      <thead>
+        <tr>
+          <th>Generated</th><th>Symbol</th><th>Strategy</th><th>Side</th>
+          <th class="num">Score</th><th>Outcome</th><th>Why not</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for signal in signals %}
+        <tr>
+          <td data-value="{{ signal.generated_at|date:'c' }}"><span data-ago="{{ signal.generated_at|date:'c' }}"></span></td>
+          <td class="mono">{{ signal.symbol }}</td>
+          <td>{{ signal.strategy }}</td>
+          <td class="{{ signal.direction.value }}">{{ signal.direction.value }}</td>
+          <td class="num" data-value="{{ signal.score_total }}">
+            {{ signal.score_total|floatformat:1 }}
+            <span class="muted">{{ signal.score_quality.value }}</span>
+          </td>
+          <td><span class="pill {{ signal.outcome.value }}">{{ signal.outcome.value }}</span></td>
+          <td class="wrap muted">{{ signal.rejection_reason }}</td>
+        </tr>
+        {% empty %}
+        <tr><td colspan="7" class="empty">No signal has been generated yet.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}

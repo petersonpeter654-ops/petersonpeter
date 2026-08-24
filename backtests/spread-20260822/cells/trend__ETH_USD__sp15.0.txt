@@ -1,0 +1,20 @@
+
+  ETH_USD · 32000 H1 bars (stored) · trend
+  ────────────────────────────────────────────────────────────
+  83 trades over 1320 days
+return 0.90%, max drawdown 8.48%
+net 895.143893 USD, costs 0 USD
+win rate 47.0%
+expectancy 0.013R per trade
+  cycles run          31700
+  signals generated   707
+  83 trades were taken
+  refused by risk control:
+    low_score                    344
+    duplicate_position           254
+    opposing_position            26
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=trend symbol=ETH_USD spread=15.0

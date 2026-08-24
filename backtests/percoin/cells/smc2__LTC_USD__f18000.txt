@@ -1,0 +1,20 @@
+
+  LTC_USD · 6000 H1 bars (stored) · smc2
+  ────────────────────────────────────────────────────────────
+  56 trades over 212 days
+return 3.05%, max drawdown 9.23%
+net 3047.1717 USD, costs 0 USD
+win rate 37.5%
+expectancy -0.087R per trade
+  buy & hold  return 12.28%, max drawdown 38.36%
+  ! buy & hold returned 12.28% against the strategy's 3.05% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   87
+  56 trades were taken
+  refused by risk control:
+    duplicate_position           31
+  ! the run covers 212 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

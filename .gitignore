@@ -1,0 +1,48 @@
+# ── Secrets — never commit ──────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+firebase_credentials.json
+
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# ── Tooling caches ──────────────────────────────────────────────────────────
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# ── Runtime data ────────────────────────────────────────────────────────────
+*.sqlite
+*.sqlite3
+*.db
+# Backups do not end in .db — apex-exness.db.pre-recovery-20260824 is 42MB of
+# live ledger and was staged by the rule above missing it.
+*.db.*
+data/
+logs/
+*.log
+exports/
+
+# ── Generated / runtime ─────────────────────────────────────────────────────
+# collectstatic output, rebuilt by the deploy; pidfiles and bridge logs written
+# by ./apex-up.
+staticfiles/
+run/
+
+# ── Editors / OS ────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+.DS_Store

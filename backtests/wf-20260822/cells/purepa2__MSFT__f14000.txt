@@ -1,0 +1,23 @@
+
+  MSFT · 12822 H1 bars (stored) · purepa2
+  ────────────────────────────────────────────────────────────
+  240 trades over 1739 days
+return 1.43%, max drawdown 15.51%
+net 1434.30 USD, costs 0 USD
+win rate 47.3%
+expectancy 0.003R per trade
+  buy & hold  return 194.61%, max drawdown 38.20%, CAGR 25.46%, Calmar 0.67
+  strategy    Calmar 0.02
+  ! buy & hold returned 194.61% against the strategy's 1.43% — this run did not beat owning the instrument
+  cycles run          11922
+  signals generated   1157
+  240 trades were taken
+  refused by risk control:
+    drawdown_limit               588
+    duplicate_position           149
+    poor_reward_risk             111
+    opposing_position            69
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

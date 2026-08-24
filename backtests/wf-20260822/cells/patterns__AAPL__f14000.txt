@@ -1,0 +1,39 @@
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=chart_patterns symbol=AAPL ts=2026-08-22T22:37:14.698012Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 414, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/chart_patterns.py", line 225, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: AAPL short signal has stop 165.79 at or below entry 165.95; a short's stop must sit above its entry
+
+  AAPL · 12958 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  14 trades over 1762 days
+return -3.44%, max drawdown 6.38%
+net -3440.66 USD, costs 0 USD
+win rate 42.9%
+expectancy -0.334R per trade
+  buy & hold  return 362.83%, max drawdown 34.98%, CAGR 37.35%, Calmar 1.07
+  strategy    Calmar -0.11
+  ! buy & hold returned 362.83% against the strategy's -3.44% — this run did not beat owning the instrument
+  cycles run          12058
+  signals generated   326
+  14 trades were taken
+  refused by risk control:
+    poor_reward_risk             284
+    duplicate_position           25
+    opposing_position            3
+  ! only 14 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

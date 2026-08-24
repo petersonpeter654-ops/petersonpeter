@@ -1,0 +1,378 @@
+2026-08-22 17:59:13 [info     ] signal_refused                 detail='score 36.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:13 [info     ] signal_refused                 detail='score 12.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:13 [info     ] signal_refused                 detail='score 14.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:13 [info     ] signal_refused                 detail='expected reward:risk of 1.11 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:13 [info     ] signal_refused                 detail='expected reward:risk of 1.24 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:13 [info     ] signal_refused                 detail='expected reward:risk of 1.22 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:13 [info     ] signal_refused                 detail='score 41.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:13 [info     ] signal_refused                 detail='score 52.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='score 18.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='score 21.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='score 33.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='score 37.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='score 33.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='score 29.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='score 29.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:14 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='score 50.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='score 50.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='score 49.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='score 15.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='score 16.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='score 27.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='score 29.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='expected reward:risk of 1.30 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='score 38.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='score 29.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='score 29.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='score 28.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='score 28.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='score 29.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='score 29.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='score 18.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='score 15.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='score 43.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:15 [info     ] signal_refused                 detail='score 23.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:16 [error    ] strategy_failed                engine=backtest strategy=chart_patterns symbol=AAPL
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 385, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/chart_patterns.py", line 225, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: AAPL short signal has stop 165.79 at or below entry 165.95; a short's stop must sit above its entry
+2026-08-22 17:59:16 [info     ] signal_refused                 detail='score 26.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:16 [info     ] signal_refused                 detail='score 30.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:16 [info     ] signal_refused                 detail='score 32.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:16 [info     ] signal_refused                 detail='score 22.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='score 17.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='score 29.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='score 26.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='score 12.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='score 21.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='score 32.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='score 24.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='score 33.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='score 34.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='score 33.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='score 47.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='expected reward:risk of 0.87 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='score 23.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:17 [info     ] signal_refused                 detail='score 53.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:18 [info     ] signal_refused                 detail='score 24.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:18 [info     ] signal_refused                 detail='score 21.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:18 [info     ] signal_refused                 detail='score 27.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:18 [info     ] signal_refused                 detail='score 13.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:18 [info     ] signal_refused                 detail='score 12.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:18 [info     ] signal_refused                 detail='score 22.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:18 [info     ] signal_refused                 detail='score 17.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:18 [info     ] signal_refused                 detail='score 16.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:18 [info     ] signal_refused                 detail='score 26.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:18 [info     ] signal_refused                 detail='score 13.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:18 [info     ] signal_refused                 detail='score 27.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:18 [info     ] signal_refused                 detail='score 34.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:18 [info     ] signal_refused                 detail='score 32.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:19 [info     ] signal_refused                 detail='score 21.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:19 [info     ] signal_refused                 detail='score 28.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:19 [info     ] signal_refused                 detail='score 20.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:19 [info     ] signal_refused                 detail='score 19.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:19 [info     ] signal_refused                 detail='score 31.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:19 [info     ] signal_refused                 detail='score 33.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:19 [info     ] signal_refused                 detail='score 26.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='score 50.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='score 48.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='score 54.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='score 40.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='score 46.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='score 25.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='score 21.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='score 14.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='score 14.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:20 [info     ] signal_refused                 detail='score 10.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:21 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:21 [info     ] signal_refused                 detail='score 24.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:21 [info     ] signal_refused                 detail='score 29.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:21 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:21 [info     ] signal_refused                 detail='score 50.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='score 30.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='score 31.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='score 24.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='score 20.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='score 30.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='score 31.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='score 22.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='score 24.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:22 [info     ] signal_refused                 detail='score 14.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='score 10.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='score 10.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='score 31.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='score 36.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='score 37.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='score 46.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='score 49.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='score 38.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='score 37.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='score 28.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='score 28.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:23 [info     ] signal_refused                 detail='score 29.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='score 44.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='score 44.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='score 46.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='score 45.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='score 26.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='score 53.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:24 [info     ] signal_refused                 detail='expected reward:risk of 0.92 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='score 31.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='score 17.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='score 17.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:25 [info     ] signal_refused                 detail='score 17.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='score 45.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='score 45.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='score 40.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='score 33.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='score 32.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='score 43.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='score 47.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='score 45.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:26 [info     ] signal_refused                 detail='score 13.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='score 41.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='score 46.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='score 44.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='score 40.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='score 35.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='score 12.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='expected reward:risk of 0.99 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='expected reward:risk of 1.01 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:27 [info     ] signal_refused                 detail='expected reward:risk of 1.46 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='score 17.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='score 46.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='score 34.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='expected reward:risk of 1.40 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='expected reward:risk of 1.49 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='expected reward:risk of 1.14 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='score 15.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='score 15.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='score 14.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:28 [info     ] signal_refused                 detail='score 13.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:29 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:29 [info     ] signal_refused                 detail='expected reward:risk of 0.83 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:29 [info     ] signal_refused                 detail='score 20.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:29 [info     ] signal_refused                 detail='score 18.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:29 [info     ] signal_refused                 detail='score 23.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='score 22.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='score 20.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='score 52.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='score 12.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:30 [info     ] signal_refused                 detail='score 12.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='score 45.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='score 48.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='score 48.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='score 47.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:31 [info     ] signal_refused                 detail='expected reward:risk of 0.93 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='score 20.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='score 41.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='score 24.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='score 34.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:33 [info     ] signal_refused                 detail='score 31.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:34 [info     ] signal_refused                 detail='score 20.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:34 [info     ] signal_refused                 detail='score 21.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:34 [info     ] signal_refused                 detail='score 23.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:34 [info     ] signal_refused                 detail='score 23.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='score 20.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='score 11.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='score 22.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='score 14.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='score 31.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='score 10.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='score 10.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='score 17.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:35 [info     ] signal_refused                 detail='score 18.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='score 51.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 0.90 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='expected reward:risk of 1.07 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='score 49.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='score 50.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:36 [info     ] signal_refused                 detail='score 48.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:37 [info     ] signal_refused                 detail='score 10.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:37 [info     ] signal_refused                 detail='score 10.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:37 [info     ] signal_refused                 detail='score 7.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:37 [info     ] signal_refused                 detail='score 52.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:37 [info     ] signal_refused                 detail='score 52.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:37 [info     ] signal_refused                 detail='score 52.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='expected reward:risk of 1.08 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='expected reward:risk of 1.17 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='expected reward:risk of 1.00 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='score 15.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='score 25.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:38 [info     ] signal_refused                 detail='score 23.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='score 41.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='score 38.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='expected reward:risk of 0.92 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:39 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 39.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 40.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 16.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 21.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 31.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 24.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 36.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 30.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:40 [info     ] signal_refused                 detail='score 32.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 11.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 11.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 11.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 11.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 14.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 13.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 26.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 26.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 31.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 24.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 11.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 46.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:41 [info     ] signal_refused                 detail='score 49.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='score 23.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='score 22.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='score 43.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='score 16.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='score 26.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='score 29.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='score 19.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:42 [info     ] signal_refused                 detail='score 17.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 0.93 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 0.86 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='score 46.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:43 [info     ] signal_refused                 detail='score 46.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='score 27.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='score 16.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='score 24.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='score 20.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='score 24.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='score 24.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:44 [info     ] signal_refused                 detail='score 50.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='score 44.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='score 41.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='score 42.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='score 42.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:45 [info     ] signal_refused                 detail='score 44.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='score 43.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:46 [info     ] signal_refused                 detail='score 41.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='score 50.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:47 [info     ] signal_refused                 detail='score 48.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:48 [info     ] signal_refused                 detail='score 46.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:48 [info     ] signal_refused                 detail='score 41.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:48 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:48 [info     ] signal_refused                 detail='score 43.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:49 [info     ] signal_refused                 detail='score 48.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:49 [info     ] signal_refused                 detail='score 15.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='expected reward:risk of 1.15 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='expected reward:risk of 1.15 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='already holding 1 position(s) in AAPL; adding is averaging or pyramiding, which is a strategy rather than an accident' engine=backtest reason=duplicate_position strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='expected reward:risk of 0.84 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='expected reward:risk of 0.92 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='score 10.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='score 31.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='score 43.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:50 [info     ] signal_refused                 detail='score 28.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='score 43.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='score 37.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='score 15.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='expected reward:risk of 1.20 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='expected reward:risk of 1.09 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='expected reward:risk of 0.82 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='expected reward:risk of 0.93 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='score 42.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='score 44.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='score 46.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='score 40.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='score 24.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:51 [info     ] signal_refused                 detail='expected reward:risk of 0.89 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:52 [info     ] signal_refused                 detail='score 21.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:52 [info     ] signal_refused                 detail='score 16.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:53 [info     ] signal_refused                 detail='score 20.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:53 [info     ] signal_refused                 detail='score 16.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:53 [info     ] signal_refused                 detail='score 14.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:53 [info     ] signal_refused                 detail='score 10.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:53 [info     ] signal_refused                 detail='score 15.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='score 48.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='score 46.3 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='score 38.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:54 [info     ] signal_refused                 detail='score 36.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:55 [info     ] signal_refused                 detail='expected reward:risk of 0.88 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:55 [info     ] signal_refused                 detail='score 42.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:55 [info     ] signal_refused                 detail='score 44.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:55 [info     ] signal_refused                 detail='score 23.2 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:56 [info     ] signal_refused                 detail='score 10.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:56 [info     ] signal_refused                 detail='score 10.5 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:56 [info     ] signal_refused                 detail='score 28.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:57 [info     ] signal_refused                 detail='score 22.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:57 [info     ] signal_refused                 detail='score 20.4 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:57 [info     ] signal_refused                 detail='score 26.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:57 [info     ] signal_refused                 detail='score 41.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:57 [info     ] signal_refused                 detail='score 25.9 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:57 [info     ] signal_refused                 detail='score 12.1 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:57 [info     ] signal_refused                 detail='score 33.7 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:57 [info     ] signal_refused                 detail='expected reward:risk of 0.81 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:57 [info     ] signal_refused                 detail='score 54.0 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:57 [info     ] signal_refused                 detail='expected reward:risk of 0.91 is below the minimum of 1.5' engine=backtest reason=poor_reward_risk strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:57 [info     ] signal_refused                 detail='score 23.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:58 [info     ] signal_refused                 detail='score 15.8 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+2026-08-22 17:59:58 [info     ] signal_refused                 detail='score 25.6 is below the minimum of 55.0' engine=backtest reason=low_score strategy=chart_patterns symbol=AAPL
+
+  AAPL · 13479 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  6 trades over 2015 days
+return 2.80%, max drawdown 2.52%
+net 2802.51 USD, costs 0 USD
+win rate 66.7%
+expectancy 0.456R per trade
+  cycles run          13179
+  signals generated   347
+  6 trades were taken
+  refused by risk control:
+    low_score                    273
+    poor_reward_risk             60
+    duplicate_position           8
+  ! only 6 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=patterns symbol=AAPL gate=55

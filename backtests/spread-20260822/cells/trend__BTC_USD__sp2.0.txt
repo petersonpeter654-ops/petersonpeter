@@ -1,0 +1,20 @@
+
+  BTC_USD · 32000 H1 bars (stored) · trend
+  ────────────────────────────────────────────────────────────
+  92 trades over 1320 days
+return 1.97%, max drawdown 8.28%
+net 1971.9514722 USD, costs 0 USD
+win rate 46.7%
+expectancy 0.029R per trade
+  cycles run          31700
+  signals generated   599
+  92 trades were taken
+  refused by risk control:
+    duplicate_position           242
+    low_score                    229
+    opposing_position            36
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
+CELL strategy=trend symbol=BTC_USD spread=2.0

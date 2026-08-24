@@ -1,0 +1,21 @@
+
+  BTC_USD · 7000 H1 bars (stored) · patterns2
+  ────────────────────────────────────────────────────────────
+  78 trades over 274 days
+return 7.72%, max drawdown 13.70%
+net 7718.0563548 USD, costs 0 USD
+win rate 43.6%
+expectancy 0.098R per trade
+  buy & hold  return 163.34%, max drawdown 20.97%
+  ! buy & hold returned 163.34% against the strategy's 7.72% — this run did not beat owning the instrument
+  cycles run          6600
+  signals generated   123
+  78 trades were taken
+  refused by risk control:
+    duplicate_position           31
+    opposing_position            14
+  ! the run covers 274 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
