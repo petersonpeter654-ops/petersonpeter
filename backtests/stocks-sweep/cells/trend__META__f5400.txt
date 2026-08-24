@@ -1,0 +1,21 @@
+
+  META · 1800 H1 bars (stored) · trend
+  ────────────────────────────────────────────────────────────
+  5 trades over 131 days
+return 7.94%, max drawdown 1.31%
+net 7942.17 USD, costs 0 USD
+win rate 80.0%
+expectancy 2.631R per trade
+  buy & hold  return 68.97%, max drawdown 21.25%
+  ! buy & hold returned 68.97% against the strategy's 7.94% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   30
+  5 trades were taken
+  refused by risk control:
+    duplicate_position           25
+  ! only 5 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 131 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

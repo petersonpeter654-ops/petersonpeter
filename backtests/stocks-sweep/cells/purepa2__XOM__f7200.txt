@@ -1,0 +1,22 @@
+
+  XOM · 1800 H1 bars (stored) · purepa2
+  ────────────────────────────────────────────────────────────
+  40 trades over 188 days
+return -3.53%, max drawdown 8.92%
+net -3530.38 USD, costs 0 USD
+win rate 40.0%
+expectancy -0.082R per trade
+  buy & hold  return 34.07%, max drawdown 22.63%
+  ! buy & hold returned 34.07% against the strategy's -3.53% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   76
+  40 trades were taken
+  refused by risk control:
+    poor_reward_risk             16
+    duplicate_position           11
+    opposing_position            9
+  ! the run covers 188 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,20 @@
+
+  AAPL · 1800 H1 bars (stored) · crt2
+  ────────────────────────────────────────────────────────────
+  38 trades over 136 days
+return -17.81%, max drawdown 18.59%
+net -17809.42 USD, costs 0 USD
+win rate 23.7%
+expectancy -0.433R per trade
+  buy & hold  return 1.90%, max drawdown 19.44%
+  ! buy & hold returned 1.90% against the strategy's -17.81% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   43
+  38 trades were taken
+  refused by risk control:
+    duplicate_position           5
+  ! the run covers 136 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

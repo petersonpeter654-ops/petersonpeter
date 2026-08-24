@@ -1,0 +1,21 @@
+
+  XAU_USD · 1800 H1 bars (stored) · trend
+  ────────────────────────────────────────────────────────────
+  4 trades over 56 days
+return -0.67%, max drawdown 2.93%
+net -671.00 USD, costs 0 USD
+win rate 25.0%
+expectancy -0.276R per trade
+  buy & hold  return 16.15%, max drawdown 10.46%
+  ! buy & hold returned 16.15% against the strategy's -0.67% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   10
+  4 trades were taken
+  refused by risk control:
+    duplicate_position           6
+  ! only 4 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 56 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

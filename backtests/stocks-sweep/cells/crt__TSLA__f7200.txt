@@ -1,0 +1,23 @@
+
+  TSLA · 1800 H1 bars (stored) · crt
+  ────────────────────────────────────────────────────────────
+  8 trades over 132 days
+return 1.96%, max drawdown 3.57%
+net 1959.81 USD, costs 0 USD
+win rate 50.0%
+expectancy 0.232R per trade
+  buy & hold  return 95.71%, max drawdown 29.76%
+  ! buy & hold returned 95.71% against the strategy's 1.96% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   20
+  8 trades were taken
+  refused by risk control:
+    poor_reward_risk             6
+    duplicate_position           4
+    opposing_position            2
+  ! only 8 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 132 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

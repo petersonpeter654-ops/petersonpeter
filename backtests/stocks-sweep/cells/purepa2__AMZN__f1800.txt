@@ -1,0 +1,22 @@
+
+  AMZN · 1800 H1 bars (stored) · purepa2
+  ────────────────────────────────────────────────────────────
+  47 trades over 128 days
+return -18.06%, max drawdown 19.79%
+net -18055.05 USD, costs 0 USD
+win rate 36.2%
+expectancy -0.414R per trade
+  buy & hold  return 16.75%, max drawdown 19.95%
+  ! buy & hold returned 16.75% against the strategy's -18.06% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   101
+  47 trades were taken
+  refused by risk control:
+    duplicate_position           22
+    poor_reward_risk             18
+    opposing_position            14
+  ! the run covers 128 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

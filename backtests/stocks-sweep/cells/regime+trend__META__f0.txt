@@ -1,0 +1,21 @@
+
+  META · 1800 H1 bars (stored) · regime+trend
+  ────────────────────────────────────────────────────────────
+  13 trades over 130 days
+return -4.41%, max drawdown 5.42%
+net -4406.31 USD, costs 0 USD
+win rate 15.4%
+expectancy -0.327R per trade
+  buy & hold  return -13.13%, max drawdown 29.42%
+  cycles run          900
+  signals generated   240
+  13 trades were taken
+  refused by risk control:
+    duplicate_position           226
+    opposing_position            1
+  ! only 13 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 130 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

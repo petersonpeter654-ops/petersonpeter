@@ -1,0 +1,21 @@
+
+  NVDA · 1800 H1 bars (stored) · trend
+  ────────────────────────────────────────────────────────────
+  4 trades over 132 days
+return -3.25%, max drawdown 3.71%
+net -3249.95 USD, costs 0 USD
+win rate 0.0%
+expectancy -0.810R per trade
+  buy & hold  return 149.46%, max drawdown 19.04%
+  ! buy & hold returned 149.46% against the strategy's -3.25% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   17
+  4 trades were taken
+  refused by risk control:
+    duplicate_position           13
+  ! only 4 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 132 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,20 @@
+
+  XAU_USD · 1800 H1 bars (stored) · smc2
+  ────────────────────────────────────────────────────────────
+  6 trades over 55 days
+return 0.35%, max drawdown 2.83%
+net 347.05 USD, costs 0 USD
+win rate 50.0%
+expectancy -0.030R per trade
+  buy & hold  return -0.13%, max drawdown 16.88%
+  cycles run          900
+  signals generated   7
+  6 trades were taken
+  refused by risk control:
+    duplicate_position           1
+  ! only 6 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 55 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

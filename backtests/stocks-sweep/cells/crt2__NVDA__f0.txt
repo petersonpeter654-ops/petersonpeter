@@ -1,0 +1,22 @@
+
+  NVDA · 1800 H1 bars (stored) · crt2
+  ────────────────────────────────────────────────────────────
+  40 trades over 130 days
+return -20.87%, max drawdown 21.95%
+net -20867.30 USD, costs 0 USD
+win rate 22.5%
+expectancy -0.534R per trade
+  buy & hold  return 16.44%, max drawdown 19.01%
+  ! buy & hold returned 16.44% against the strategy's -20.87% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   61
+  40 trades were taken
+  refused by risk control:
+    duplicate_position           13
+    opposing_position            8
+  ! the run covers 130 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 22.0%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

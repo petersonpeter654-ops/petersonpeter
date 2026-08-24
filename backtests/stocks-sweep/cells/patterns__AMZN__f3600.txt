@@ -1,0 +1,22 @@
+
+  AMZN · 1800 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  1 trades over 134 days
+return 0.42%, max drawdown 0.96%
+net 421.95 USD, costs 0 USD
+win rate 100.0%
+expectancy 0.407R per trade
+  buy & hold  return 6.79%, max drawdown 23.37%
+  ! buy & hold returned 6.79% against the strategy's 0.42% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   16
+  1 trades were taken
+  refused by risk control:
+    poor_reward_risk             15
+  ! only 1 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 134 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no losing trades, which makes profit factor undefined rather than excellent; this nearly always means the sample is too small
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

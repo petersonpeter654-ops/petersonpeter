@@ -1,0 +1,19 @@
+
+  AMZN · 1800 H1 bars (stored) · reversion
+  ────────────────────────────────────────────────────────────
+  2 trades over 132 days
+return -2.18%, max drawdown 2.26%
+net -2177.22 USD, costs 0 USD
+win rate 0.0%
+expectancy -1.034R per trade
+  buy & hold  return 36.11%, max drawdown 21.57%
+  ! buy & hold returned 36.11% against the strategy's -2.18% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   2
+  2 trades were taken
+  ! only 2 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 132 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

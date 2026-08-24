@@ -1,0 +1,22 @@
+
+  XAU_USD · 1800 H1 bars (stored) · crt
+  ────────────────────────────────────────────────────────────
+  9 trades over 56 days
+return 2.47%, max drawdown 2.31%
+net 2473.90 USD, costs 0 USD
+win rate 44.4%
+expectancy 0.193R per trade
+  buy & hold  return 0.57%, max drawdown 24.42%
+  cycles run          900
+  signals generated   37
+  9 trades were taken
+  refused by risk control:
+    poor_reward_risk             18
+    opposing_position            6
+    duplicate_position           4
+  ! only 9 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 56 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

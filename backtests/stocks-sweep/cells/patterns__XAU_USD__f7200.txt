@@ -1,0 +1,38 @@
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=chart_patterns symbol=XAU_USD ts=2026-08-24T18:35:13.251847Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 511, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/chart_patterns.py", line 225, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: XAU_USD long signal has stop 3284.05 at or above entry 3282.705; a long's stop must sit below its entry
+
+  XAU_USD · 1800 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  3 trades over 56 days
+return 5.24%, max drawdown 1.34%
+net 5243.34 USD, costs 0 USD
+win rate 66.7%
+expectancy 1.600R per trade
+  buy & hold  return 16.15%, max drawdown 10.46%
+  ! buy & hold returned 16.15% against the strategy's 5.24% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   23
+  3 trades were taken
+  refused by risk control:
+    poor_reward_risk             15
+    duplicate_position           5
+  ! only 3 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 56 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

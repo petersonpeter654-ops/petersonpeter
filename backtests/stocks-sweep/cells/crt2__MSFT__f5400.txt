@@ -1,0 +1,22 @@
+
+  MSFT · 1800 H1 bars (stored) · crt2
+  ────────────────────────────────────────────────────────────
+  28 trades over 131 days
+return -7.05%, max drawdown 12.87%
+net -7046.57 USD, costs 0 USD
+win rate 25.0%
+expectancy -0.254R per trade
+  buy & hold  return 39.97%, max drawdown 9.44%
+  ! buy & hold returned 39.97% against the strategy's -7.05% — this run did not beat owning the instrument
+  cycles run          900
+  signals generated   40
+  28 trades were taken
+  refused by risk control:
+    duplicate_position           11
+    opposing_position            1
+  ! only 28 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 131 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

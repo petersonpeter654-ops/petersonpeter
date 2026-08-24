@@ -307,12 +307,22 @@ async def cmd_fetch(args: argparse.Namespace) -> int:
     """
     from apex.adapters.data.oanda import OandaData, default_backfill_start
     from apex.config.secrets import require_env
-    from apex.domain.instrument import default_registry
+    from apex.domain.instrument import default_registry, equity
     from apex.domain.types import Timeframe
+    from apex.errors import InvalidInstrumentError
     from apex.storage.repositories import BarRepository
 
     registry = default_registry()
-    instrument = registry.get(args.symbol)
+    # Equities are deliberately absent from the registry — the universe is
+    # discovered by the screener, not enumerated. A fetch has no screener, so a
+    # ticker it has never heard of is synthesised the same way `backtest` does
+    # it, rather than refused. Without this, research data could only ever
+    # cover the instruments someone had hard-coded.
+    try:
+        instrument = registry.get(args.symbol)
+    except InvalidInstrumentError:
+        instrument = equity(args.symbol)
+        registry.register(instrument)
     timeframe = Timeframe.parse(args.timeframe)
     # Through the Clock even here. This is the one place a wall-clock reading
     # legitimately enters the system, and taking it from the same abstraction
