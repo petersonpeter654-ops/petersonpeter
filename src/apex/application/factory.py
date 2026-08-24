@@ -44,7 +44,7 @@ from apex.config.schema import (
     TradingMode,
 )
 from apex.config.secrets import resolve_broker_credentials
-from apex.domain.instrument import Instrument, InstrumentRegistry, default_registry
+from apex.domain.instrument import Instrument, InstrumentRegistry, default_registry, equity
 from apex.domain.money import Money
 from apex.domain.risk import RiskLimits, RiskManager
 from apex.domain.strategies import (
@@ -173,8 +173,12 @@ def build_engine(
             instruments=instruments,
             account_currency="USD",
             history_bars=_history_bars(engine_config),
-            dry_run=config.mode is TradingMode.PAPER
-            and engine_config.broker.kind is not BrokerKind.SIMULATED,
+            # Either the whole process is on paper, or this one engine is.
+            dry_run=engine_config.dry_run
+            or (
+                config.mode is TradingMode.PAPER
+                and engine_config.broker.kind is not BrokerKind.SIMULATED
+            ),
         ),
         broker=broker,
         data=data,
@@ -204,6 +208,15 @@ def _instruments(
     unknown: list[str] = []
     for symbol in engine_config.instruments:
         instrument = registry.find(symbol)
+        if instrument is None and engine_config.kind is EngineKind.STOCKS:
+            # Equities are absent from the registry by design — the universe
+            # changes with listings, so the screener discovers them rather than
+            # anyone enumerating them. A placeholder is safe HERE and only here,
+            # because `adopt_venue_quantities` replaces the volume grid with the
+            # venue's own before the first cycle: nothing is sized on a guessed
+            # contract. Every other engine still fails loudly.
+            instrument = equity(symbol)
+            registry.register(instrument)
         if instrument is None:
             unknown.append(symbol)
         else:

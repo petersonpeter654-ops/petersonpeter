@@ -412,6 +412,15 @@ class EngineConfig(Frozen):
     enabled: bool = False
     """Defaults to off. An engine starts trading only when someone says so."""
 
+    dry_run: bool = False
+    """Decide everything, submit nothing.
+
+    The engine scores, sizes and records exactly as it would live, and stops at
+    the order. This is how a new book is watched before it is trusted with an
+    account — without the global ``mode: paper``, which would silence every
+    other engine in the same file.
+    """
+
     broker: BrokerConfig
     calendar: str = Field(min_length=1)
     """Trading calendar id, e.g. ``"fx"``, ``"nyse"``, ``"crypto"``."""

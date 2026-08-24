@@ -149,6 +149,98 @@ engines:
   # BTCUSDm and ETHUSDm are both published on this account. The suffix is
   # pinned for the same reason it is above: BTCUSDm and BTCUSDTm are different
   # contracts and an inferred suffix is a guess that happens to be right.
+  # ── STOCKS ────────────────────────────────────────────────────────────────
+  # DRY RUN. Added 2026-08-24 to watch what a stock book would do before any of
+  # it is wired for real. It scores, sizes, records signals and refusals exactly
+  # as the live engines do, and stops at the order — `dry_run: true` is per
+  # engine, so the crypto book beside it keeps trading normally.
+  #
+  # Read what it produces against what is already known, which is a great deal
+  # and all of it negative: 700 strategy cells over ten symbols and five windows
+  # (zero pairs beat buy-and-hold in a majority, total -$731,921), 210 earlier
+  # cells on OANDA candles (zero beat it in a single window), and an overnight
+  # measurement across 89 tradeable CFDs (mean edge -7.06bp/day against 25.83bp
+  # of cost). The mechanism behind all three: equities drift upward with shallow
+  # drawdowns, and every strategy here is a trend or downside-protection rule
+  # that needs violent drawdowns to pay.
+  #
+  # So this is not expected to work. It is here to be watched making decisions
+  # on live data, which is the one thing a backtest cannot show.
+  stocks:
+    kind: stocks
+    enabled: true
+    dry_run: true
+    calendar: us_equity
+
+    # Deliberately slow. It shares one MT5 terminal with the live crypto book,
+    # and nine symbols x two timeframes x 900 bars of history is real traffic:
+    # at the crypto engine's 15s cadence it would compete with the book that is
+    # actually trading. Equities move slowly enough that five minutes loses
+    # nothing, and daily strategies lose nothing at any cadence.
+    loop_interval_seconds: 300
+    heartbeat_timeout_seconds: 900
+
+    broker:
+      kind: mt5
+      credentials_ref: EXNESS_DEMO
+      symbol_suffix: "m"
+      bridge:
+        host: localhost
+        port: 18814
+      request_timeout_seconds: 30
+      max_retries: 3
+      backoff_initial_seconds: 2
+      backoff_max_seconds: 64
+
+    # The five with the deepest stored history and the tightest spreads of the
+    # names measured. Not a selection on results — every one of them failed.
+    instruments:
+      - AAPL
+      - MSFT
+      - AMZN
+      - NVDA
+      - TSLA
+
+    max_spread_ratio: 0.25
+
+    risk:
+      risk_per_trade_pct: 0.25
+      max_risk_per_trade_pct: 0.5
+      max_concurrent_positions: 3
+      max_positions_per_instrument: 1
+      max_positions_per_currency: 3
+      max_daily_drawdown_pct: 25.0
+      max_weekly_drawdown_pct: 60.0
+      target_exposure: 0.3
+      max_total_exposure_pct: 1.0
+      correlation_threshold: 0.75
+      max_correlated_risk_pct: 0.5
+      consecutive_loss_trigger: 3
+      consecutive_loss_size_factor: 0.5
+      consecutive_loss_recovery_trades: 5
+
+      # Equities gap through stops overnight and through halts — the one risk
+      # crypto does not carry. Widen the stop for sizing so a gap does not cost
+      # more than the position was ever allowed to lose.
+      gap_policy: widen_stop
+      gap_stop_multiplier: 1.5
+
+      pdt_enabled: false
+      pdt_max_day_trades: 3
+      min_reward_risk: 1.5
+      min_score: 0.0
+
+    # The daily rules, which are the only ones with a premise that is not
+    # already disproved on equities, plus regime_trend for continuity with the
+    # crypto book.
+    strategies:
+      - id: regime_trend
+        enabled: true
+      - id: tsmom
+        enabled: true
+      - id: donchian
+        enabled: true
+
   crypto:
     kind: crypto
     enabled: true

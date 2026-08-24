@@ -54,7 +54,7 @@ from apex.domain.bar import Bar, BarSeries, Quote
 from apex.domain.instrument import Instrument, InstrumentRegistry
 from apex.domain.money import Money
 from apex.domain.order import Fill, OrderAck, OrderRequest, OrderState, Position
-from apex.domain.types import Direction, OrderSide, OrderStatus, OrderType, Timeframe
+from apex.domain.types import AssetClass, Direction, OrderSide, OrderStatus, OrderType, Timeframe
 from apex.errors import (
     BrokerAuthError,
     BrokerConnectionError,
@@ -468,6 +468,22 @@ class Mt5Broker:
             return
         expected_base = instrument.base_currency.upper()
         expected_quote = instrument.quote_currency.upper()
+        if instrument.asset_class is AssetClass.STOCK:
+            # A share has no base currency in the FX sense. MT5 reports a stock
+            # CFD's `currency_base` as the MARGIN currency — AAPLm comes back
+            # USD/USD — while the instrument calls its base the ticker. Checking
+            # them against each other rejects every equity on the venue, which
+            # is a false positive, not a caught mistake. The settlement currency
+            # is the half that carries real risk of being wrong, and it is still
+            # checked.
+            if quote != expected_quote:
+                raise SymbolResolutionError(
+                    f"{instrument.symbol} maps to {venue!r}, which settles in "
+                    f"{quote} rather than {expected_quote}. A share priced in "
+                    "another currency is a different contract; set "
+                    "broker.symbol_overrides rather than trading it."
+                )
+            return
         if base != expected_base or quote != expected_quote:
             raise SymbolResolutionError(
                 f"{instrument.symbol} maps to {venue!r}, but that contract is "
