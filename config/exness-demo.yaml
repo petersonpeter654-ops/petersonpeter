@@ -200,16 +200,42 @@ engines:
       # — a real risk change, not made here.
       - ETH_USD
       #
-      # NOT WIRED, and not a judgement about their backtests: SOL, BNB, XRP and
-      # BCH all report `trade_mode: DISABLED` on this account (checked
-      # 2026-08-24 against the live terminal — of 21 crypto symbols published,
-      # only BTCUSDm, ETHUSDm, BTCUSDTm and ETHBTCm accept orders). Exness
-      # rejects the order before any of this code runs, so wiring them would
-      # produce a stream of venue rejections rather than trades. SOL was the
-      # strongest of them and still failed its own pre-registered 8-window
-      # retest at 6/8. LTC fails on net regardless: 4 of 5 windows, -$12,244.
-      # XRP additionally carries a minimum lot of 20.0, which on a $10k account
-      # is a sizing problem before it is a strategy one.
+      # WIRED 2026-08-24 on the user's instruction, having been told what
+      # follows and having reaffirmed it: every coin whose testing came out
+      # positive on net goes in.
+      #
+      # THESE FOUR CANNOT TRADE HERE, and that is a venue fact, not an opinion
+      # about their backtests. All four report `trade_mode: DISABLED` on this
+      # account — checked 2026-08-24 against the live terminal, where of 21
+      # crypto symbols published only BTCUSDm, ETHUSDm, BTCUSDTm and ETHBTCm
+      # accept orders. Exness refuses the order before any of this code is
+      # involved, so what they produce is a signal and a logged refusal each
+      # cycle (reason `venue_refused`), never a fill.
+      #
+      # They are wired anyway so the book is armed the day the account is
+      # permitted to trade them: nothing here needs changing, the refusals stop
+      # and the fills start. Until then they cost one submit attempt per cycle
+      # each, and nothing else — the engine treats a refusal as a per-symbol
+      # refusal rather than a cycle failure, which had to be fixed first. Before
+      # that fix, wiring even one of these would have halted the whole crypto
+      # engine after five cycles and stopped BTC and ETH trading with it.
+      #
+      # Net across the five held-out windows of backtests/percoin, which is the
+      # criterion being applied here:
+      #   SOL +$456,239   BCH +$136,022   XRP +$38,274   BNB +$16,629
+      # Read them with the same scepticism as the rest: SOL was the strongest
+      # and still failed its own pre-registered 8-window retest at 6/8, and
+      # BNB's +$16,629 is a rounding error against BNB's own move over the same
+      # span. XRP also carries a venue minimum lot of 20.0, which on a $10k
+      # account is a sizing problem before it is a strategy one.
+      - SOL_USD
+      - BCH_USD
+      - XRP_USD
+      - BNB_USD
+      #
+      # LTC is NOT wired. It is the one coin that fails the criterion itself:
+      # 4 of 5 windows beaten but -$12,244 net, having beaten a benchmark that
+      # was falling. "Positive result" is the test, and it does not pass it.
 
 
     max_spread_ratio: 0.25

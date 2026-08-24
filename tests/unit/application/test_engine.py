@@ -33,7 +33,7 @@ from apex.domain.order import OrderRequest, Position
 from apex.domain.risk import RiskDecision, RiskLimits, RiskManager, VetoReason
 from apex.domain.signal import Score, ScoreComponent, Signal, TakeProfit
 from apex.domain.types import Direction, OrderSide, Timeframe
-from apex.errors import DataUnavailableError, ReconciliationError
+from apex.errors import DataUnavailableError, OrderRejectedError, ReconciliationError
 from apex.infra.clock import SimulatedClock
 from apex.ports.broker import QuantityGrid
 
@@ -672,3 +672,58 @@ class TestRiskAttribution:
         engine, _, _ = build()
 
         assert engine.risk_of(self._anonymous("apex-not-ours")) is None
+
+
+class TestAVenueRefusal:
+    """A rejection is a fact about one instrument, not about the engine.
+
+    `OrderRejectedError` is deliberately not transient — the venue understood
+    the order and refused it, so retrying is pointless. But letting it escape
+    the cycle made a per-symbol fact into a per-book one: the runner counts an
+    escaped exception as a cycle failure and halts after five. Wiring one
+    instrument the account may not trade — SOL, XRP, BNB and BCH are all
+    `trade_mode: DISABLED` on this Exness account — would stop BTC and ETH from
+    trading within about a minute.
+    """
+
+    class RefusingBroker:
+        """Accepts nothing, the way a venue treats a disabled symbol."""
+
+        def __init__(self, inner: object) -> None:
+            self._inner = inner
+            self.attempts = 0
+
+        def __getattr__(self, name: str) -> object:
+            return getattr(self._inner, name)
+
+        async def submit(self, order: object) -> None:
+            self.attempts += 1
+            raise OrderRejectedError("MT5 refused BTC_USD: trading is disabled")
+
+    async def test_the_cycle_survives_a_refusal(self) -> None:
+        engine, broker, _ = build()
+        engine.broker = self.RefusingBroker(broker)  # type: ignore[assignment]
+
+        result = await engine.run_cycle(session())
+
+        assert result.submitted == ()
+        assert engine.broker.attempts == 1  # type: ignore[union-attr]
+
+    async def test_the_refusal_is_recorded_rather_than_swallowed(self) -> None:
+        engine, broker, _ = build()
+        engine.broker = self.RefusingBroker(broker)  # type: ignore[assignment]
+
+        result = await engine.run_cycle(session())
+
+        assert refusal_counts(result) == {VetoReason.VENUE_REFUSED: 1}
+
+    async def test_nothing_is_opened_on_a_refusal(self) -> None:
+        # The counter that decides whether the cycle's slot was used must not
+        # advance: an order the venue never accepted opened nothing.
+        engine, broker, _ = build()
+        engine.broker = self.RefusingBroker(broker)  # type: ignore[assignment]
+
+        await engine.run_cycle(session())
+        await engine.portfolio.refresh()
+
+        assert list(engine.portfolio.positions) == []

@@ -59,6 +59,12 @@ class VetoReason(StrEnum):
     MISSING_RATE = "missing_rate"
     """Cannot convert the instrument's risk into account currency. Sizing
     against an assumed rate is how a JPY position ends up 150 times too large."""
+    VENUE_REFUSED = "venue_refused"
+    """The venue received the order and refused it. Not a risk decision at all,
+    but it ends the same way — no position — and it belongs in the same tally,
+    because "why did nothing trade?" is one question however it was answered.
+    An instrument the account is not permitted to trade reports here on every
+    cycle."""
 
 
 @dataclass(frozen=True, slots=True)

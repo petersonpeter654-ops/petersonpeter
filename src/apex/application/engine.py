@@ -42,7 +42,12 @@ from apex.domain.risk import RiskDecision, RiskManager, VetoReason
 from apex.domain.signal import Signal, sort_by_score
 from apex.domain.strategies.base import ExitAware, Strategy
 from apex.domain.types import OrderType, Timeframe
-from apex.errors import InsufficientDataError, ReconciliationError, TransientError
+from apex.errors import (
+    InsufficientDataError,
+    OrderRejectedError,
+    ReconciliationError,
+    TransientError,
+)
 from apex.infra.logging import get_logger
 from apex.ports.broker import BrokerPort
 from apex.ports.calendar import CalendarPort
@@ -601,6 +606,29 @@ class Engine:
                         continue
                     self._log.warning(
                         "submit_failed", symbol=signal.instrument.symbol, error=str(error)
+                    )
+                    continue
+                except OrderRejectedError as error:
+                    # The venue understood the order and refused it. Deterministic,
+                    # so retrying is pointless — but it is a fact about ONE
+                    # instrument, and letting it out of here made it a fact about
+                    # the engine: the runner counts an escaped exception as a cycle
+                    # failure and halts the whole book after five. A single symbol
+                    # the account is not permitted to trade would therefore stop
+                    # every other symbol from trading within about a minute.
+                    #
+                    # Refused, recorded and loud, then on to the next signal. This
+                    # is not swallowed: it lands in the cycle's refusals and in the
+                    # log every time it happens, which is what an operator needs to
+                    # see a symbol that can never fill.
+                    self._log.warning(
+                        "order_rejected",
+                        symbol=signal.instrument.symbol,
+                        strategy=signal.strategy,
+                        error=str(error),
+                    )
+                    refusals.append(
+                        (signal, RiskDecision.refuse(VetoReason.VENUE_REFUSED, str(error)))
                     )
                     continue
             submitted.append(order)
