@@ -228,6 +228,12 @@ class RiskConfig(Frozen):
     max_total_exposure_pct: PositivePercent = Decimal("5.0")
     """Combined risk across all open positions, before correlation adjustment."""
 
+    # The domain's one real correlation control, and until now the only limit
+    # that was never configurable. It defaults to 3, which is right for an FX
+    # book where four "different" pairs can all be one bet on the dollar — and
+    # wrong for a crypto book where every instrument is USD-quoted and three
+    # positions is the whole capacity.
+    max_positions_per_currency: int = Field(default=3, ge=1, le=50)
     correlation_threshold: Decimal = Field(default=Decimal("0.75"), ge=0, le=1)
     max_correlated_risk_pct: PositivePercent = Decimal("1.5")
     """Total risk permitted across instruments correlated above the threshold.

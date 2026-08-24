@@ -111,7 +111,9 @@ engines:
       # wrong number rather than a margin call that ends the test.
       risk_per_trade_pct: 0.25
       max_risk_per_trade_pct: 0.5
-      max_concurrent_positions: 2
+      # One position at a time on this book. Forex is disabled, so this is
+      # dormant either way.
+      max_concurrent_positions: 1
       max_positions_per_instrument: 1
       max_daily_drawdown_pct: 3.0
       max_weekly_drawdown_pct: 6.0
@@ -266,8 +268,44 @@ engines:
       # 3 in the domain and both lean on USD, max_total_exposure is 15x. Both
       # checked before this was raised, so the split fires rather than being
       # silently refused.
-      max_concurrent_positions: 2
-      max_positions_per_instrument: 1
+      # RAISED to 4 on 2026-08-24, with the user's approval, to give the two
+      # daily-timeframe rules from the literature (tsmom, donchian) capacity of
+      # their own rather than having them race regime_trend for its slot.
+      #
+      # Asset exposure is UNCHANGED by this, which is the whole point: 4 slots
+      # at 0.25 equity each is the same 1.0x notional as 2 at 0.5, and with two
+      # positions allowed per instrument the most this book can hold is 0.5x
+      # BTC and 0.5x ETH — exactly what it holds today.
+      #
+      # What it costs regime_trend is size, not edge. Its positions halve, and
+      # a long-only hold scales linearly in both return and drawdown, so its
+      # Calmar is unchanged. This is NOT the failure documented under
+      # target_exposure below, which was risk-based sizing producing an erratic
+      # fraction of a position; this is proportional scaling.
+      #
+      # What it costs the EXPERIMENT is power: half-size positions accumulate
+      # P&L half as fast, so the forward record takes about twice as long to
+      # say anything. Accepted deliberately in exchange for testing four rules
+      # at once instead of two.
+      #
+      # Note what it does not do: capacity is not a guarantee. Slots are taken
+      # by whichever strategy signals first, so regime_trend and trend_pullback
+      # can still fill both of an instrument's slots between them.
+      max_concurrent_positions: 4
+      max_positions_per_instrument: 2
+
+      # Raised from the domain default of 3, WITHOUT WHICH THE FOUR SLOTS ABOVE
+      # ARE UNREACHABLE. That limit exists to catch correlation in FX, where
+      # four "different" pairs can all be one bet on the dollar. Every symbol on
+      # this book is USD-quoted, so it counted every position as concentration
+      # and refused the fourth — observed live within a minute of raising the
+      # slots, as `currency_concentration` refusals on every symbol.
+      #
+      # Raising it adds no exposure: four positions at 0.25 equity is the same
+      # 1.0x the book already carries. It does mean the cap no longer protects
+      # against anything here, which is honest — on a single-currency book it
+      # never could.
+      max_positions_per_currency: 4
 
       # RAISED 2026-08-23 with the user's explicit approval, to run
       # regime_trend. Its validated drawdown is 17-30%, and
@@ -302,7 +340,9 @@ engines:
       # Resizing it here would mean closing a live position against the rule
       # that owns it, which is the strategy's decision to make, not the
       # config's.
-      target_exposure: 0.5
+      # QUARTERED alongside max_concurrent_positions: 4, so four positions still
+      # hold 1.0x equity between them.
+      target_exposure: 0.25
 
       max_total_exposure_pct: 1.0
       correlation_threshold: 0.75
@@ -387,3 +427,21 @@ engines:
       # overall. Its single winning cell reversed sign at the other gate.
       - id: breakout
         enabled: false
+      # Added 2026-08-24 for forward testing, last in the order so they take a
+      # slot only after the two incumbents have had their chance at it.
+      #
+      # Both trade DAILY bars — the first strategies here whose warmup is
+      # counted in days rather than hours (tsmom needs 253). The engine fetches
+      # each declared timeframe from the venue directly, so no resampling is
+      # involved and `_history_bars` sizes itself from the hungriest strategy.
+      #
+      # Their evidence is thin and better than nothing: over four held-out
+      # windows on daily bars, donchian beat buy-and-hold in 2 of 4 on both BTC
+      # and ETH with roughly a third of its drawdown (19.9% against 52.2% on
+      # BTC), and tsmom in 1 of 4 with the largest net of any cell. That is
+      # about what regime_trend itself scores. Both FAILED on metals, where the
+      # benchmark's drawdown is too shallow for downside protection to pay.
+      - id: tsmom
+        enabled: true
+      - id: donchian
+        enabled: true

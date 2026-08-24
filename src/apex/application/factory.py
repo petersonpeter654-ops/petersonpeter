@@ -51,12 +51,14 @@ from apex.domain.strategies import (
     Breakout,
     CandleRangeTheory,
     ChartPatterns,
+    DonchianBreakout,
     MeanReversion,
     PurePriceAction,
     RegimeTrend,
     Rsi2Pullback,
     SmartMoneyReversal,
     Strategy,
+    TimeSeriesMomentum,
     TrendPullback,
 )
 from apex.errors import ConfigError
@@ -85,6 +87,12 @@ STRATEGIES: dict[str, type] = {
     "trend_pullback": TrendPullback,
     "breakout": Breakout,
     "regime_trend": RegimeTrend,
+    # Daily-timeframe rules from the trend-following literature rather than
+    # this book. The engine fetches each declared timeframe from the venue
+    # directly, so these need no resampling — but note they are the first
+    # strategies here whose warmup is counted in DAYS.
+    "tsmom": TimeSeriesMomentum,
+    "donchian": DonchianBreakout,
     "mean_reversion": MeanReversion,
     # ── research; measured, not enabled ──────────────────────────────────
     "smc_reversal": SmartMoneyReversal,
@@ -401,6 +409,7 @@ def _limits(engine_config: EngineConfig) -> RiskLimits:
         max_drawdown=risk.max_weekly_drawdown_pct / PERCENT,
         max_open_positions=risk.max_concurrent_positions,
         max_positions_per_symbol=risk.max_positions_per_instrument,
+        max_positions_per_currency=risk.max_positions_per_currency,
         max_consecutive_losses=risk.consecutive_loss_trigger,
         min_reward_risk=risk.min_reward_risk,
         min_score=risk.min_score,
