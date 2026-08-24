@@ -221,12 +221,26 @@ engines:
       risk_per_trade_pct: 0.25
       max_risk_per_trade_pct: 0.5
 
-      # One position at a time across the whole book, not two. BTC and ETH move
-      # together closely enough that holding both is one directional bet in two
-      # instruments, and this is the first crypto run on this account — the
-      # thing being tested is whether sizing and fills are right, which one
-      # position answers as well as two.
-      max_concurrent_positions: 1
+      # RAISED to 2 on 2026-08-24, with the user's approval, so that wiring
+      # ETH_USD means a second book rather than a race. At one slot both
+      # symbols signalled and both were refused for max_positions while BTC
+      # held it — the second instrument added nothing but a coin flip over
+      # which correlated asset took the whole account.
+      #
+      # Gross exposure is unchanged: 2 positions x 0.5 equity each is the same
+      # 1.0x notional the single full-size position carried. What changes is
+      # that the book can hold BTC and ETH at once, which remains one
+      # directional bet in two instruments — they move together, and the
+      # earlier note saying so is still true. The gain is a smaller loss when
+      # one of them has the bad window; the cost is that ETH's tail (it lost
+      # 26.63% in a window where holding ETH returned +60.76%) now
+      # participates.
+      #
+      # Nothing else vetoes the second position: max_positions_per_currency is
+      # 3 in the domain and both lean on USD, max_total_exposure is 15x. Both
+      # checked before this was raised, so the split fires rather than being
+      # silently refused.
+      max_concurrent_positions: 2
       max_positions_per_instrument: 1
 
       # RAISED 2026-08-23 with the user's explicit approval, to run
@@ -248,7 +262,21 @@ engines:
       # condition rather than a price, so its stop is a distant backstop; sizing
       # from that distance produced a position too small to be the strategy
       # (Calmar 0.40 against the 1.30 it was validated at).
-      target_exposure: 1.0
+      #
+      # HALVED to 0.5 on 2026-08-24 alongside max_concurrent_positions: 2, so
+      # the two together still hold 1.0x equity. This does dilute the thesis
+      # above — each position is now half the asset, and regime_trend was
+      # validated holding all of it. It is the price of running two symbols on
+      # one account, taken deliberately rather than by leaving one slot and
+      # calling it diversification.
+      #
+      # TRANSIENT OVERSHOOT, on purpose: the BTC position already open was
+      # sized at 1.0x and is not resized by this change. If ETH signals before
+      # BTC's regime exit fires, the book holds 1.5x equity until it does.
+      # Resizing it here would mean closing a live position against the rule
+      # that owns it, which is the strategy's decision to make, not the
+      # config's.
+      target_exposure: 0.5
 
       max_total_exposure_pct: 1.0
       correlation_threshold: 0.75
