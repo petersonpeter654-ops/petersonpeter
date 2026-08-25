@@ -18,6 +18,7 @@ cannot hold a transaction open across a network call by accident. See
 
 from __future__ import annotations
 
+import os
 from datetime import timedelta
 from decimal import Decimal
 from typing import Any
@@ -439,6 +440,8 @@ ACTIONS = {
     "pause": CommandKind.PAUSE_ENGINE,
     "resume": CommandKind.RESUME_ENGINE,
     "reconcile": CommandKind.RECONCILE,
+    "hold-orders": CommandKind.HOLD_ORDERS,
+    "release-orders": CommandKind.RELEASE_ORDERS,
 }
 """What an operator may ask an engine to do.
 
@@ -456,11 +459,60 @@ def control(request: HttpRequest) -> HttpResponse:
         {
             "title": "Control",
             "engines": EngineStateRepository().all_states(),
+            "configured": _configured_engines(),
             "history": CommandRepository().history(limit=25),
             "flatten": FlattenForm(),
             "actions": list(ACTIONS),
         },
     )
+
+
+def _configured_engines() -> list[dict[str, object]]:
+    """What each engine was STARTED with, read from the config on disk.
+
+    The status pill says whether an engine is running; it cannot say whether
+    that engine is allowed to place an order, what it trades, or how large a
+    position it would take. Those live in the config file, and an operator
+    deciding whether to hold orders needs them on the same screen as the button.
+
+    A config that fails to load is reported rather than raised: the control page
+    is where someone goes when things are wrong, and it should not be the second
+    thing that is broken.
+    """
+    from apex.config.loader import load_config
+    from apex.storage.models import PositionRow
+
+    try:
+        config = load_config(os.environ.get("APEX_CONFIG_PATH") or "config/exness-demo.yaml")
+    except Exception as error:  # pragma: no cover - defensive on a diagnostic page
+        return [{"name": "config could not be read", "detail": str(error)}]
+
+    held: dict[str, int] = {}
+    for row in PositionRow.objects.filter(is_open=True):
+        held[row.engine] = held.get(row.engine, 0) + 1
+
+    rows: list[dict[str, object]] = []
+    for name, engine in config.engines.items():
+        risk = engine.risk
+        exposure = risk.target_exposure
+        rows.append(
+            {
+                "name": name,
+                "enabled": engine.enabled,
+                "dry_run": engine.dry_run,
+                "mode": str(config.mode),
+                "instruments": ", ".join(engine.instruments) or "(screener)",
+                "strategies": ", ".join(s.id for s in engine.strategies if s.enabled),
+                "slots": risk.max_concurrent_positions,
+                "per_strategy": risk.max_positions_per_strategy or "—",
+                "exposure": exposure,
+                "max_exposure": (
+                    None if exposure is None else exposure * risk.max_concurrent_positions
+                ),
+                "open": held.get(name, 0),
+            }
+        )
+    return rows
 
 
 @operator_required

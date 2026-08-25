@@ -365,6 +365,10 @@ class EngineRunner:
             self._paused = True
         elif kind in (CommandKind.RESUME_ENGINE, CommandKind.START_ENGINE):
             self._paused = False
+        elif kind is CommandKind.HOLD_ORDERS:
+            self.engine.orders_held = True
+        elif kind is CommandKind.RELEASE_ORDERS:
+            self.engine.orders_held = False
         elif kind is CommandKind.STOP_ENGINE:
             self._stopped = True
         elif kind is CommandKind.RECONCILE:

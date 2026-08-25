@@ -12,6 +12,59 @@
 </p>
 
 <section class="card">
+  <h2>What each engine is</h2>
+  <p class="note">
+    The status pill below says whether an engine is <em>running</em>. This says
+    whether it is allowed to place an order, what it trades and how large a
+    position it would take — which is what you need before deciding to hold its
+    orders.
+  </p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Engine</th><th>Orders</th><th>Instruments</th><th>Strategies</th>
+          <th class="num">Open</th><th class="num">Slots</th>
+          <th class="num">Per strategy</th><th class="num">Size</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in configured %}
+        <tr>
+          <td><strong>{{ row.name }}</strong></td>
+          <td>
+            {% if not row.enabled %}<span class="pill">disabled</span>
+            {% elif row.dry_run %}<span class="pill">dry run</span>
+            {% elif row.mode == 'paper' %}<span class="pill">paper</span>
+            {% else %}<span class="ok">live</span>{% endif %}
+          </td>
+          <td class="muted">{{ row.instruments }}</td>
+          <td class="muted">{{ row.strategies }}</td>
+          <td class="num">{{ row.open }}</td>
+          <td class="num">{{ row.slots }}</td>
+          <td class="num">{{ row.per_strategy }}</td>
+          <td class="num">
+            {% if row.exposure %}{{ row.exposure }}x
+              {% if row.max_exposure %}<span class="muted">(max {{ row.max_exposure }}x)</span>{% endif %}
+            {% else %}<span class="muted">by risk</span>{% endif %}
+          </td>
+        </tr>
+        {% empty %}
+        <tr><td colspan="8" class="empty">No engine is configured.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <p class="note">
+    <strong>hold-orders</strong> keeps an engine deciding and stops it
+    submitting — the dry-run switch, without editing a file or restarting. It
+    lasts until <strong>release-orders</strong> or the next restart, because it
+    is a runtime state and the config file is still the source of truth.
+    To make it permanent, set <code>dry_run: true</code> on that engine.
+  </p>
+</section>
+
+<section class="card">
   <h2>Engines</h2>
   <div class="table-wrap">
     <table>

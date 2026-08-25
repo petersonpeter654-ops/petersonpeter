@@ -201,6 +201,11 @@ class Engine:
         # figure onto a position row until something has resolved one, and the
         # broker never does.
         self.order_authorship: dict[str, Submission] = {}
+        # Set from the dashboard, and separate from `config.dry_run` so the two
+        # cannot be confused: the config value is what this engine was started
+        # with, this is what an operator has done to it since. Either one being
+        # true stops orders leaving.
+        self.orders_held = False
         self.portfolio = Portfolio(
             broker=broker, rates=rates, account_currency=config.account_currency
         )
@@ -584,7 +589,7 @@ class Engine:
 
             order = self._build_order(signal, decision)
             self._remember_author(order, decision)
-            if not self.config.dry_run:
+            if not self.config.dry_run and not self.orders_held:
                 try:
                     await self.broker.submit(order)
                 except TransientError as error:

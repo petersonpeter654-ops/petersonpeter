@@ -85,6 +85,12 @@ class CommandKind(StrEnum):
     STOP_ENGINE = "stop_engine"
     PAUSE_ENGINE = "pause_engine"
     RESUME_ENGINE = "resume_engine"
+    HOLD_ORDERS = "hold_orders"
+    """Keep deciding, stop submitting. The engine scores, sizes, refuses and
+    records exactly as it would live and stops at the order — the `dry_run`
+    switch, reachable without editing a config file and restarting."""
+    RELEASE_ORDERS = "release_orders"
+    """Submit again."""
     CLOSE_POSITION = "close_position"
     CLOSE_ALL_POSITIONS = "close_all_positions"
     MOVE_STOP = "move_stop"
