@@ -59,6 +59,9 @@ class VetoReason(StrEnum):
     MISSING_RATE = "missing_rate"
     """Cannot convert the instrument's risk into account currency. Sizing
     against an assumed rate is how a JPY position ends up 150 times too large."""
+    STRATEGY_ALLOCATION = "strategy_allocation"
+    """This strategy already holds its share of the book. Not a statement about
+    the trade — a place is being kept for the strategies beside it."""
     VENUE_REFUSED = "venue_refused"
     """The venue received the order and refused it. Not a risk decision at all,
     but it ends the same way — no position — and it belongs in the same tally,
@@ -132,6 +135,19 @@ class RiskLimits:
     max_exposure_per_symbol: Decimal = Decimal(5)
     max_total_exposure: Decimal = Decimal(15)
     max_positions_per_currency: int = 3
+    max_positions_per_strategy: int | None = None
+    """How many open positions one strategy may hold. ``None`` means no cap.
+
+    Not a risk control — a fairness one. When several strategies share a book,
+    slots go to whichever signals first, so a strategy that holds for months
+    takes every slot and the ones beside it never trade at all. That is fine
+    when the incumbent is known to be the best; it is useless when the whole
+    point of running them together is to find out. Capping the incumbent below
+    the slot count keeps a place open for a challenger.
+
+    The cost is idle capital: while the challengers have no setup, the reserved
+    slots hold nothing.
+    """
 
     min_reward_risk: Decimal = Decimal("1.5")
     min_score: float = 55.0

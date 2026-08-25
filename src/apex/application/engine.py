@@ -274,6 +274,7 @@ class Engine:
         result = CycleResult(at=now)
 
         await self.portfolio.refresh()
+        self.portfolio.attribute(self.author_of)
 
         # Reconciliation is not done here. It needs the database's view of what
         # is open, which the engine deliberately does not hold — see reconcile().
@@ -304,6 +305,7 @@ class Engine:
                 trade becomes several. A human resolves it.
         """
         await self.portfolio.refresh()
+        self.portfolio.attribute(self.author_of)
         report = self.reconciler.reconcile(
             broker_positions=list(self.portfolio.positions),
             local_positions=list(local_positions),

@@ -14,7 +14,8 @@ of them.
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from collections.abc import Callable
+from dataclasses import dataclass, field, replace
 from datetime import datetime
 from decimal import Decimal
 
@@ -118,6 +119,19 @@ class Portfolio:
         """
         self._snapshot = await self.broker.account()
         self._positions = tuple(await self.broker.positions())
+
+    def attribute(self, author_of: Callable[[Position], str]) -> None:
+        """Stamp each held position with the strategy that opened it.
+
+        A venue returns a ticket, a size and a price; who asked for the trade is
+        ours to know. Anything downstream that reasons per strategy — a
+        strategy-managed exit, a per-strategy position cap — sees nothing
+        without this, and sees it as "no strategy" rather than as an error.
+        """
+        self._positions = tuple(
+            position if position.strategy else replace(position, strategy=author_of(position))
+            for position in self._positions
+        )
 
     @property
     def snapshot(self) -> AccountSnapshot:

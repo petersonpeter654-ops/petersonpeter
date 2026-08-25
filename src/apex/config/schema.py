@@ -234,6 +234,9 @@ class RiskConfig(Frozen):
     # wrong for a crypto book where every instrument is USD-quoted and three
     # positions is the whole capacity.
     max_positions_per_currency: int = Field(default=3, ge=1, le=50)
+    # None means no cap. Set it below max_concurrent_positions to keep a
+    # slot open for a strategy that has not signalled yet.
+    max_positions_per_strategy: int | None = Field(default=None, ge=1, le=50)
     correlation_threshold: Decimal = Field(default=Decimal("0.75"), ge=0, le=1)
     max_correlated_risk_pct: PositivePercent = Decimal("1.5")
     """Total risk permitted across instruments correlated above the threshold.

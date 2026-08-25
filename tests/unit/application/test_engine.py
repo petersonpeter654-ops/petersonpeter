@@ -30,7 +30,13 @@ from apex.domain.instrument import Instrument, default_registry
 from apex.domain.market import MarketView
 from apex.domain.money import Money
 from apex.domain.order import OrderRequest, Position
-from apex.domain.risk import RiskDecision, RiskLimits, RiskManager, VetoReason
+from apex.domain.risk import (
+    RiskDecision,
+    RiskLimits,
+    RiskManager,
+    RiskState,
+    VetoReason,
+)
 from apex.domain.signal import Score, ScoreComponent, Signal, TakeProfit
 from apex.domain.types import Direction, OrderSide, Timeframe
 from apex.errors import DataUnavailableError, OrderRejectedError, ReconciliationError
@@ -727,3 +733,85 @@ class TestAVenueRefusal:
         await engine.portfolio.refresh()
 
         assert list(engine.portfolio.positions) == []
+
+
+class TestPerStrategyAllocation:
+    """One strategy must not be able to take the whole book.
+
+    Slots go to whoever signals first, so a strategy that holds for months takes
+    every one and the strategies beside it never trade. That is fine when the
+    incumbent is known to be best; it is useless when running them together is
+    how you find out. Observed live on 2026-08-24: regime_trend held all four
+    slots while tsmom and donchian, wired the same day, had never opened a
+    position.
+    """
+
+    @staticmethod
+    def _held(strategy: str, symbol: str = "BTC_USD") -> Position:
+        return Position(
+            position_id=f"{strategy}-{symbol}",
+            instrument=REGISTRY.get(symbol),
+            direction=Direction.LONG,
+            quantity=Decimal("0.01"),
+            entry_price=Decimal("70000"),
+            opened_at=START,
+            strategy=strategy,
+            broker_position_id=f"{strategy}-{symbol}",
+        )
+
+    def _decide(self, limits: RiskLimits, held: list[Position]) -> RiskDecision:
+        manager = RiskManager(limits)
+        signal = Signal(
+            instrument=BTC,
+            direction=Direction.LONG,
+            strategy="always_buys",
+            timeframe=Timeframe.H1,
+            created_at=START,
+            entry=Decimal("100000"),
+            stop_loss=Decimal("95000"),
+            score=Score.of(ScoreComponent("evidence", 90.0, 100.0)),
+        )
+        amount = Money(Decimal("100000"), "USD")
+        state = RiskState(
+            equity=amount,
+            peak_equity=amount,
+            day_start_equity=amount,
+            day_realised_pnl=Money(Decimal(0), "USD"),
+            open_positions=tuple(held),
+        )
+        return manager.evaluate(signal, state)
+
+    def test_a_strategy_at_its_cap_is_refused(self) -> None:
+        limits = RiskLimits(
+            max_open_positions=4,
+            max_positions_per_symbol=2,
+            max_positions_per_strategy=2,
+        )
+        held = [self._held("always_buys"), self._held("always_buys", "ETH_USD")]
+
+        decision = self._decide(limits, held)
+
+        assert not decision.approved
+        assert decision.reason is VetoReason.STRATEGY_ALLOCATION
+
+    def test_another_strategy_holding_them_does_not_block_it(self) -> None:
+        # The whole point: a full book is not the same as this strategy's share
+        # of it being full.
+        limits = RiskLimits(
+            max_open_positions=4,
+            max_positions_per_symbol=2,
+            max_positions_per_strategy=2,
+        )
+        held = [self._held("regime_trend"), self._held("regime_trend", "ETH_USD")]
+
+        assert self._decide(limits, held).approved
+
+    def test_no_cap_leaves_behaviour_unchanged(self) -> None:
+        limits = RiskLimits(
+            max_open_positions=4,
+            max_positions_per_symbol=2,
+            max_positions_per_strategy=None,
+        )
+        held = [self._held("always_buys"), self._held("always_buys", "ETH_USD")]
+
+        assert self._decide(limits, held).approved

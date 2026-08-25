@@ -411,6 +411,19 @@ engines:
       # never could.
       max_positions_per_currency: 4
 
+      # Three of the four slots, so no strategy can take the whole book. Added
+      # 2026-08-25 because regime_trend had done exactly that: it held all four
+      # positions while tsmom and donchian, wired the same day to be compared
+      # against it, had never opened one. Slots go to whoever signals first, and
+      # a rule that holds for months always signals first.
+      #
+      # Three rather than two deliberately. The incumbent keeps most of the
+      # capital and one slot is always open for a challenger, so the book only
+      # idles a quarter while the others have no setup — against half, which is
+      # what an even split would cost. It is a fairness control, not a risk one:
+      # exposure is unchanged either way.
+      max_positions_per_strategy: 3
+
       # RAISED 2026-08-23 with the user's explicit approval, to run
       # regime_trend. Its validated drawdown is 17-30%, and
       # `max_weekly_drawdown_pct` is what becomes RiskLimits.max_drawdown — so

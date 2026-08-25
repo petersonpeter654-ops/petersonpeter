@@ -324,6 +324,16 @@ class RiskManager:
                 f"already {opposing[0].direction} {symbol} and hedging is disabled; "
                 "close the existing position rather than offsetting it",
             )
+        if limits.max_positions_per_strategy is not None and signal.strategy:
+            mine = [p for p in positions if p.strategy == signal.strategy]
+            if len(mine) >= limits.max_positions_per_strategy:
+                return RiskDecision.refuse(
+                    VetoReason.STRATEGY_ALLOCATION,
+                    f"{signal.strategy} already holds {len(mine)} of the book's "
+                    f"positions, its limit of "
+                    f"{limits.max_positions_per_strategy}. The remaining slots "
+                    "are kept for the strategies it shares the book with.",
+                )
         if len(same_symbol) >= limits.max_positions_per_symbol:
             return RiskDecision.refuse(
                 VetoReason.DUPLICATE_POSITION,

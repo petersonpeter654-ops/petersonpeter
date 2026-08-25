@@ -423,6 +423,7 @@ def _limits(engine_config: EngineConfig) -> RiskLimits:
         max_open_positions=risk.max_concurrent_positions,
         max_positions_per_symbol=risk.max_positions_per_instrument,
         max_positions_per_currency=risk.max_positions_per_currency,
+        max_positions_per_strategy=risk.max_positions_per_strategy,
         max_consecutive_losses=risk.consecutive_loss_trigger,
         min_reward_risk=risk.min_reward_risk,
         min_score=risk.min_score,
