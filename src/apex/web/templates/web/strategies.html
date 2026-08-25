@@ -1,0 +1,87 @@
+{% extends "web/base.html" %}
+{% block content %}
+<div class="page-head">
+  <h1>Strategies</h1>
+</div>
+
+<p class="note">
+  Net P&amp;L cannot say whether a strategy is worth running. The research behind
+  this book is full of strategies that made money and still lost to holding the
+  instrument — one made $447,762 and was the wrong decision in 29 windows out of
+  30. <strong>Hold instead</strong> is what each strategy has to beat: the return
+  from simply owning the same instrument between its first entry and its last
+  exit.
+</p>
+
+<section class="card">
+  <table id="strategies">
+    <thead>
+      <tr>
+        <th>Strategy</th><th>Instruments</th><th class="num">Trades</th>
+        <th class="num">Win rate</th><th class="num">Net</th>
+        <th class="num">Total R</th><th class="num">Avg R</th>
+        <th class="num">Return</th><th class="num">Hold instead</th><th>Verdict</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for row in rows %}
+      <tr>
+        <td>{{ row.name }}</td>
+        <td class="muted">{{ row.symbols }}</td>
+        <td class="num">{{ row.trades }}</td>
+        <td class="num">{{ row.win_rate|floatformat:1 }}%</td>
+        <td class="num {% if row.net > 0 %}ok{% elif row.net < 0 %}bad{% endif %}">
+          {{ row.net|floatformat:2 }} {{ row.currency }}
+        </td>
+        <td class="num">
+          {% if row.total_r is not None %}{{ row.total_r|floatformat:3 }}{% else %}—{% endif %}
+        </td>
+        <td class="num">
+          {% if row.avg_r is not None %}{{ row.avg_r|floatformat:3 }}{% else %}—{% endif %}
+        </td>
+        <td class="num">
+          {% if row.realised_pct is not None %}{{ row.realised_pct|floatformat:2 }}%{% else %}—{% endif %}
+        </td>
+        <td class="num">
+          {% if row.benchmark is not None %}{{ row.benchmark|floatformat:2 }}%{% else %}—{% endif %}
+        </td>
+        <td>
+          {% if row.beat is None %}<span class="muted">—</span>
+          {% elif row.beat %}<span class="ok">beat holding</span>
+          {% else %}<span class="bad">lost to holding</span>{% endif %}
+        </td>
+      </tr>
+      {% empty %}
+      <tr><td colspan="10" class="muted">Nothing has closed yet.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+{% if rows %}
+<p class="note">
+  A dash under R means the trade carried no recorded risk — a partial close
+  apportions no risk to the piece that closed, so its R is undefined rather than
+  invented. Return is net P&amp;L against the notional committed, which is what
+  makes it comparable to the hold beside it.
+</p>
+{% endif %}
+
+<section class="card">
+  <h2>Open now</h2>
+  <table>
+    <thead><tr><th>Strategy</th><th class="num">Positions</th><th>Detail</th></tr></thead>
+    <tbody>
+      {% for row in open_rows %}
+      <tr>
+        <td>{{ row.name }}</td>
+        <td class="num">{{ row.count }}</td>
+        <td class="muted">{{ row.detail }}</td>
+      </tr>
+      {% empty %}
+      <tr><td colspan="3" class="muted">Flat.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

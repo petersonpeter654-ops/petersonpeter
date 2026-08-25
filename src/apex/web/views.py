@@ -19,6 +19,7 @@ cannot hold a transaction open across a network call by accident. See
 from __future__ import annotations
 
 from datetime import timedelta
+from decimal import Decimal
 from typing import Any
 
 from django.contrib import messages
@@ -123,6 +124,109 @@ def trades(request: HttpRequest) -> HttpResponse:
         },
     )
 
+
+
+@login_required(login_url="/login")
+@require_GET
+def strategies(request: HttpRequest) -> HttpResponse:
+    """Each strategy's record, against the thing it has to beat.
+
+    Net P&L alone cannot answer whether a strategy is worth running. Every test
+    in this project's research produced strategies that made money and still lost
+    to holding the instrument — one made $447,762 and was the wrong decision in
+    29 windows out of 30. So the benchmark column is the point of this page: what
+    simply holding would have returned between the strategy's first entry and its
+    last exit, on the same instrument.
+
+    R is shown beside money because expectancy is measured in R, and because a
+    strategy can be up in dollars while its average trade risks more than it
+    makes.
+    """
+    rows = _strategy_rows()
+    return render(
+        request,
+        "web/strategies.html",
+        {"title": "Strategies", "rows": rows, "open_rows": _open_by_strategy()},
+    )
+
+
+def _strategy_rows() -> list[dict[str, object]]:
+    """One row per strategy, with a hold-instead benchmark."""
+    from collections import defaultdict
+
+    from apex.storage.models import TradeRow
+
+    by_strategy: dict[str, list[TradeRow]] = defaultdict(list)
+    for trade in TradeRow.objects.all().order_by("closed_at"):
+        by_strategy[trade.strategy or "(unattributed)"].append(trade)
+
+    rows: list[dict[str, object]] = []
+    for name, trades in sorted(by_strategy.items()):
+        wins = [t for t in trades if Decimal(t.net_pnl) > 0]
+        net = sum(Decimal(t.net_pnl) for t in trades)
+        scored = [t for t in trades if t.r_multiple is not None]
+        total_r = sum(Decimal(t.r_multiple) for t in scored)
+
+        # What holding would have made instead: first entry to last exit, per
+        # instrument, averaged. Long-only, which every strategy here is.
+        per_symbol: dict[str, list[TradeRow]] = defaultdict(list)
+        for trade in trades:
+            per_symbol[trade.symbol].append(trade)
+        holds = []
+        for group in per_symbol.values():
+            first, last = group[0], group[-1]
+            entry = Decimal(first.entry_price)
+            if entry > 0:
+                holds.append((Decimal(last.exit_price) - entry) / entry * 100)
+        benchmark = sum(holds) / len(holds) if holds else None
+
+        # The strategy's own return on the same trades, as a percentage of the
+        # notional it committed — comparable to the hold above.
+        committed = sum(Decimal(t.quantity) * Decimal(t.entry_price) for t in trades)
+        realised_pct = (net / committed * 100) if committed else None
+
+        rows.append(
+            {
+                "name": name,
+                "trades": len(trades),
+                "wins": len(wins),
+                "win_rate": (100.0 * len(wins) / len(trades)) if trades else 0.0,
+                "net": net,
+                "currency": trades[0].currency if trades else "",
+                "total_r": total_r if scored else None,
+                "avg_r": (total_r / len(scored)) if scored else None,
+                "unscored": len(trades) - len(scored),
+                "realised_pct": realised_pct,
+                "benchmark": benchmark,
+                "beat": (
+                    None
+                    if benchmark is None or realised_pct is None
+                    else realised_pct > benchmark
+                ),
+                "symbols": ", ".join(sorted(per_symbol)),
+            }
+        )
+    return rows
+
+
+def _open_by_strategy() -> list[dict[str, object]]:
+    from collections import defaultdict
+
+    from apex.storage.models import PositionRow
+
+    held: dict[str, list[PositionRow]] = defaultdict(list)
+    for row in PositionRow.objects.filter(is_open=True):
+        held[row.strategy or "(unattributed)"].append(row)
+    return [
+        {
+            "name": name,
+            "count": len(rows),
+            "detail": "; ".join(
+                f"{r.symbol} {r.quantity} @ {r.entry_price}" for r in rows
+            ),
+        }
+        for name, rows in sorted(held.items())
+    ]
 
 @login_required(login_url="/login")
 @require_GET

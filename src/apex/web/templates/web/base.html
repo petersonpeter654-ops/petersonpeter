@@ -21,6 +21,7 @@
       <a href="{% url 'overview' %}" {% if request.path == '/' %}aria-current="page"{% endif %}>Overview</a>
       <a href="{% url 'positions' %}" {% if request.path == '/positions' %}aria-current="page"{% endif %}>Positions</a>
       <a href="{% url 'trades' %}" {% if request.path == '/trades' %}aria-current="page"{% endif %}>Trades</a>
+      <a href="{% url 'strategies' %}" {% if request.path == '/strategies' %}aria-current="page"{% endif %}>Strategies</a>
       <a href="{% url 'signals' %}" {% if request.path == '/signals' %}aria-current="page"{% endif %}>Signals</a>
       <a href="{% url 'equity' %}" {% if request.path == '/equity' %}aria-current="page"{% endif %}>Equity</a>
       {% if user.can_operate %}<a href="{% url 'control' %}" {% if request.path == '/control' %}aria-current="page"{% endif %}>Control</a>{% endif %}
