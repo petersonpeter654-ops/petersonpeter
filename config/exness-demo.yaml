@@ -169,7 +169,16 @@ engines:
   stocks:
     kind: stocks
     enabled: true
-    dry_run: true
+    # LIVE from 2026-08-25, at the user's instruction and against the evidence.
+    # Six tests say this loses: 810 strategy cells at corrected sizing (137 of
+    # 810 windows beat buy-and-hold against 405 by chance), 210 earlier cells,
+    # 89 overnight measurements (-7.06bp/day edge against 25.83bp of cost), 54
+    # daily cells from the literature, 200 counter-trend cells, and a
+    # cross-sectional momentum measurement over 70 names that came out 16/32 —
+    # exactly a coin flip — once the parameters were varied.
+    #
+    # Revert with `dry_run: true`. It decides everything and submits nothing.
+    dry_run: false
     calendar: us_equity
 
     # Deliberately slow. It shares one MT5 terminal with the live crypto book,
@@ -223,7 +232,12 @@ engines:
       max_positions_per_currency: 3
       max_daily_drawdown_pct: 25.0
       max_weekly_drawdown_pct: 60.0
-      target_exposure: 0.3
+      # 0.10, not the 0.30 this block carried in dry run. Three positions at
+      # 0.30 is 0.9x equity — the same size as the validated crypto book, for an
+      # experiment with six negative tests behind it. At 0.10 the whole stock
+      # book is 0.3x at full stretch, so it can be wrong without deciding the
+      # account's result.
+      target_exposure: 0.10
       max_total_exposure_pct: 1.0
       correlation_threshold: 0.75
       max_correlated_risk_pct: 0.5
