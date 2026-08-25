@@ -14,16 +14,50 @@ stop cannot be widened.
 
 ## Status
 
-Backtesting, data backfill, the trader loop and the web control plane all run
-today. **Nothing has been traded with real money, and nothing should be until
-the checklist at the end of this file is finished.**
+Live on an Exness **demo** account (476178639), two engines running under a
+watchdog that restarts them and survives reboot. **Nothing has been traded with
+real money.**
 
 | | |
 |---|---|
-| Tests | 1,313 passing |
-| Type checking | `mypy --strict` clean across 155 files, including tests |
+| Tests | 1,378 passing |
 | Linting | `ruff` clean |
 | Python | 3.12+ |
+
+### What is running, as of 2026-08-25
+
+| engine | state | instruments | strategies | size |
+|---|---|---|---|---|
+| **crypto** | live, real orders | `ETH_USD` (+4 altcoins armed but `trade_mode: DISABLED` at the venue) | `regime_trend`, `trend_pullback`, `tsmom`, `donchian` | 2 slots × 0.5× equity |
+| **stocks** | live, real orders | 10 US names | `regime_trend`, `tsmom`, `donchian` | 3 slots × 0.10× equity |
+| **forex** | disabled | — | — | — |
+
+BTC was removed from the crypto book on 2026-08-25 — not on performance (it is
+the better instrument) but because its 0.01 minimum lot is $807 of notional,
+which sets the account floor at ~$3,200. ETH's floor is ~$250.
+
+### What the research says
+
+Read this before adding anything. Roughly 2,400 backtest cells across six
+independent tests, and the only thing that has ever survived a walk-forward is
+`regime_trend` on crypto — and it is 2/5 on wider testing.
+
+| tested | cells | result |
+|---|---|---|
+| crypto, 7 coins × 14 strategies × 5 windows | 490 | 0 clean sweeps; SOL failed its own 8-window retest at 6/8 |
+| US stocks, 17 strategies × 10 symbols | 810 | 137 windows beat buy-and-hold against **405 expected by chance** |
+| overnight effect, every tradeable CFD | 89 | mean edge −7.06 bp/day against 25.83 bp of cost |
+| cross-sectional momentum, 70 names | 8 parameter sets | 16/32 windows — exactly a coin flip |
+| metals, literature rules on daily bars | 48 | gold's own Calmar (2.67) beats both rules |
+| counter-trend family at a workable RR gate | 200 | `rsi2`: 63.9% win rate, −$120,495 |
+
+The mechanism behind every equity and metals failure is the same: those assets
+drift upward with shallow drawdowns, and every strategy here is a trend or
+downside-protection rule that needs violent drawdowns to pay. BTC's benchmark
+drawdown is 52%; gold's is 18%; AAPL just goes up.
+
+**Buy-and-hold beat 83% of everything tested.** If a strategy shows a profit,
+check it against the benchmark column on `/strategies` before believing it.
 
 ---
 
@@ -409,6 +443,192 @@ Instruments stay canonical (`BTC_USD`) everywhere above the adapter. Anything
 listed must be visible in Market Watch, or startup names it and stops.
 
 ---
+
+---
+
+## Adding a broker account
+
+Credentials never live in the config. The config names a **reference**; the
+reference resolves to environment variables, which live in `.env` (git-ignored).
+
+**1. Put the credentials in `.env`.** The variable names are
+`APEX_<REFERENCE>_*`, upper case:
+
+```bash
+# .env — never committed
+APEX_EXNESS_DEMO_LOGIN=476178639
+APEX_EXNESS_DEMO_PASSWORD=...
+APEX_EXNESS_DEMO_SERVER=Exness-MT5Trial9
+```
+
+Per broker kind, the required variables are:
+
+| broker | variables |
+|---|---|
+| `mt5` | `_LOGIN`, `_PASSWORD`, `_SERVER` |
+| `oanda` | `_API_KEY`, `_ACCOUNT_ID` |
+| `alpaca` | `_API_KEY`, `_API_SECRET` |
+| `simulated` | none (`_ACCOUNT_ID` optional) |
+
+**2. Point an engine at the reference** in `config/exness-demo.yaml`:
+
+```yaml
+  crypto:
+    broker:
+      kind: mt5
+      credentials_ref: EXNESS_DEMO      # -> APEX_EXNESS_DEMO_LOGIN, etc.
+      symbol_suffix: "m"                # Exness suffixes every symbol
+      bridge:
+        host: localhost
+        port: 18814
+```
+
+**3. Verify before trading.** `check` validates config and connectivity and
+changes nothing; `smoke-test` proves one adapter against the real account:
+
+```bash
+uv run apex --config config/exness-demo.yaml check
+uv run apex --config config/exness-demo.yaml smoke-test
+```
+
+Both refuse to proceed if `mode: demo` is set and the account reports itself as
+real — the account type is verified at the venue, not taken from the config.
+
+**To add a second account**, add a second reference (`APEX_EXNESS_LIVE_LOGIN`,
+…) and give an engine `credentials_ref: EXNESS_LIVE`. Engines are independent:
+each carries its own broker, credentials, calendar, instruments and risk state,
+so two engines can trade two accounts in one process.
+
+---
+
+## Choosing which engines trade
+
+Three switches, in increasing order of caution.
+
+**`enabled`** — whether the engine is built at all. A disabled engine holds no
+broker connection and logs `engine_disabled` at startup.
+
+```yaml
+engines:
+  forex:
+    enabled: false      # not built, not connected, not running
+  crypto:
+    enabled: true       # live
+```
+
+**`dry_run`** — the engine decides everything and submits nothing. It scores,
+sizes, refuses and records exactly as it would live, and stops at the order.
+This is how a new book is watched before it is trusted with an account, and it
+is **per engine**, so the book beside it keeps trading for real:
+
+```yaml
+  stocks:
+    enabled: true
+    dry_run: true       # evaluates and records; places no orders
+```
+
+**`mode`** at the top of the file — the whole process. `mode: paper` substitutes
+the simulated broker for every engine regardless of what each says, because the
+safe reading of an ambiguity is the one that cannot lose money:
+
+```yaml
+mode: demo    # paper | demo | live
+```
+
+Note `APEX_MODE` in the environment overrides this file, which is why `apex-up`
+unsets it before launching. If an engine unexpectedly reports
+`paper_mode_substituting_simulated_broker`, that variable is why.
+
+After changing any of these, restart the stack:
+
+```bash
+./apex-up --stop && ./apex-up --detach
+```
+
+If the watchdog is managing apex, use `botctl` instead — see below.
+
+
+---
+
+## Operating it day to day
+
+The stack is four processes: a Wine-hosted MT5 terminal, an rpyc bridge to it,
+the trader, and the dashboard. `./apex-up` brings all four up in order and
+verifies each before starting the next.
+
+```bash
+./apex-up              # start everything, then stream the trader log
+./apex-up --detach     # same, without holding the terminal
+./apex-up --status     # what is up
+./apex-up --stop       # stop trader + dashboard; leaves terminal and bridge
+```
+
+**Under the watchdog**, which is how it normally runs, use `botctl` instead —
+it writes the enable flag that lets the watchdog restart the stack:
+
+```bash
+botctl start apex      # arm + start; survives reboot
+botctl stop apex       # disarm + stop
+botctl status
+```
+
+**`apex-up --stop` does not disarm.** The watchdog will restart the stack within
+about 30 seconds, which is what you want normally and is a trap when you are
+about to run a script that needs the MT5 session. Two clients cannot share one
+terminal: the second takes the session and the trader starts reading *"MT5
+returned no account information"*, halting after five cycles. Before any script
+that touches the bridge:
+
+```bash
+botctl stop apex       # not ./apex-up --stop
+... run the script ...
+botctl start apex
+cat ~/.botctl/apex.enabled     # must say "persistent"
+```
+
+### The dashboard
+
+`http://127.0.0.1:8080`, started by `apex-up`. **No account exists until you
+create one** — register at `/register`, and the first account registered becomes
+admin.
+
+| page | what it answers |
+|---|---|
+| `/` | account, engines, what is open |
+| `/positions` `/trades` | the record |
+| `/strategies` | **each strategy against what holding the same instrument would have returned** |
+| `/signals` | proposals *including refusals* — "why is nothing trading" |
+| `/equity` `/health` | curve, heartbeats |
+| `/control` | pause an engine, flatten everything |
+
+Bound to localhost deliberately: `/control/flatten` closes every open position,
+so a network-reachable dashboard is a network-reachable kill switch. To reach it
+elsewhere, tunnel rather than rebind:
+
+```bash
+ssh -L 8080:127.0.0.1:8080 user@host
+```
+
+### Traps worth knowing
+
+**Removing an instrument that still has open positions deadlocks the engine.**
+Its symbol stops resolving, so its closing deals are skipped as
+`unknown_instrument_in_fills`, the records never close, and reconciliation halts
+at startup on a mismatch — which only fill-recording could clear, and a halted
+engine no longer records fills. Close the positions, let the ledger write them,
+*then* remove the symbol.
+
+**MT5 returns nothing rather than what it has** when asked for more bars than
+its max-bars setting, or when a symbol was selected moments ago. A symbol with
+seven years of history reads as empty. Requests must walk a ladder — see
+`tools_export_mt5_bars.py`.
+
+**Minimum lots set the account floor.** A minimum lot is a fixed notional, so on
+a small account it is leverage rather than a small position. ETH's 0.10 lot is
+~$250; at `target_exposure: 0.5` that needs ~$500 of equity, or ~$250 with
+`minimum_lot_risk_cap` allowing the minimum while a stop-out stays survivable.
+Below that the risk manager refuses, and the refusal is correct.
+
 
 ## Architecture
 
