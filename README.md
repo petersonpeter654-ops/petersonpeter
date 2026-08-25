@@ -12,6 +12,10 @@ stop cannot be widened.
 
 ---
 
+**New here?** [Tutorial: the whole lifecycle](#tutorial-the-whole-lifecycle) is
+the complete path — install, connect an account, choose which engines trade,
+start, watch, stop — with a troubleshooting table at the end.
+
 ## Status
 
 Live on an Exness **demo** account (476178639), two engines running under a
@@ -58,6 +62,211 @@ drawdown is 52%; gold's is 18%; AAPL just goes up.
 
 **Buy-and-hold beat 83% of everything tested.** If a strategy shows a profit,
 check it against the benchmark column on `/strategies` before believing it.
+
+---
+
+## Tutorial: the whole lifecycle
+
+Everything below is a complete path from a fresh checkout to a running system
+and back to a clean stop. Read it once in order; after that, the four commands
+in "Daily operation" are all you need.
+
+### 1. Install
+
+Requires Python 3.12+ and [uv](https://docs.astral.sh/uv/).
+
+```bash
+cd ~/newpro
+uv sync --all-extras          # --all-extras: broker SDKs AND the dev group
+uv run apex init-db           # create or upgrade the database schema
+```
+
+### 2. Prove it works without touching a broker
+
+```bash
+uv run apex backtest                                      # the decision pipeline
+uv run apex --config config/demo.yaml trade --cycles 5    # five loop iterations
+```
+
+`config/demo.yaml` is paper mode against the simulated broker: no credentials,
+no venue, nothing at risk. If those two commands work, the machinery is sound
+and everything after this is configuration.
+
+### 3. Give it an account
+
+Credentials never appear in a config file. The config names a **reference**, and
+the reference resolves to environment variables in `.env`:
+
+```bash
+# .env — git-ignored, never committed
+APEX_EXNESS_DEMO_LOGIN=476178639
+APEX_EXNESS_DEMO_PASSWORD=your-password
+APEX_EXNESS_DEMO_SERVER=Exness-MT5Trial9
+```
+
+The engine points at the reference by name:
+
+```yaml
+    broker:
+      kind: mt5
+      credentials_ref: EXNESS_DEMO     # -> APEX_EXNESS_DEMO_*
+      symbol_suffix: "m"               # Exness suffixes every symbol
+```
+
+Verify before anything trades. Neither command places an order:
+
+```bash
+uv run apex --config config/exness-demo.yaml check        # config + connectivity
+uv run apex --config config/exness-demo.yaml smoke-test   # one adapter, for real
+```
+
+`smoke-test` asks the venue what kind of account this is and **refuses to
+continue if the config says `demo` and the account is real.** The account type
+is never taken from the file.
+
+### 4. Decide which engines trade
+
+This is the part to be deliberate about. Three switches, from least to most
+cautious.
+
+**To disable an engine** — it is not built, holds no broker connection, and logs
+`engine_disabled` at startup:
+
+```yaml
+engines:
+  forex:
+    enabled: false
+```
+
+**To activate an engine in observation mode** — it evaluates, scores, sizes,
+refuses and records exactly as it would live, and stops at the order. Per
+engine, so the book beside it keeps trading for real. This is how a new book
+should always start:
+
+```yaml
+  stocks:
+    enabled: true
+    dry_run: true
+```
+
+**To activate an engine for real orders:**
+
+```yaml
+  crypto:
+    enabled: true
+    dry_run: false
+```
+
+**To put the whole process on paper regardless of the above** — every engine
+gets the simulated broker, because the safe reading of an ambiguity is the one
+that cannot lose money:
+
+```yaml
+mode: paper       # paper | demo | live
+```
+
+An enabled engine also needs at least one enabled strategy and (except for
+`kind: stocks`) at least one instrument. The config validator refuses anything
+else at startup rather than looping forever without proposing a trade.
+
+After any change, restart — see step 6.
+
+> **`APEX_MODE` in the environment overrides `mode:` in the file.** If an engine
+> unexpectedly logs `paper_mode_substituting_simulated_broker`, that variable is
+> why. `apex-up` unsets it before launching for this reason.
+
+### 5. Start the project
+
+Four processes come up in order — the Wine-hosted MT5 terminal, the rpyc bridge
+to it, the dashboard, the trader — each verified before the next starts:
+
+```bash
+./apex-up               # start everything, then stream the trader log
+./apex-up --detach      # start everything and return to the shell
+./apex-up --no-trade    # everything except the trader
+```
+
+Under the watchdog, which is how it normally runs, use `botctl` instead. It
+writes the enable flag that permits the watchdog to restart the stack, and for
+apex that flag is persistent, so the stack comes back after a reboot:
+
+```bash
+botctl start apex
+```
+
+**Confirm it is actually up and armed:**
+
+```bash
+./apex-up --status
+cat ~/.botctl/apex.enabled            # must print: persistent
+grep -c "cycle_failed\|halted" run/trader.log     # must print: 0
+```
+
+### 6. Watch it
+
+```bash
+tail -f run/trader.log                              # decisions, refusals, fills
+grep -v signal_refused run/trader.log | tail -20    # the interesting lines only
+```
+
+The dashboard is at **http://127.0.0.1:8080**. No account exists until you make
+one: register at `/register`, and the first account registered becomes admin.
+`/strategies` is the page that answers whether any of this is working — it puts
+each strategy beside what simply holding the same instrument would have
+returned.
+
+### 7. Stop the project
+
+```bash
+botctl stop apex        # disarm + stop: the watchdog will NOT restart it
+./apex-up --stop        # stop trader + dashboard only; watchdog WILL restart
+```
+
+**Use `botctl stop` before running any script that talks to MT5.** Two clients
+cannot share one terminal — the second takes the session, and the trader starts
+reading *"MT5 returned no account information"* and halts after five cycles.
+`./apex-up --stop` does not disarm, so the watchdog brings the trader back
+within about thirty seconds, straight into the collision.
+
+```bash
+botctl stop apex
+... run your script ...
+botctl start apex
+cat ~/.botctl/apex.enabled     # persistent
+```
+
+The MT5 terminal and bridge are deliberately left running by `--stop`: they are
+shared and slow to restart. A reboot clears everything.
+
+### 8. Shut down completely
+
+```bash
+botctl stop apex
+pkill -f mt5linux ; pkill wineserver      # terminal and bridge too
+```
+
+### Daily operation, once set up
+
+```bash
+botctl status                       # what is armed and running
+./apex-up --status                  # the four processes
+grep -v signal_refused run/trader.log | tail        # what it has been doing
+tail bot_logs/apex_regime_exit.log  # positions that closed, with R and reason
+```
+
+### When something is wrong
+
+| symptom | cause | fix |
+|---|---|---|
+| `MT5 returned no account information`, then a halt | a second client took the MT5 session | stop the other client; `botctl stop apex && botctl start apex` |
+| `engine_disabled` for an engine you wanted | `enabled: false` | set it true, restart |
+| `paper_mode_substituting_simulated_broker` | `APEX_MODE` set in the environment | `unset APEX_MODE`, restart |
+| every signal `low_score` | `min_score` unset, defaulting to 55 | set it explicitly for that engine |
+| every signal `size_below_minimum` | account below the venue's lot floor | fund it, or set `minimum_lot_risk_cap_pct` |
+| every signal `max_positions` | the book is simply full | nothing — this is normal |
+| `unknown_instrument_in_fills` | a symbol was removed while it still had open positions | re-add it, let the ledger record the closes, then remove |
+| engine halts on `N missing_at_broker` | positions closed outside the engine | restart: the ledger records the closes at startup and clears it |
+| stack gone after a reboot | never armed with `botctl start` | `botctl start apex` |
 
 ---
 
