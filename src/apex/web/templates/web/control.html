@@ -56,6 +56,9 @@
     </table>
   </div>
   <p class="note">
+    Read from <code>{{ configured.0.source|default:"—" }}</code>.
+  </p>
+  <p class="note">
     <strong>hold-orders</strong> keeps an engine deciding and stops it
     submitting — the dry-run switch, without editing a file or restarting. It
     lasts until <strong>release-orders</strong> or the next restart, because it

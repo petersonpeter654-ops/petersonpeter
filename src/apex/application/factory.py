@@ -171,6 +171,13 @@ def build_engine(
         CycleConfig(
             name=name,
             instruments=instruments,
+            # The SAME registry the instruments were resolved against, not a
+            # fresh default. The runner reconciles through `config.registry`,
+            # and a default one has never heard of an equity — so a stocks
+            # engine holding JPM failed to start on a position it had opened
+            # itself, with `unknown instrument JPM` from a registry that was
+            # never told about it.
+            registry=registry,
             account_currency="USD",
             history_bars=_history_bars(engine_config),
             # Either the whole process is on paper, or this one engine is.

@@ -483,7 +483,16 @@ def _configured_engines() -> list[dict[str, object]]:
     from apex.storage.models import PositionRow
 
     try:
-        config = load_config(os.environ.get("APEX_CONFIG_PATH") or "config/exness-demo.yaml")
+        # The config this process was started with, first. APEX_CONFIG_PATH is
+        # a default for tools launched without one and points at the shipped
+        # template, where every engine is disabled — reading it here reported
+        # three disabled engines while the trader beside them was trading.
+        path = (
+            os.environ.get("APEX_ACTIVE_CONFIG")
+            or os.environ.get("APEX_CONFIG_PATH")
+            or "config/exness-demo.yaml"
+        )
+        config = load_config(path)
     except Exception as error:  # pragma: no cover - defensive on a diagnostic page
         return [{"name": "config could not be read", "detail": str(error)}]
 
@@ -493,6 +502,9 @@ def _configured_engines() -> list[dict[str, object]]:
 
     rows: list[dict[str, object]] = []
     for name, engine in config.engines.items():
+        # Carried on every row so the page can name the file it read. A panel
+        # that shows the wrong config confidently is worse than one that shows
+        # nothing.
         risk = engine.risk
         exposure = risk.target_exposure
         rows.append(
@@ -510,6 +522,7 @@ def _configured_engines() -> list[dict[str, object]]:
                     None if exposure is None else exposure * risk.max_concurrent_positions
                 ),
                 "open": held.get(name, 0),
+                "source": path,
             }
         )
     return rows

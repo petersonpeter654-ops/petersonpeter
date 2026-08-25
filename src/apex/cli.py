@@ -272,6 +272,13 @@ async def cmd_smoke_test(args: argparse.Namespace) -> int:
 
 async def cmd_web(args: argparse.Namespace) -> int:
     """Serve the dashboard."""
+    # The dashboard reads the config to show what each engine is. It must be the
+    # file this process was STARTED with — `APEX_CONFIG_PATH` in .env points at
+    # the shipped template, where every engine is disabled, so a dashboard that
+    # consulted it reported three disabled engines while the trader beside it
+    # was live.
+    os.environ["APEX_ACTIVE_CONFIG"] = str(args.config)
+
     import uvicorn
 
     config = load(args.config)
