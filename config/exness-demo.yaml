@@ -134,6 +134,20 @@ engines:
       pdt_max_day_trades: 3
       min_reward_risk: 1.5
 
+      # Set explicitly, 2026-08-25, for the same reason the crypto engine's was:
+      # unset it takes the schema default of 55, which silently refused every
+      # signal this engine ever produced. All 977 of them — the whole recorded
+      # history of this book is `low_score` rejections. It never traded, and the
+      # reason was a number nobody chose.
+      #
+      # THIS DOES NOT MAKE FOREX WORTH ENABLING, and the engine stays disabled.
+      # Unlike crypto, the gate was not hiding an edge: the strategies wired here
+      # were measured losing on every pair at BOTH gates, and V6's own forex book
+      # came to -0.13R over 10,600 trades with zero combinations qualifying. What
+      # is fixed here is the trap, not the book — so that if this engine is ever
+      # enabled it fails on its merits rather than on an unconsidered default.
+      min_score: 0.0
+
     strategies:
       - id: trend_pullback
         enabled: true
