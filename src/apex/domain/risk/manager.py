@@ -462,6 +462,26 @@ class RiskManager:
             capped, instrument.quantity_step, rounding=ROUND_DOWN, field="quantity"
         )
 
+        if quantity < instrument.min_quantity and limits.minimum_lot_risk_cap is not None:
+            # The account is too small for its target size but may still be able
+            # to carry the smallest legal one. Judged by what a stop-out costs,
+            # not by the size itself: the minimum lot is a fixed notional, so on
+            # a small account it is leverage, and the only honest question is
+            # whether losing on it leaves an account still able to trade.
+            at_minimum = instrument.min_quantity * risk_per_unit_account
+            share = at_minimum / state.equity.amount if state.equity.amount else Decimal(1)
+            if share <= limits.minimum_lot_risk_cap:
+                quantity = instrument.min_quantity
+            else:
+                return RiskDecision.refuse(
+                    VetoReason.SIZE_BELOW_MINIMUM,
+                    f"the minimum {instrument.min_quantity} {instrument.symbol} "
+                    f"risks {at_minimum:.2f} {state.currency} to its stop, "
+                    f"{share * 100:.0f}% of equity, past the "
+                    f"{limits.minimum_lot_risk_cap * 100:.0f}% this account may "
+                    "lose on one trade. Fund it or trade a smaller contract.",
+                )
+
         if quantity < instrument.min_quantity:
             wanted = (
                 f"holding {limits.target_exposure}x equity"

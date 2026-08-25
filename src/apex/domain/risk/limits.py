@@ -135,6 +135,26 @@ class RiskLimits:
     max_exposure_per_symbol: Decimal = Decimal(5)
     max_total_exposure: Decimal = Decimal(15)
     max_positions_per_currency: int = 3
+    minimum_lot_risk_cap: Decimal | None = None
+    """Take the venue's minimum lot when the sized position rounds below it, but
+    only while its stop costs no more than this fraction of equity.
+
+    Off by default, and deliberately so: rounding a size up to the minimum is
+    exactly the trade the sizing rules exist to refuse. It earns its place in one
+    situation — an account small enough that the smallest legal position is
+    larger than its target, but large enough that being stopped out of that
+    position is survivable.
+
+    On ETH at $2,483 the minimum lot is $248 of notional and its stop sits 24%
+    away, so a stop-out costs $60. At $500 equity that is 12% and normal sizing
+    applies anyway; at $200 it is 30%; at $100 it is 60% and no cap should allow
+    it. The number is therefore the largest single-trade loss the account can
+    take and continue, not a target.
+
+    Growth is the point: as equity rises the proportional size overtakes the
+    minimum and this stops applying by itself, with no switch to flip.
+    """
+
     max_positions_per_strategy: int | None = None
     """How many open positions one strategy may hold. ``None`` means no cap.
 

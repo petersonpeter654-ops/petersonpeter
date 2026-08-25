@@ -12,6 +12,7 @@ drift further from the truth the more reliably the loop ran.
 
 from __future__ import annotations
 
+from dataclasses import replace
 from datetime import UTC, datetime, timedelta
 from decimal import Decimal
 
@@ -752,3 +753,84 @@ class TestAnOpeningDealIsNotAClose:
         assert result.trades_closed == 2
         trades = await database.run(lambda: TradeRepository().recent(engine="forex"))
         assert len({trade.id for trade in trades}) == 2
+
+
+class TestGrowingASmallAccount:
+    """An account below its target size may still carry the minimum lot.
+
+    Below roughly $500 the proportional size rounds under ETH's 0.10 lot and
+    every signal is refused, so a small account cannot begin at all. Taking the
+    minimum instead is normally the exact trade the sizing rules exist to
+    prevent — the minimum is a fixed notional, so on a small account it is
+    leverage. The rule is therefore judged by what a stop-out COSTS: allowed
+    while that is survivable, refused when it is not.
+    """
+
+    @staticmethod
+    def _decide(equity: str, cap: str | None):
+        from datetime import UTC, datetime
+        from decimal import Decimal
+
+        from apex.domain.instrument import default_registry
+        from apex.domain.money import Money
+        from apex.domain.risk import RiskLimits, RiskManager, RiskState
+        from apex.domain.signal import Score, ScoreComponent, Signal
+        from apex.domain.types import Direction, Timeframe
+
+        eth = default_registry().get("ETH_USD")
+        eth = replace(eth, min_quantity=Decimal("0.10"), quantity_step=Decimal("0.010"))
+        now = datetime(2026, 8, 25, tzinfo=UTC)
+        signal = Signal(
+            instrument=eth,
+            direction=Direction.LONG,
+            strategy="regime_trend",
+            timeframe=Timeframe.H1,
+            created_at=now,
+            entry=Decimal("2483"),
+            stop_loss=Decimal("1875"),
+            score=Score.of(ScoreComponent("evidence", 90.0, 100.0)),
+        )
+        limits = RiskLimits(
+            target_exposure=Decimal("0.5"),
+            min_score=0,
+            min_reward_risk=Decimal("0.1"),
+            minimum_lot_risk_cap=None if cap is None else Decimal(cap),
+        )
+        amount = Money(Decimal(equity), "USD")
+        state = RiskState(
+            equity=amount,
+            peak_equity=amount,
+            day_start_equity=amount,
+            day_realised_pnl=Money(Decimal(0), "USD"),
+        )
+        return RiskManager(limits).evaluate(signal, state)
+
+    def test_an_account_too_small_for_its_target_takes_the_minimum(self) -> None:
+        from decimal import Decimal
+
+        decision = self._decide("300", "0.30")
+
+        assert decision.approved
+        assert decision.quantity == Decimal("0.10")
+
+    def test_it_refuses_once_a_stop_would_take_the_account(self) -> None:
+        # $100 of equity against a $60 stop. The refusal is the feature.
+        from apex.domain.risk import VetoReason
+
+        decision = self._decide("100", "0.30")
+
+        assert not decision.approved
+        assert decision.reason is VetoReason.SIZE_BELOW_MINIMUM
+
+    def test_a_larger_account_is_sized_normally_not_at_the_minimum(self) -> None:
+        # The rule switches itself off: at $1,000 the proportional size overtakes
+        # the minimum lot and nothing has to be changed for it to stop applying.
+        from decimal import Decimal
+
+        decision = self._decide("1000", "0.30")
+
+        assert decision.approved
+        assert decision.quantity == Decimal("0.200")
+
+    def test_off_by_default_the_small_account_is_refused(self) -> None:
+        assert not self._decide("300", None).approved

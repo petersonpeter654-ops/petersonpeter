@@ -454,6 +454,22 @@ engines:
       # comparison still happens on a book this small.
       max_positions_per_strategy: 1
 
+      # GROWTH MODE. Below ~$500 the proportional size rounds under ETH's 0.10
+      # lot and every signal is refused, so a small account cannot start. This
+      # lets it take the minimum lot instead — but only while being stopped out
+      # of that lot costs no more than 30% of equity, which is the most an
+      # account can lose on one trade and still be an account.
+      #
+      # ETH's minimum is $248 of notional with its stop 24% away, so a stop-out
+      # costs about $60. That is 12% of a $500 account (where normal sizing
+      # applies anyway), 24% of $250, 30% of $200, and 60% of $100. The floor
+      # this creates is therefore ~$200, not $20: below it the rule refuses, and
+      # that refusal is the feature.
+      #
+      # It switches itself off. As equity grows the proportional size overtakes
+      # the minimum lot and normal sizing resumes with nothing to change.
+      minimum_lot_risk_cap_pct: 30
+
       # RAISED 2026-08-23 with the user's explicit approval, to run
       # regime_trend. Its validated drawdown is 17-30%, and
       # `max_weekly_drawdown_pct` is what becomes RiskLimits.max_drawdown — so
