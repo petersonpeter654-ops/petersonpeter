@@ -241,17 +241,29 @@ engines:
     risk:
       risk_per_trade_pct: 0.25
       max_risk_per_trade_pct: 0.5
-      max_concurrent_positions: 3
+      # Six slots, two per strategy: three strategies share this book and at
+      # three slots one of them could hold all of it, which is exactly what
+      # regime_trend did on the crypto engine while tsmom and donchian never
+      # traded. Two each guarantees all three get a turn.
+      max_concurrent_positions: 6
+      max_positions_per_strategy: 2
       max_positions_per_instrument: 1
-      max_positions_per_currency: 3
+      # Every name here is USD-quoted, so this has to clear the slot count or it
+      # becomes the real limit — the crypto engine hit exactly that.
+      max_positions_per_currency: 6
       max_daily_drawdown_pct: 25.0
       max_weekly_drawdown_pct: 60.0
-      # 0.10, not the 0.30 this block carried in dry run. Three positions at
-      # 0.30 is 0.9x equity — the same size as the validated crypto book, for an
-      # experiment with six negative tests behind it. At 0.10 the whole stock
-      # book is 0.3x at full stretch, so it can be wrong without deciding the
-      # account's result.
-      target_exposure: 0.10
+      # 0.07 with six slots is 0.42x at full stretch — up from 0.30x at three
+      # slots, but nowhere near the 0.60x that keeping 0.10 would have produced.
+      # More slots here buy diversification across names and strategies, not
+      # more size: this book has six negative tests behind it and should not
+      # grow because it was given more room.
+      #
+      # Not lower than this. 0.07 of ~$10,600 is ~$745 per position, and a share
+      # is indivisible — at 0.05 the priciest names (META at $564, MSFT at $486)
+      # would round to zero shares and be refused, so the book would quietly
+      # stop trading half its universe.
+      target_exposure: 0.07
       max_total_exposure_pct: 1.0
       correlation_threshold: 0.75
       max_correlated_risk_pct: 0.5
