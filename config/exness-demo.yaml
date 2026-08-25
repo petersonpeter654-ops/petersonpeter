@@ -297,7 +297,21 @@ engines:
       # thinner: positive to ~6.9bp, negative at 10bp. Measure the real
       # BTCUSDm spread before trusting it — crypto quotes wider than the
       # 6.9bp that EURUSDm quotes.
-      - BTC_USD
+      # BTC_USD REMOVED 2026-08-25. Not on evidence — BTC is the better of the
+      # two instruments (2/5 windows against ETH's 2/5 with 40% more net, and a
+      # far shallower worst case). It is removed because its minimum lot is what
+      # sets the account floor: 0.01 BTC is $807 of notional, so proportional
+      # sizing is impossible below ~$3,200 of equity. ETH's floor is $251, which
+      # brings the same book within reach of a ~$700 account. This is a decision
+      # about the smallest account that can run the system, not about which coin
+      # to trade. Its two open positions were closed at market to leave nothing
+      # unmanaged.
+      # Removed 2026-08-25 once its closes were recorded. NOTE THE ORDER — an
+      # instrument taken out while it still has open records deadlocks the
+      # engine: the symbol map no longer resolves it, so its closing deals are
+      # skipped as unknown_instrument_in_fills, the records never close, and
+      # reconciliation halts at startup on a mismatch it cannot clear. Close the
+      # positions, let the ledger write them, THEN remove the symbol.
       # RESTORED 2026-08-24 on the user's instruction: wire every currency whose
       # testing came out positive. ETH clears that bar on net — regime+trend
       # made +$84,419 across the five held-out windows of backtests/percoin —
@@ -409,7 +423,7 @@ engines:
       # Note what it does not do: capacity is not a guarantee. Slots are taken
       # by whichever strategy signals first, so regime_trend and trend_pullback
       # can still fill both of an instrument's slots between them.
-      max_concurrent_positions: 4
+      max_concurrent_positions: 2
       max_positions_per_instrument: 2
 
       # Raised from the domain default of 3, WITHOUT WHICH THE FOUR SLOTS ABOVE
@@ -423,7 +437,7 @@ engines:
       # 1.0x the book already carries. It does mean the cap no longer protects
       # against anything here, which is honest — on a single-currency book it
       # never could.
-      max_positions_per_currency: 4
+      max_positions_per_currency: 2
 
       # Three of the four slots, so no strategy can take the whole book. Added
       # 2026-08-25 because regime_trend had done exactly that: it held all four
@@ -436,7 +450,9 @@ engines:
       # idles a quarter while the others have no setup — against half, which is
       # what an even split would cost. It is a fairness control, not a risk one:
       # exposure is unchanged either way.
-      max_positions_per_strategy: 3
+      # One of the two slots each, so the incumbent cannot hold both and the
+      # comparison still happens on a book this small.
+      max_positions_per_strategy: 1
 
       # RAISED 2026-08-23 with the user's explicit approval, to run
       # regime_trend. Its validated drawdown is 17-30%, and
@@ -473,7 +489,9 @@ engines:
       # config's.
       # QUARTERED alongside max_concurrent_positions: 4, so four positions still
       # hold 1.0x equity between them.
-      target_exposure: 0.25
+      # Two positions at 0.5x is the same 1.0x book, in half as many pieces —
+      # which is what makes ETH's $251 lot floor reachable on a small account.
+      target_exposure: 0.5
 
       max_total_exposure_pct: 1.0
       correlation_threshold: 0.75
