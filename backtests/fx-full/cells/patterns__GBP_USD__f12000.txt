@@ -1,0 +1,21 @@
+
+  GBP_USD · 6000 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  56 trades over 300 days
+return -1.96%, max drawdown 4.45%
+net -1962.60950 USD, costs 0 USD
+win rate 50.0%
+expectancy -0.087R per trade
+  buy & hold  return 9.78%, max drawdown 4.43%
+  ! buy & hold returned 9.78% against the strategy's -1.96% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   118
+  56 trades were taken
+  refused by risk control:
+    duplicate_position           48
+    opposing_position            14
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

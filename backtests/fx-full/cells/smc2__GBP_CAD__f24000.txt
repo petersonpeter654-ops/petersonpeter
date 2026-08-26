@@ -1,0 +1,385 @@
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_v2 symbol=GBP_CAD ts=2026-08-26T09:37:00.327538Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc_v2.py", line 307, in evaluate
+    return Signal(
+        instrument=instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_CAD long take-profit 1.72 is not beyond entry 1.72005; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_v2 symbol=GBP_CAD ts=2026-08-26T09:37:00.920788Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc_v2.py", line 307, in evaluate
+    return Signal(
+        instrument=instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_CAD long take-profit 1.71 is not beyond entry 1.7118600000000002; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_v2 symbol=GBP_CAD ts=2026-08-26T09:37:01.010621Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc_v2.py", line 307, in evaluate
+    return Signal(
+        instrument=instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_CAD long take-profit 1.71 is not beyond entry 1.7107999999999999; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_v2 symbol=GBP_CAD ts=2026-08-26T09:37:09.877238Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc_v2.py", line 307, in evaluate
+    return Signal(
+        instrument=instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_CAD short take-profit 1.70 is not beyond entry 1.6997499999999999; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_v2 symbol=GBP_CAD ts=2026-08-26T09:37:09.889404Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc_v2.py", line 307, in evaluate
+    return Signal(
+        instrument=instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_CAD short take-profit 1.70 is not beyond entry 1.69966; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_v2 symbol=GBP_CAD ts=2026-08-26T09:37:11.822853Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc_v2.py", line 307, in evaluate
+    return Signal(
+        instrument=instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_CAD long take-profit 1.64 is not beyond entry 1.64071; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_v2 symbol=GBP_CAD ts=2026-08-26T09:37:13.451709Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc_v2.py", line 307, in evaluate
+    return Signal(
+        instrument=instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_CAD short take-profit 1.64 is not beyond entry 1.6395; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_v2 symbol=GBP_CAD ts=2026-08-26T09:37:13.466879Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc_v2.py", line 307, in evaluate
+    return Signal(
+        instrument=instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_CAD short take-profit 1.64 is not beyond entry 1.63937; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_v2 symbol=GBP_CAD ts=2026-08-26T09:37:13.481856Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc_v2.py", line 307, in evaluate
+    return Signal(
+        instrument=instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_CAD short take-profit 1.64 is not beyond entry 1.63999; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_v2 symbol=GBP_CAD ts=2026-08-26T09:37:13.580123Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc_v2.py", line 307, in evaluate
+    return Signal(
+        instrument=instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_CAD long take-profit 1.63 is not beyond entry 1.6311900000000001; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_v2 symbol=GBP_CAD ts=2026-08-26T09:37:13.595075Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc_v2.py", line 307, in evaluate
+    return Signal(
+        instrument=instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_CAD long take-profit 1.63 is not beyond entry 1.63131; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_v2 symbol=GBP_CAD ts=2026-08-26T09:37:13.623176Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc_v2.py", line 307, in evaluate
+    return Signal(
+        instrument=instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_CAD long take-profit 1.63 is not beyond entry 1.63045; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_v2 symbol=GBP_CAD ts=2026-08-26T09:37:14.426303Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc_v2.py", line 307, in evaluate
+    return Signal(
+        instrument=instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_CAD short take-profit 1.61 is not beyond entry 1.60866; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_v2 symbol=GBP_CAD ts=2026-08-26T09:37:17.872477Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc_v2.py", line 307, in evaluate
+    return Signal(
+        instrument=instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_CAD long take-profit 1.61 is not beyond entry 1.61012; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_v2 symbol=GBP_CAD ts=2026-08-26T09:37:19.052932Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc_v2.py", line 307, in evaluate
+    return Signal(
+        instrument=instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_CAD long take-profit 1.58 is not beyond entry 1.58039; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_v2 symbol=GBP_CAD ts=2026-08-26T09:37:19.085658Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc_v2.py", line 307, in evaluate
+    return Signal(
+        instrument=instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_CAD long take-profit 1.58 is not beyond entry 1.58046; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_v2 symbol=GBP_CAD ts=2026-08-26T09:37:19.118600Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc_v2.py", line 307, in evaluate
+    return Signal(
+        instrument=instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_CAD long take-profit 1.58 is not beyond entry 1.5800100000000001; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_v2 symbol=GBP_CAD ts=2026-08-26T09:37:19.161377Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc_v2.py", line 307, in evaluate
+    return Signal(
+        instrument=instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_CAD long take-profit 1.58 is not beyond entry 1.58011; it would close the position at a loss the moment it filled
+[error    ] command_failed                 [apex.cli] command=backtest ts=2026-08-26T09:37:19.722090Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/cli.py", line 1037, in main
+    return asyncio.run(asynchronous[args.command](args))
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 196, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 119, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/cli.py", line 744, in cmd_backtest
+    result = await runner.run(warmup_bars=args.warmup)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/peterson/newpro/src/apex/backtest/runner.py", line 194, in run
+    result = await self.engine.run_cycle(session)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 281, in run_cycle
+    await self.portfolio.refresh()
+  File "/home/peterson/newpro/src/apex/application/portfolio.py", line 121, in refresh
+    self._positions = tuple(await self.broker.positions())
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/peterson/newpro/src/apex/adapters/brokers/simulated/broker.py", line 246, in positions
+    return [position.to_domain() for position in self._positions.values()]
+            ~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/adapters/brokers/simulated/broker.py", line 136, in to_domain
+    return Position(
+        position_id=self.position_id,
+    ...<10 lines>...
+        client_order_id=self.client_order_id,
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/order.py", line 369, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: GBP_CAD short position at 1.57 cannot have take-profit 1.57 on the losing side
+error: GBP_CAD short position at 1.57 cannot have take-profit 1.57 on the losing side
+
+EXIT_CODE=1

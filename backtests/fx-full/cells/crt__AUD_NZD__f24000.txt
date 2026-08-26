@@ -1,0 +1,252 @@
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=crt symbol=AUD_NZD ts=2026-08-26T08:25:00.158190Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/crt.py", line 185, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<13 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: AUD_NZD long take-profit 1.06 is not beyond entry 1.06102; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=crt symbol=AUD_NZD ts=2026-08-26T08:25:00.193991Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/crt.py", line 185, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<13 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: AUD_NZD long take-profit 1.06 is not beyond entry 1.06089; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=crt symbol=AUD_NZD ts=2026-08-26T08:25:00.209321Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/crt.py", line 185, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<13 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: AUD_NZD long take-profit 1.06 is not beyond entry 1.06107; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=crt symbol=AUD_NZD ts=2026-08-26T08:25:00.239183Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/crt.py", line 185, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<13 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: AUD_NZD long take-profit 1.06 is not beyond entry 1.06015; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=crt symbol=AUD_NZD ts=2026-08-26T08:25:00.256082Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/crt.py", line 185, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<13 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: AUD_NZD long take-profit 1.06 is not beyond entry 1.06001; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=crt symbol=AUD_NZD ts=2026-08-26T08:25:00.274494Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/crt.py", line 185, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<13 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: AUD_NZD short take-profit 1.06 is not beyond entry 1.05926; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=crt symbol=AUD_NZD ts=2026-08-26T08:25:00.294418Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/crt.py", line 185, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<13 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: AUD_NZD short take-profit 1.06 is not beyond entry 1.05864; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=crt symbol=AUD_NZD ts=2026-08-26T08:25:00.311265Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/crt.py", line 185, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<13 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: AUD_NZD short take-profit 1.06 is not beyond entry 1.0594999999999999; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=crt symbol=AUD_NZD ts=2026-08-26T08:25:00.685703Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/crt.py", line 185, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<13 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: AUD_NZD short take-profit 1.06 is not beyond entry 1.05927; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=crt symbol=AUD_NZD ts=2026-08-26T08:25:01.499568Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/crt.py", line 185, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<13 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: AUD_NZD short take-profit 1.07 is not beyond entry 1.06923; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=crt symbol=AUD_NZD ts=2026-08-26T08:25:02.190389Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/crt.py", line 185, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<13 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: AUD_NZD long take-profit 1.07 is not beyond entry 1.07128; it would close the position at a loss the moment it filled
+[error    ] command_failed                 [apex.cli] command=backtest ts=2026-08-26T08:25:02.572632Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/cli.py", line 1037, in main
+    return asyncio.run(asynchronous[args.command](args))
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 196, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 119, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/cli.py", line 744, in cmd_backtest
+    result = await runner.run(warmup_bars=args.warmup)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/peterson/newpro/src/apex/backtest/runner.py", line 194, in run
+    result = await self.engine.run_cycle(session)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 281, in run_cycle
+    await self.portfolio.refresh()
+  File "/home/peterson/newpro/src/apex/application/portfolio.py", line 121, in refresh
+    self._positions = tuple(await self.broker.positions())
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/peterson/newpro/src/apex/adapters/brokers/simulated/broker.py", line 246, in positions
+    return [position.to_domain() for position in self._positions.values()]
+            ~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/adapters/brokers/simulated/broker.py", line 136, in to_domain
+    return Position(
+        position_id=self.position_id,
+    ...<10 lines>...
+        client_order_id=self.client_order_id,
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/order.py", line 369, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: AUD_NZD short position at 1.06 cannot have take-profit 1.06 on the losing side
+error: AUD_NZD short position at 1.06 cannot have take-profit 1.06 on the losing side
+
+EXIT_CODE=1

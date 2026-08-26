@@ -1,0 +1,36 @@
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_reversal symbol=AUD_NZD ts=2026-08-26T08:19:35.383085Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc.py", line 248, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: AUD_NZD take-profit 1 at 1.07 is not further from entry than the previous one at 1.07; targets must be ordered from nearest to furthest
+
+  AUD_NZD · 6000 H1 bars (stored) · smc
+  ────────────────────────────────────────────────────────────
+  0 trades over 300 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
+  buy & hold  return 2.00%, max drawdown 3.31%
+  ! buy & hold returned 2.00% against the strategy's 0.00% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   0
+  no signals were generated; instruments were skipped: error (1)
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

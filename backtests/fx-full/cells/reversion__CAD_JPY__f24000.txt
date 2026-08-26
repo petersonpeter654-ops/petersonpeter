@@ -1,0 +1,20 @@
+
+  CAD_JPY · 6000 H1 bars (stored) · reversion
+  ────────────────────────────────────────────────────────────
+  4 trades over 298 days
+return 1.22%, max drawdown 0.79%
+net 1219.20 USD, costs 0 USD
+win rate 100.0%
+expectancy 1.118R per trade
+  buy & hold  return 17.73%, max drawdown 5.52%
+  ! buy & hold returned 17.73% against the strategy's 1.22% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   4
+  4 trades were taken
+  ! only 4 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 298 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no losing trades, which makes profit factor undefined rather than excellent; this nearly always means the sample is too small
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,250 @@
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=trend_pullback symbol=EUR_CAD ts=2026-08-26T09:07:45.414118Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 175, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<8 lines>...
+        rationale=tuple(self._scorecard.explain(context)),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_CAD take-profit 1 at 1.48 is not further from entry than the previous one at 1.48; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=trend_pullback symbol=EUR_CAD ts=2026-08-26T09:07:45.574523Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 175, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<8 lines>...
+        rationale=tuple(self._scorecard.explain(context)),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_CAD take-profit 1 at 1.48 is not further from entry than the previous one at 1.48; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=trend_pullback symbol=EUR_CAD ts=2026-08-26T09:07:49.517056Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 175, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<8 lines>...
+        rationale=tuple(self._scorecard.explain(context)),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_CAD take-profit 1 at 1.50 is not further from entry than the previous one at 1.50; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=trend_pullback symbol=EUR_CAD ts=2026-08-26T09:07:49.665520Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 175, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<8 lines>...
+        rationale=tuple(self._scorecard.explain(context)),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_CAD take-profit 1 at 1.50 is not further from entry than the previous one at 1.50; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=trend_pullback symbol=EUR_CAD ts=2026-08-26T09:07:57.833807Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 175, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<8 lines>...
+        rationale=tuple(self._scorecard.explain(context)),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_CAD take-profit 1 at 1.48 is not further from entry than the previous one at 1.48; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=trend_pullback symbol=EUR_CAD ts=2026-08-26T09:07:57.860430Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 175, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<8 lines>...
+        rationale=tuple(self._scorecard.explain(context)),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_CAD take-profit 1 at 1.48 is not further from entry than the previous one at 1.48; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=trend_pullback symbol=EUR_CAD ts=2026-08-26T09:08:33.152000Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 175, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<8 lines>...
+        rationale=tuple(self._scorecard.explain(context)),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_CAD take-profit 1 at 1.58 is not further from entry than the previous one at 1.58; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=trend_pullback symbol=EUR_CAD ts=2026-08-26T09:08:55.207247Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 175, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<8 lines>...
+        rationale=tuple(self._scorecard.explain(context)),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_CAD take-profit 1 at 1.56 is not further from entry than the previous one at 1.56; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=trend_pullback symbol=EUR_CAD ts=2026-08-26T09:08:55.266847Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 175, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<8 lines>...
+        rationale=tuple(self._scorecard.explain(context)),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_CAD short take-profit 1.57 is not beyond entry 1.5686900000000001; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=trend_pullback symbol=EUR_CAD ts=2026-08-26T09:09:37.779460Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 175, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<8 lines>...
+        rationale=tuple(self._scorecard.explain(context)),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_CAD take-profit 1 at 1.62 is not further from entry than the previous one at 1.62; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=trend_pullback symbol=EUR_CAD ts=2026-08-26T09:09:37.827586Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 175, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<8 lines>...
+        rationale=tuple(self._scorecard.explain(context)),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_CAD take-profit 1 at 1.62 is not further from entry than the previous one at 1.62; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=trend_pullback symbol=EUR_CAD ts=2026-08-26T09:09:37.885866Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 175, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<8 lines>...
+        rationale=tuple(self._scorecard.explain(context)),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_CAD take-profit 1 at 1.62 is not further from entry than the previous one at 1.62; targets must be ordered from nearest to furthest
+
+  EUR_CAD · 6000 H1 bars (stored) · regime+trend
+  ────────────────────────────────────────────────────────────
+  53 trades over 300 days
+return -23.18%, max drawdown 24.01%
+net -23182.1311900000406965 USD, costs 0 USD
+win rate 9.6%
+expectancy -0.683R per trade
+  buy & hold  return 7.11%, max drawdown 4.11%
+  ! buy & hold returned 7.11% against the strategy's -23.18% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   3512
+  53 trades were taken
+  refused by risk control:
+    duplicate_position           3420
+    opposing_position            37
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 24.0%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

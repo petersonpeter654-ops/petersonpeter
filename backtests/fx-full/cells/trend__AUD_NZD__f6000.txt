@@ -1,0 +1,79 @@
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=trend_pullback symbol=AUD_NZD ts=2026-08-26T08:14:34.455147Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 175, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<8 lines>...
+        rationale=tuple(self._scorecard.explain(context)),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: AUD_NZD take-profit 1 at 1.08 is not further from entry than the previous one at 1.08; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=trend_pullback symbol=AUD_NZD ts=2026-08-26T08:14:34.486651Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 175, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<8 lines>...
+        rationale=tuple(self._scorecard.explain(context)),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: AUD_NZD take-profit 1 at 1.08 is not further from entry than the previous one at 1.08; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=trend_pullback symbol=AUD_NZD ts=2026-08-26T08:14:34.515613Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/trend_pullback.py", line 175, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<8 lines>...
+        rationale=tuple(self._scorecard.explain(context)),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: AUD_NZD take-profit 1 at 1.08 is not further from entry than the previous one at 1.08; targets must be ordered from nearest to furthest
+
+  AUD_NZD · 6000 H1 bars (stored) · trend
+  ────────────────────────────────────────────────────────────
+  6 trades over 300 days
+return -6.27%, max drawdown 7.26%
+net -6272.08 USD, costs 0 USD
+win rate 20.0%
+expectancy -1.167R per trade
+  buy & hold  return 1.91%, max drawdown 4.58%
+  ! buy & hold returned 1.91% against the strategy's -6.27% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   63
+  6 trades were taken
+  refused by risk control:
+    duplicate_position           45
+    opposing_position            12
+  ! only 6 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

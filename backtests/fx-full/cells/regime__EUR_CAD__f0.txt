@@ -1,0 +1,21 @@
+
+  EUR_CAD · 6000 H1 bars (stored) · regime
+  ────────────────────────────────────────────────────────────
+  78 trades over 300 days
+return -23.58%, max drawdown 23.93%
+net -23575.5646099999854996 USD, costs 0 USD
+win rate 1.3%
+expectancy -0.539R per trade
+  buy & hold  return -0.11%, max drawdown 5.12%
+  ! buy & hold returned -0.11% against the strategy's -23.58% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   2229
+  78 trades were taken
+  refused by risk control:
+    duplicate_position           2151
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 23.9%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,19 @@
+
+  AUD_USD · 6000 H1 bars (stored) · reversion
+  ────────────────────────────────────────────────────────────
+  8 trades over 298 days
+return -0.63%, max drawdown 1.00%
+net -626.69652 USD, costs 0 USD
+win rate 37.5%
+expectancy -0.208R per trade
+  buy & hold  return 0.50%, max drawdown 11.80%
+  ! buy & hold returned 0.50% against the strategy's -0.63% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   8
+  8 trades were taken
+  ! only 8 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 298 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

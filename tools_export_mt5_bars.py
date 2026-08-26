@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import argparse
 import os
+import time
 from datetime import UTC, datetime
 from decimal import Decimal
 from pathlib import Path
@@ -72,10 +73,19 @@ def main() -> int:
             # returning nothing at all rather than what it has, so ask for less
             # until it answers. Asking once and believing the empty result is
             # how a symbol with seven years of history reads as having none.
-            for want in (100_000, 50_000, 20_000, 10_000, 5_000):
-                rates = mt5.copy_rates_from_pos(venue, granularity, 0, want)
+            # Two passes with a pause between them. A symbol selected a moment
+            # ago has no history in the terminal yet and MT5 answers that with
+            # None — the same answer it gives for a request above its max-bars
+            # setting. One pass exported 1 of 19 pairs and looked like 18 empty
+            # symbols.
+            for attempt in range(2):
+                for want in (100_000, 50_000, 20_000, 10_000, 5_000, 2_000):
+                    rates = mt5.copy_rates_from_pos(venue, granularity, 0, want)
+                    if rates is not None and len(rates) > 0:
+                        break
                 if rates is not None and len(rates) > 0:
                     break
+                time.sleep(2)
             if rates is None or len(rates) == 0:
                 print(f"{canonical:<10} no history from {venue} ({mt5.last_error()})")
                 continue

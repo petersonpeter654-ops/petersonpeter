@@ -1,0 +1,21 @@
+
+  USD_JPY · 600 H1 bars (stored) · donchian
+  ────────────────────────────────────────────────────────────
+  7 trades over 395 days
+return 14.85%, max drawdown 4.13%
+net 14854.15621446511343786081068 USD, costs 0E-30 USD
+win rate 57.1%
+expectancy 1.520R per trade
+  buy & hold  return 43.85%, max drawdown 5.45%, CAGR 39.93%, Calmar 7.33
+  strategy    Calmar 3.31
+  ! buy & hold returned 43.85% against the strategy's 14.85% — this run did not beat owning the instrument
+  cycles run          340
+  signals generated   46
+  7 trades were taken
+  refused by risk control:
+    duplicate_position           39
+  ! only 7 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

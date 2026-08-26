@@ -1,0 +1,1099 @@
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:40.509458Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short signal has stop 1.62 at or below entry 1.62363; a short's stop must sit above its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:40.526221Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short signal has stop 1.62 at or below entry 1.62358; a short's stop must sit above its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:40.541236Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short signal has stop 1.62 at or below entry 1.62381; a short's stop must sit above its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:40.555979Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short signal has stop 1.62 at or below entry 1.62415; a short's stop must sit above its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:40.589091Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short take-profit 1.63 is not beyond entry 1.62756; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:40.631368Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short take-profit 1.63 is not beyond entry 1.6294300000000002; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:40.646619Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short take-profit 1.63 is not beyond entry 1.6295899999999999; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:40.683895Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short signal has stop 1.63 at or below entry 1.63018; a short's stop must sit above its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:40.700558Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short signal has stop 1.63 at or below entry 1.63021; a short's stop must sit above its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:40.717857Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short signal has stop 1.63 at or below entry 1.6315499999999998; a short's stop must sit above its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:40.787518Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.63 is not beyond entry 1.63076; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:40.810080Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.63 is not beyond entry 1.63049; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:40.827015Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.63 is not beyond entry 1.63039; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:40.843040Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long signal has stop 1.63 at or above entry 1.62872; a long's stop must sit below its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:40.885986Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.63 is not beyond entry 1.63063; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:40.902081Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long signal has stop 1.63 at or above entry 1.6294499999999998; a long's stop must sit below its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:40.917826Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long signal has stop 1.63 at or above entry 1.62816; a long's stop must sit below its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:40.933477Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long signal has stop 1.63 at or above entry 1.62802; a long's stop must sit below its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:40.952860Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long signal has stop 1.63 at or above entry 1.6280700000000001; a long's stop must sit below its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:40.974348Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long signal has stop 1.63 at or above entry 1.6277300000000001; a long's stop must sit below its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.048994Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short signal has stop 1.62 at or below entry 1.6226500000000001; a short's stop must sit above its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.066126Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short signal has stop 1.62 at or below entry 1.6227200000000002; a short's stop must sit above its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.083419Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short signal has stop 1.62 at or below entry 1.6229900000000002; a short's stop must sit above its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.184525Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short take-profit 1.61 is not beyond entry 1.60996; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.203940Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short signal has stop 1.61 at or below entry 1.61242; a short's stop must sit above its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.224681Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short signal has stop 1.61 at or below entry 1.61235; a short's stop must sit above its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.275982Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short take-profit 1.61 is not beyond entry 1.60554; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.294624Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short take-profit 1.61 is not beyond entry 1.6061; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.314985Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short take-profit 1.61 is not beyond entry 1.60714; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.336341Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short take-profit 1.61 is not beyond entry 1.6071499999999999; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.364974Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short signal has stop 1.61 at or below entry 1.61063; a short's stop must sit above its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.382221Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short signal has stop 1.61 at or below entry 1.61091; a short's stop must sit above its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.403323Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short signal has stop 1.61 at or below entry 1.61132; a short's stop must sit above its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.421046Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short signal has stop 1.61 at or below entry 1.61348; a short's stop must sit above its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.441018Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short signal has stop 1.61 at or below entry 1.6136599999999999; a short's stop must sit above its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.465470Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short take-profit 1.62 is not beyond entry 1.61527; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.484540Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short take-profit 1.62 is not beyond entry 1.6158299999999999; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.511397Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short take-profit 1.62 is not beyond entry 1.61974; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.540079Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short take-profit 1.62 is not beyond entry 1.6171; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.558393Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD short take-profit 1.62 is not beyond entry 1.6190600000000002; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.662309Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.62 is not beyond entry 1.62443; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.699431Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.62 is not beyond entry 1.62252; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.722268Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.62 is not beyond entry 1.6209099999999999; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.841564Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.62 is not beyond entry 1.62093; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.865561Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.62 is not beyond entry 1.62004; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.901471Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long signal has stop 1.62 at or above entry 1.61866; a long's stop must sit below its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.937980Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.62 is not beyond entry 1.62099; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.961388Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.62 is not beyond entry 1.62074; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:41.982849Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long signal has stop 1.62 at or above entry 1.61993; a long's stop must sit below its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:42.037106Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.63 is not beyond entry 1.63362; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:42.057466Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.63 is not beyond entry 1.63246; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:42.097857Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.63 is not beyond entry 1.634; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:42.122271Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.63 is not beyond entry 1.63391; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:42.178013Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long signal has stop 1.64 at or above entry 1.63982; a long's stop must sit below its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:42.277804Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.65 is not beyond entry 1.65027; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:42.332543Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.64 is not beyond entry 1.64458; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:42.365782Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.64 is not beyond entry 1.64178; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:42.387205Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.64 is not beyond entry 1.64072; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:42.412682Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long signal has stop 1.64 at or above entry 1.6389; a long's stop must sit below its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=EUR_AUD ts=2026-08-26T08:33:42.434510Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long signal has stop 1.64 at or above entry 1.63598; a long's stop must sit below its entry
+[error    ] command_failed                 [apex.cli] command=backtest ts=2026-08-26T08:33:42.503243Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/cli.py", line 1037, in main
+    return asyncio.run(asynchronous[args.command](args))
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 196, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 119, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/cli.py", line 744, in cmd_backtest
+    result = await runner.run(warmup_bars=args.warmup)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/peterson/newpro/src/apex/backtest/runner.py", line 194, in run
+    result = await self.engine.run_cycle(session)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 281, in run_cycle
+    await self.portfolio.refresh()
+  File "/home/peterson/newpro/src/apex/application/portfolio.py", line 121, in refresh
+    self._positions = tuple(await self.broker.positions())
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/peterson/newpro/src/apex/adapters/brokers/simulated/broker.py", line 246, in positions
+    return [position.to_domain() for position in self._positions.values()]
+            ~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/adapters/brokers/simulated/broker.py", line 136, in to_domain
+    return Position(
+        position_id=self.position_id,
+    ...<10 lines>...
+        client_order_id=self.client_order_id,
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/order.py", line 369, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long position at 1.65 cannot have take-profit 1.65 on the losing side
+error: EUR_AUD long position at 1.65 cannot have take-profit 1.65 on the losing side
+
+EXIT_CODE=1

@@ -1,0 +1,22 @@
+
+  CHF_JPY · 6000 H1 bars (stored) · rsi2
+  ────────────────────────────────────────────────────────────
+  162 trades over 300 days
+return -7.06%, max drawdown 7.17%
+net -7055.259 USD, costs 0 USD
+win rate 58.6%
+expectancy -0.196R per trade
+  buy & hold  return 6.69%, max drawdown 5.48%
+  ! buy & hold returned 6.69% against the strategy's -7.06% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   469
+  162 trades were taken
+  refused by risk control:
+    duplicate_position           178
+    poor_reward_risk             128
+    opposing_position            1
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

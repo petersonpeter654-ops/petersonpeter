@@ -1,0 +1,21 @@
+
+  USD_CAD · 6000 H1 bars (stored) · patterns
+  ────────────────────────────────────────────────────────────
+  60 trades over 298 days
+return -4.71%, max drawdown 6.07%
+net -4711.504822223833864426699949 USD, costs 0E-28 USD
+win rate 43.3%
+expectancy -0.199R per trade
+  buy & hold  return 11.12%, max drawdown 4.23%
+  ! buy & hold returned 11.12% against the strategy's -4.71% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   147
+  60 trades were taken
+  refused by risk control:
+    duplicate_position           57
+    opposing_position            30
+  ! the run covers 298 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,20 @@
+
+  USD_CHF · 600 H1 bars (stored) · tsmom
+  ────────────────────────────────────────────────────────────
+  2 trades over 395 days
+return -0.89%, max drawdown 2.58%
+net -890.1987638504154316614619356 USD, costs 0E-27 USD
+win rate 50.0%
+expectancy -0.178R per trade
+  buy & hold  return -5.11%, max drawdown 16.80%, CAGR -4.73%, Calmar -0.28
+  strategy    Calmar -0.32
+  cycles run          340
+  signals generated   52
+  2 trades were taken
+  refused by risk control:
+    duplicate_position           50
+  ! only 2 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

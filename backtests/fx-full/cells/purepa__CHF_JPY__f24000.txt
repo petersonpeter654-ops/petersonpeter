@@ -1,0 +1,20 @@
+
+  CHF_JPY · 6000 H1 bars (stored) · purepa
+  ────────────────────────────────────────────────────────────
+  91 trades over 298 days
+return -4.59%, max drawdown 5.15%
+net -4586.33 USD, costs 0 USD
+win rate 34.4%
+expectancy -0.277R per trade
+  buy & hold  return 19.51%, max drawdown 6.21%
+  ! buy & hold returned 19.51% against the strategy's -4.59% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   106
+  91 trades were taken
+  refused by risk control:
+    duplicate_position           15
+  ! the run covers 298 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

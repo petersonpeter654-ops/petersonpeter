@@ -1,0 +1,21 @@
+
+  AUD_USD · 600 H1 bars (stored) · donchian
+  ────────────────────────────────────────────────────────────
+  4 trades over 395 days
+return 1.50%, max drawdown 5.52%
+net 1499.72373 USD, costs 0 USD
+win rate 50.0%
+expectancy 0.567R per trade
+  buy & hold  return 4.18%, max drawdown 13.95%, CAGR 3.86%, Calmar 0.28
+  strategy    Calmar 0.25
+  ! buy & hold returned 4.18% against the strategy's 1.50% — this run did not beat owning the instrument
+  cycles run          340
+  signals generated   18
+  4 trades were taken
+  refused by risk control:
+    duplicate_position           14
+  ! only 4 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,471 @@
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:31.744872Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_AUD take-profit 1 at 1.79 is not further from entry than the previous one at 1.79; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:31.789424Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_AUD take-profit 1 at 1.82 is not further from entry than the previous one at 1.82; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:31.800573Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_AUD take-profit 1 at 1.83 is not further from entry than the previous one at 1.83; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:31.896478Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_AUD long take-profit 1.81 is not beyond entry 1.81071; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:31.948669Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_AUD long take-profit 1.82 is not beyond entry 1.82013; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:31.959412Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_AUD take-profit 1 at 1.83 is not further from entry than the previous one at 1.83; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:31.986359Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_AUD take-profit 1 at 1.81 is not further from entry than the previous one at 1.81; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:32.069217Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_AUD take-profit 1 at 1.81 is not further from entry than the previous one at 1.81; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:32.105531Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_AUD take-profit 1 at 1.79 is not further from entry than the previous one at 1.79; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:32.116769Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_AUD take-profit 1 at 1.78 is not further from entry than the previous one at 1.78; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:32.192600Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_AUD take-profit 1 at 1.80 is not further from entry than the previous one at 1.80; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:32.203757Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_AUD take-profit 1 at 1.80 is not further from entry than the previous one at 1.80; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:32.221411Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_AUD short take-profit 1.78 is not beyond entry 1.77918; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:32.356254Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_AUD take-profit 1 at 1.76 is not further from entry than the previous one at 1.76; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:32.477854Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_AUD take-profit 1 at 1.75 is not further from entry than the previous one at 1.75; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:32.496144Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_AUD take-profit 1 at 1.74 is not further from entry than the previous one at 1.74; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:32.508299Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_AUD take-profit 1 at 1.74 is not further from entry than the previous one at 1.74; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:32.541918Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: GBP_AUD short signal has stop 1.75 at or below entry 1.75146; a short's stop must sit above its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:32.587975Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: GBP_AUD long signal has stop 1.76 at or above entry 1.75953; a long's stop must sit below its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:32.602478Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_AUD take-profit 1 at 1.77 is not further from entry than the previous one at 1.77; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:32.654129Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_AUD take-profit 1 at 1.77 is not further from entry than the previous one at 1.77; targets must be ordered from nearest to furthest
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:32.886195Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: GBP_AUD long signal has stop 1.76 at or above entry 1.75969; a long's stop must sit below its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=breakout symbol=GBP_AUD ts=2026-08-26T08:16:32.897698Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/breakout.py", line 165, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: GBP_AUD take-profit 1 at 1.77 is not further from entry than the previous one at 1.77; targets must be ordered from nearest to furthest
+[error    ] command_failed                 [apex.cli] command=backtest ts=2026-08-26T08:16:33.010191Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/cli.py", line 1037, in main
+    return asyncio.run(asynchronous[args.command](args))
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 196, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 119, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/cli.py", line 744, in cmd_backtest
+    result = await runner.run(warmup_bars=args.warmup)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/peterson/newpro/src/apex/backtest/runner.py", line 194, in run
+    result = await self.engine.run_cycle(session)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 281, in run_cycle
+    await self.portfolio.refresh()
+  File "/home/peterson/newpro/src/apex/application/portfolio.py", line 121, in refresh
+    self._positions = tuple(await self.broker.positions())
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/peterson/newpro/src/apex/adapters/brokers/simulated/broker.py", line 246, in positions
+    return [position.to_domain() for position in self._positions.values()]
+            ~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/adapters/brokers/simulated/broker.py", line 136, in to_domain
+    return Position(
+        position_id=self.position_id,
+    ...<10 lines>...
+        client_order_id=self.client_order_id,
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/order.py", line 369, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: GBP_AUD short position at 1.78 cannot have take-profit 1.78 on the losing side
+error: GBP_AUD short position at 1.78 cannot have take-profit 1.78 on the losing side
+
+EXIT_CODE=1

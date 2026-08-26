@@ -1,0 +1,59 @@
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=mean_reversion symbol=GBP_CAD ts=2026-08-26T08:17:27.939876Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/mean_reversion.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: GBP_CAD long signal has stop 1.85 at or above entry 1.84964; a long's stop must sit below its entry
+[error    ] command_failed                 [apex.cli] command=backtest ts=2026-08-26T08:17:28.080386Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/cli.py", line 1037, in main
+    return asyncio.run(asynchronous[args.command](args))
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 196, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 119, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/cli.py", line 744, in cmd_backtest
+    result = await runner.run(warmup_bars=args.warmup)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/peterson/newpro/src/apex/backtest/runner.py", line 194, in run
+    result = await self.engine.run_cycle(session)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 281, in run_cycle
+    await self.portfolio.refresh()
+  File "/home/peterson/newpro/src/apex/application/portfolio.py", line 121, in refresh
+    self._positions = tuple(await self.broker.positions())
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/peterson/newpro/src/apex/adapters/brokers/simulated/broker.py", line 246, in positions
+    return [position.to_domain() for position in self._positions.values()]
+            ~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/adapters/brokers/simulated/broker.py", line 136, in to_domain
+    return Position(
+        position_id=self.position_id,
+    ...<10 lines>...
+        client_order_id=self.client_order_id,
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/order.py", line 369, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: GBP_CAD short position at 1.84 cannot have take-profit 1.84 on the losing side
+error: GBP_CAD short position at 1.84 cannot have take-profit 1.84 on the losing side
+
+EXIT_CODE=1

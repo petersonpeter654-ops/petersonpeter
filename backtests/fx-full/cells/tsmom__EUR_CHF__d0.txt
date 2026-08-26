@@ -1,0 +1,17 @@
+
+  EUR_CHF · 600 H1 bars (stored) · tsmom
+  ────────────────────────────────────────────────────────────
+  0 trades over 395 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
+  buy & hold  return -0.89%, max drawdown 6.63%, CAGR -0.82%, Calmar -0.12
+  cycles run          340
+  signals generated   62
+  62 signals were generated and all were refused: missing_rate (62)
+  refused by risk control:
+    missing_rate                 62
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

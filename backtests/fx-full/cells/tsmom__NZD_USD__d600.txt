@@ -1,0 +1,21 @@
+
+  NZD_USD · 600 H1 bars (stored) · tsmom
+  ────────────────────────────────────────────────────────────
+  12 trades over 398 days
+return 1.20%, max drawdown 5.14%
+net 1204.62513 USD, costs 0 USD
+win rate 41.7%
+expectancy 0.040R per trade
+  buy & hold  return 8.95%, max drawdown 11.11%, CAGR 8.18%, Calmar 0.74
+  strategy    Calmar 0.21
+  ! buy & hold returned 8.95% against the strategy's 1.20% — this run did not beat owning the instrument
+  cycles run          340
+  signals generated   124
+  12 trades were taken
+  refused by risk control:
+    duplicate_position           112
+  ! only 12 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

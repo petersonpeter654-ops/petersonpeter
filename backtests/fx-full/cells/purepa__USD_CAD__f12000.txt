@@ -1,0 +1,20 @@
+
+  USD_CAD · 6000 H1 bars (stored) · purepa
+  ────────────────────────────────────────────────────────────
+  77 trades over 300 days
+return 0.14%, max drawdown 1.54%
+net 138.0967756054883285504458065 USD, costs 0E-28 USD
+win rate 34.2%
+expectancy -0.257R per trade
+  buy & hold  return -1.26%, max drawdown 5.07%
+  cycles run          5100
+  signals generated   104
+  77 trades were taken
+  refused by risk control:
+    duplicate_position           26
+    opposing_position            1
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

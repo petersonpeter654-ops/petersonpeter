@@ -1,0 +1,20 @@
+
+  EUR_USD · 6000 H1 bars (stored) · regime+trend
+  ────────────────────────────────────────────────────────────
+  75 trades over 298 days
+return -10.64%, max drawdown 10.64%
+net -10644.32783 USD, costs 0 USD
+win rate 12.0%
+expectancy -0.219R per trade
+  buy & hold  return -15.25%, max drawdown 17.88%
+  cycles run          5100
+  signals generated   1306
+  75 trades were taken
+  refused by risk control:
+    duplicate_position           1203
+    opposing_position            27
+  ! the run covers 298 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,19 @@
+
+  GBP_JPY · 6000 H1 bars (stored) · regime
+  ────────────────────────────────────────────────────────────
+  0 trades over 298 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
+  buy & hold  return 7.77%, max drawdown 9.62%
+  ! buy & hold returned 7.77% against the strategy's 0.00% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   3543
+  3543 signals were generated and all were refused: missing_rate (3543)
+  refused by risk control:
+    missing_rate                 3543
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 298 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

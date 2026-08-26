@@ -1,0 +1,21 @@
+
+  EUR_USD · 6000 H1 bars (stored) · crt2
+  ────────────────────────────────────────────────────────────
+  102 trades over 298 days
+return -2.08%, max drawdown 2.97%
+net -2078.06202 USD, costs 0 USD
+win rate 39.2%
+expectancy -0.147R per trade
+  buy & hold  return 6.58%, max drawdown 7.05%
+  ! buy & hold returned 6.58% against the strategy's -2.08% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   124
+  102 trades were taken
+  refused by risk control:
+    duplicate_position           20
+    opposing_position            2
+  ! the run covers 298 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

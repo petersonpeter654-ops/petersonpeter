@@ -1,0 +1,21 @@
+
+  EUR_USD · 600 H1 bars (stored) · donchian
+  ────────────────────────────────────────────────────────────
+  4 trades over 395 days
+return -3.13%, max drawdown 3.16%
+net -3129.91556 USD, costs 0 USD
+win rate 0.0%
+expectancy -0.726R per trade
+  buy & hold  return 4.42%, max drawdown 8.35%, CAGR 4.08%, Calmar 0.49
+  strategy    Calmar -0.92
+  ! buy & hold returned 4.42% against the strategy's -3.13% — this run did not beat owning the instrument
+  cycles run          340
+  signals generated   7
+  4 trades were taken
+  refused by risk control:
+    duplicate_position           3
+  ! only 4 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

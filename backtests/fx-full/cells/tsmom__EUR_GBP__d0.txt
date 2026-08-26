@@ -1,0 +1,18 @@
+
+  EUR_GBP · 600 H1 bars (stored) · tsmom
+  ────────────────────────────────────────────────────────────
+  0 trades over 395 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
+  buy & hold  return 2.73%, max drawdown 4.18%, CAGR 2.52%, Calmar 0.60
+  ! buy & hold returned 2.73% against the strategy's 0.00% — this run did not beat owning the instrument
+  cycles run          340
+  signals generated   254
+  254 signals were generated and all were refused: missing_rate (254)
+  refused by risk control:
+    missing_rate                 254
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

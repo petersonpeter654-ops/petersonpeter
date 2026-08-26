@@ -1,0 +1,21 @@
+
+  NZD_USD · 6000 H1 bars (stored) · trend
+  ────────────────────────────────────────────────────────────
+  35 trades over 300 days
+return -0.07%, max drawdown 4.15%
+net -71.26583 USD, costs 0 USD
+win rate 48.6%
+expectancy 0.061R per trade
+  buy & hold  return 6.03%, max drawdown 7.92%
+  ! buy & hold returned 6.03% against the strategy's -0.07% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   105
+  35 trades were taken
+  refused by risk control:
+    duplicate_position           69
+    opposing_position            1
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

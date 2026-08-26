@@ -1,0 +1,20 @@
+
+  USD_CHF · 6000 H1 bars (stored) · rsi2
+  ────────────────────────────────────────────────────────────
+  206 trades over 300 days
+return -1.67%, max drawdown 3.75%
+net -1669.145829942863369027721662 USD, costs 0E-27 USD
+win rate 67.0%
+expectancy -0.048R per trade
+  buy & hold  return -5.88%, max drawdown 14.28%
+  cycles run          5100
+  signals generated   525
+  206 trades were taken
+  refused by risk control:
+    duplicate_position           239
+    poor_reward_risk             80
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

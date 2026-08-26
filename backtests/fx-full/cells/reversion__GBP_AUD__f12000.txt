@@ -1,0 +1,83 @@
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=mean_reversion symbol=GBP_AUD ts=2026-08-26T08:17:22.232325Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/mean_reversion.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: GBP_AUD short signal has stop 1.93 at or below entry 1.93109; a short's stop must sit above its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=mean_reversion symbol=GBP_AUD ts=2026-08-26T08:17:23.408621Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/mean_reversion.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: GBP_AUD short signal has stop 1.92 at or below entry 1.92004; a short's stop must sit above its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=mean_reversion symbol=GBP_AUD ts=2026-08-26T08:17:24.015529Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/mean_reversion.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: GBP_AUD long signal has stop 1.91 at or above entry 1.90875; a long's stop must sit below its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=mean_reversion symbol=GBP_AUD ts=2026-08-26T08:17:24.315346Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/mean_reversion.py", line 157, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<11 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: GBP_AUD short signal has stop 1.91 at or below entry 1.91123; a short's stop must sit above its entry
+
+  GBP_AUD · 6000 H1 bars (stored) · reversion
+  ────────────────────────────────────────────────────────────
+  2 trades over 300 days
+return -2.04%, max drawdown 2.04%
+net -2035.36 USD, costs 0 USD
+win rate 0.0%
+expectancy -2.000R per trade
+  buy & hold  return 1.51%, max drawdown 4.07%
+  ! buy & hold returned 1.51% against the strategy's -2.04% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   2
+  2 trades were taken
+  ! only 2 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,20 @@
+
+  EUR_USD · 6000 H1 bars (stored) · breakout
+  ────────────────────────────────────────────────────────────
+  113 trades over 300 days
+return -2.28%, max drawdown 4.58%
+net -2283.34869 USD, costs 0 USD
+win rate 39.8%
+expectancy -0.138R per trade
+  buy & hold  return 4.96%, max drawdown 9.03%
+  ! buy & hold returned 4.96% against the strategy's -2.28% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   147
+  113 trades were taken
+  refused by risk control:
+    duplicate_position           34
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,20 @@
+
+  GBP_USD · 6000 H1 bars (stored) · purepa
+  ────────────────────────────────────────────────────────────
+  90 trades over 300 days
+return -2.85%, max drawdown 3.21%
+net -2848.09763 USD, costs 0 USD
+win rate 35.6%
+expectancy -0.163R per trade
+  buy & hold  return 1.73%, max drawdown 9.84%
+  ! buy & hold returned 1.73% against the strategy's -2.85% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   120
+  90 trades were taken
+  refused by risk control:
+    duplicate_position           30
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

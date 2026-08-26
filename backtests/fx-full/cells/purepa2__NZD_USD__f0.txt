@@ -1,0 +1,21 @@
+
+  NZD_USD · 6000 H1 bars (stored) · purepa2
+  ────────────────────────────────────────────────────────────
+  259 trades over 300 days
+return -4.11%, max drawdown 5.92%
+net -4113.27612 USD, costs 0 USD
+win rate 42.5%
+expectancy -0.059R per trade
+  buy & hold  return 0.59%, max drawdown 7.53%
+  ! buy & hold returned 0.59% against the strategy's -4.11% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   559
+  259 trades were taken
+  refused by risk control:
+    duplicate_position           200
+    opposing_position            100
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

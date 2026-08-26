@@ -1,0 +1,20 @@
+
+  USD_JPY · 600 H1 bars (stored) · tsmom
+  ────────────────────────────────────────────────────────────
+  3 trades over 397 days
+return -0.06%, max drawdown 8.09%
+net -61.815515436976258297588827 USD, costs 0E-30 USD
+win rate 66.7%
+expectancy -0.129R per trade
+  buy & hold  return -4.16%, max drawdown 14.86%, CAGR -3.83%, Calmar -0.26
+  strategy    Calmar -0.01
+  cycles run          340
+  signals generated   288
+  3 trades were taken
+  refused by risk control:
+    duplicate_position           285
+  ! only 3 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

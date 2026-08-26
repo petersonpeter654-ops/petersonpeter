@@ -1,0 +1,21 @@
+
+  USD_CAD · 600 H1 bars (stored) · tsmom
+  ────────────────────────────────────────────────────────────
+  15 trades over 398 days
+return -5.26%, max drawdown 5.92%
+net -5256.095047232357647775857923 USD, costs 0E-28 USD
+win rate 20.0%
+expectancy -0.209R per trade
+  buy & hold  return -0.99%, max drawdown 5.19%, CAGR -0.91%, Calmar -0.17
+  strategy    Calmar -0.82
+  ! buy & hold returned -0.99% against the strategy's -5.26% — this run did not beat owning the instrument
+  cycles run          340
+  signals generated   230
+  15 trades were taken
+  refused by risk control:
+    duplicate_position           215
+  ! only 15 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

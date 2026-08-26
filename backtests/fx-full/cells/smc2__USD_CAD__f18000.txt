@@ -1,0 +1,20 @@
+
+  USD_CAD · 6000 H1 bars (stored) · smc2
+  ────────────────────────────────────────────────────────────
+  56 trades over 298 days
+return -2.09%, max drawdown 3.20%
+net -2085.710843966920923323161451 USD, costs 0E-28 USD
+win rate 25.0%
+expectancy -0.478R per trade
+  buy & hold  return -0.48%, max drawdown 5.52%
+  ! buy & hold returned -0.48% against the strategy's -2.09% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   103
+  56 trades were taken
+  refused by risk control:
+    duplicate_position           47
+  ! the run covers 298 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

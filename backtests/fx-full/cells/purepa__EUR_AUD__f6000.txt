@@ -1,0 +1,76 @@
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=pure_price_action symbol=EUR_AUD ts=2026-08-26T08:22:02.397251Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/pure_price_action.py", line 173, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.64 is not beyond entry 1.6402; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=pure_price_action symbol=EUR_AUD ts=2026-08-26T08:22:05.332288Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/pure_price_action.py", line 173, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD long take-profit 1.82 is not beyond entry 1.82111; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=pure_price_action symbol=EUR_AUD ts=2026-08-26T08:22:05.501595Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/pure_price_action.py", line 173, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<12 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_AUD take-profit 1 at 1.81 is not further from entry than the previous one at 1.81; targets must be ordered from nearest to furthest
+
+  EUR_AUD · 6000 H1 bars (stored) · purepa
+  ────────────────────────────────────────────────────────────
+  2 trades over 300 days
+return -3.26%, max drawdown 3.26%
+net -3261.62 USD, costs 0 USD
+win rate 0.0%
+expectancy -1.667R per trade
+  buy & hold  return 8.97%, max drawdown 6.86%
+  ! buy & hold returned 8.97% against the strategy's -3.26% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   2
+  2 trades were taken
+  ! only 2 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

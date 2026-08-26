@@ -1,0 +1,20 @@
+
+  USD_JPY · 6000 H1 bars (stored) · breakout
+  ────────────────────────────────────────────────────────────
+  91 trades over 300 days
+return -4.27%, max drawdown 6.76%
+net -4267.045272678138632194980452 USD, costs 0E-30 USD
+win rate 38.5%
+expectancy -0.151R per trade
+  buy & hold  return -4.71%, max drawdown 13.64%
+  cycles run          5100
+  signals generated   123
+  91 trades were taken
+  refused by risk control:
+    duplicate_position           31
+    opposing_position            1
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

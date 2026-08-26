@@ -1,0 +1,20 @@
+
+  NZD_USD · 6000 H1 bars (stored) · purepa2
+  ────────────────────────────────────────────────────────────
+  211 trades over 298 days
+return 1.54%, max drawdown 8.11%
+net 1540.58604 USD, costs 0 USD
+win rate 48.3%
+expectancy 0.057R per trade
+  buy & hold  return -21.09%, max drawdown 22.85%
+  cycles run          5100
+  signals generated   504
+  211 trades were taken
+  refused by risk control:
+    duplicate_position           204
+    opposing_position            89
+  ! the run covers 298 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

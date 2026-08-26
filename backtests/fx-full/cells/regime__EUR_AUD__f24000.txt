@@ -1,0 +1,20 @@
+
+  EUR_AUD · 6000 H1 bars (stored) · regime
+  ────────────────────────────────────────────────────────────
+  40 trades over 298 days
+return -8.82%, max drawdown 15.08%
+net -8824.9609900000183297 USD, costs 0 USD
+win rate 10.0%
+expectancy -0.338R per trade
+  buy & hold  return 1.53%, max drawdown 11.88%
+  ! buy & hold returned 1.53% against the strategy's -8.82% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   2434
+  40 trades were taken
+  refused by risk control:
+    duplicate_position           2394
+  ! the run covers 298 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

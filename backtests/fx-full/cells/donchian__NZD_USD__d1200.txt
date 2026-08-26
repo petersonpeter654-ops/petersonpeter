@@ -1,0 +1,20 @@
+
+  NZD_USD · 600 H1 bars (stored) · donchian
+  ────────────────────────────────────────────────────────────
+  2 trades over 396 days
+return -3.44%, max drawdown 3.44%
+net -3439.07076 USD, costs 0 USD
+win rate 0.0%
+expectancy -1.003R per trade
+  buy & hold  return -17.85%, max drawdown 25.27%, CAGR -16.58%, Calmar -0.66
+  strategy    Calmar -0.92
+  cycles run          340
+  signals generated   3
+  2 trades were taken
+  refused by risk control:
+    duplicate_position           1
+  ! only 2 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

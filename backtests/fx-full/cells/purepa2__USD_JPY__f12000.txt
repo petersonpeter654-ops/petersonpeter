@@ -1,0 +1,21 @@
+
+  USD_JPY · 6000 H1 bars (stored) · purepa2
+  ────────────────────────────────────────────────────────────
+  214 trades over 300 days
+return -6.34%, max drawdown 6.94%
+net -6336.589126551560944556104271 USD, costs 0E-30 USD
+win rate 41.6%
+expectancy -0.093R per trade
+  buy & hold  return -4.71%, max drawdown 13.64%
+  ! buy & hold returned -4.71% against the strategy's -6.34% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   457
+  214 trades were taken
+  refused by risk control:
+    duplicate_position           157
+    opposing_position            86
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

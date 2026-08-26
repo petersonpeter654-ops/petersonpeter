@@ -1,0 +1,19 @@
+
+  AUD_USD · 6000 H1 bars (stored) · purepa
+  ────────────────────────────────────────────────────────────
+  90 trades over 298 days
+return -3.85%, max drawdown 4.56%
+net -3854.29738 USD, costs 0 USD
+win rate 35.6%
+expectancy -0.184R per trade
+  buy & hold  return -16.53%, max drawdown 18.95%
+  cycles run          5100
+  signals generated   106
+  90 trades were taken
+  refused by risk control:
+    duplicate_position           16
+  ! the run covers 298 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

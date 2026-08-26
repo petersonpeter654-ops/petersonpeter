@@ -1,0 +1,154 @@
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_reversal symbol=EUR_CAD ts=2026-08-26T08:19:40.766423Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc.py", line 248, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_CAD short take-profit 1.46 is not beyond entry 1.45927; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_reversal symbol=EUR_CAD ts=2026-08-26T08:19:44.992668Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc.py", line 248, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_CAD long signal has stop 1.49 at or above entry 1.48885; a long's stop must sit below its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_reversal symbol=EUR_CAD ts=2026-08-26T08:19:45.016055Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc.py", line 248, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_CAD long signal has stop 1.49 at or above entry 1.48872; a long's stop must sit below its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_reversal symbol=EUR_CAD ts=2026-08-26T08:19:45.039419Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc.py", line 248, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_CAD long signal has stop 1.49 at or above entry 1.48859; a long's stop must sit below its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_reversal symbol=EUR_CAD ts=2026-08-26T08:19:45.068355Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc.py", line 248, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_CAD long signal has stop 1.49 at or above entry 1.48865; a long's stop must sit below its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_reversal symbol=EUR_CAD ts=2026-08-26T08:19:46.745581Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc.py", line 248, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_CAD short take-profit 1.52 is not beyond entry 1.5192999999999999; it would close the position at a loss the moment it filled
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_reversal symbol=EUR_CAD ts=2026-08-26T08:19:47.129889Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc.py", line 248, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 285, in __post_init__
+    raise DomainError(
+    ...<2 lines>...
+    )
+apex.errors.DomainError: EUR_CAD long signal has stop 1.51 at or above entry 1.50773; a long's stop must sit below its entry
+[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_reversal symbol=EUR_CAD ts=2026-08-26T08:19:48.229310Z
+Traceback (most recent call last):
+  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
+    signal = strategy.evaluate(view)
+  File "/home/peterson/newpro/src/apex/domain/strategies/smc.py", line 248, in evaluate
+    return Signal(
+        instrument=view.instrument,
+    ...<14 lines>...
+        ),
+    )
+  File "<string>", line 16, in __init__
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
+    self._validate_take_profits()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
+    raise DomainError(
+    ...<3 lines>...
+    )
+apex.errors.DomainError: EUR_CAD long take-profit 1.51 is not beyond entry 1.51136; it would close the position at a loss the moment it filled
+
+  EUR_CAD · 6000 H1 bars (stored) · smc
+  ────────────────────────────────────────────────────────────
+  0 trades over 300 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
+  buy & hold  return 5.13%, max drawdown 3.75%
+  ! buy & hold returned 5.13% against the strategy's 0.00% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   0
+  no signals were generated; instruments were skipped: error (8)
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

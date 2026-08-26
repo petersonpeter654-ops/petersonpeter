@@ -1,0 +1,20 @@
+
+  CAD_JPY · 6000 H1 bars (stored) · smc2
+  ────────────────────────────────────────────────────────────
+  43 trades over 300 days
+return 0.93%, max drawdown 1.84%
+net 931.22 USD, costs 0 USD
+win rate 36.6%
+expectancy -0.248R per trade
+  buy & hold  return 1.36%, max drawdown 9.12%
+  ! buy & hold returned 1.36% against the strategy's 0.93% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   60
+  43 trades were taken
+  refused by risk control:
+    duplicate_position           17
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
