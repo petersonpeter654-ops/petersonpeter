@@ -1,0 +1,21 @@
+
+  XAG_USD · 6000 H1 bars (stored) · bollinger
+  ────────────────────────────────────────────────────────────
+  154 trades over 315 days
+return -8.54%, max drawdown 11.42%
+net -8542.302 USD, costs 0 USD
+win rate 50.0%
+expectancy -0.046R per trade
+  buy & hold  return 13.61%, max drawdown 18.76%
+  ! buy & hold returned 13.61% against the strategy's -8.54% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   192
+  154 trades were taken
+  refused by risk control:
+    duplicate_position           25
+    opposing_position            13
+  ! the run covers 315 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
