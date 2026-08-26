@@ -1,0 +1,18 @@
+
+  USD_CAD · 6000 H1 bars (stored) · adx_trend
+  ────────────────────────────────────────────────────────────
+  32 trades over 298 days
+return -4.40%, max drawdown 4.45%
+net -4397.053141424705138751836388 USD, costs 0E-28 USD
+win rate 31.2%
+expectancy -0.430R per trade
+  buy & hold  return 11.12%, max drawdown 4.23%
+  ! buy & hold returned 11.12% against the strategy's -4.40% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   32
+  32 trades were taken
+  ! the run covers 298 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

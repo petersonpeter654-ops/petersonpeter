@@ -1,173 +1,19 @@
-[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=GBP_AUD ts=2026-08-26T08:33:50.253662Z
-Traceback (most recent call last):
-  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
-    signal = strategy.evaluate(view)
-  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
-    return Signal(
-        instrument=view.instrument,
-    ...<12 lines>...
-        ),
-    )
-  File "<string>", line 16, in __init__
-  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
-    self._validate_take_profits()
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
-    raise DomainError(
-    ...<3 lines>...
-    )
-apex.errors.DomainError: GBP_AUD short take-profit 2.01 is not beyond entry 2.00854; it would close the position at a loss the moment it filled
-[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=GBP_AUD ts=2026-08-26T08:33:50.305229Z
-Traceback (most recent call last):
-  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
-    signal = strategy.evaluate(view)
-  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
-    return Signal(
-        instrument=view.instrument,
-    ...<12 lines>...
-        ),
-    )
-  File "<string>", line 16, in __init__
-  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
-    self._validate_take_profits()
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
-    raise DomainError(
-    ...<3 lines>...
-    )
-apex.errors.DomainError: GBP_AUD short take-profit 2.01 is not beyond entry 2.00791; it would close the position at a loss the moment it filled
-[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=GBP_AUD ts=2026-08-26T08:33:50.378621Z
-Traceback (most recent call last):
-  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
-    signal = strategy.evaluate(view)
-  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
-    return Signal(
-        instrument=view.instrument,
-    ...<12 lines>...
-        ),
-    )
-  File "<string>", line 16, in __init__
-  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
-    self._validate_take_profits()
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
-    raise DomainError(
-    ...<3 lines>...
-    )
-apex.errors.DomainError: GBP_AUD short take-profit 2.01 is not beyond entry 2.00776; it would close the position at a loss the moment it filled
-[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=GBP_AUD ts=2026-08-26T08:33:50.404855Z
-Traceback (most recent call last):
-  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
-    signal = strategy.evaluate(view)
-  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
-    return Signal(
-        instrument=view.instrument,
-    ...<12 lines>...
-        ),
-    )
-  File "<string>", line 16, in __init__
-  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
-    self._validate_take_profits()
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
-    raise DomainError(
-    ...<3 lines>...
-    )
-apex.errors.DomainError: GBP_AUD short take-profit 2.01 is not beyond entry 2.00852; it would close the position at a loss the moment it filled
-[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=GBP_AUD ts=2026-08-26T08:33:50.431315Z
-Traceback (most recent call last):
-  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
-    signal = strategy.evaluate(view)
-  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
-    return Signal(
-        instrument=view.instrument,
-    ...<12 lines>...
-        ),
-    )
-  File "<string>", line 16, in __init__
-  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
-    raise DomainError(
-    ...<2 lines>...
-    )
-apex.errors.DomainError: GBP_AUD short signal has stop 2.01 at or below entry 2.01017; a short's stop must sit above its entry
-[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=GBP_AUD ts=2026-08-26T08:33:50.487383Z
-Traceback (most recent call last):
-  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
-    signal = strategy.evaluate(view)
-  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
-    return Signal(
-        instrument=view.instrument,
-    ...<12 lines>...
-        ),
-    )
-  File "<string>", line 16, in __init__
-  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
-    self._validate_take_profits()
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
-    raise DomainError(
-    ...<3 lines>...
-    )
-apex.errors.DomainError: GBP_AUD short take-profit 2.01 is not beyond entry 2.00835; it would close the position at a loss the moment it filled
-[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=rsi2_pullback symbol=GBP_AUD ts=2026-08-26T08:33:50.522756Z
-Traceback (most recent call last):
-  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
-    signal = strategy.evaluate(view)
-  File "/home/peterson/newpro/src/apex/domain/strategies/rsi_pullback.py", line 157, in evaluate
-    return Signal(
-        instrument=view.instrument,
-    ...<12 lines>...
-        ),
-    )
-  File "<string>", line 16, in __init__
-  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
-    self._validate_take_profits()
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-  File "/home/peterson/newpro/src/apex/domain/signal.py", line 320, in _validate_take_profits
-    raise DomainError(
-    ...<3 lines>...
-    )
-apex.errors.DomainError: GBP_AUD short take-profit 2.01 is not beyond entry 2.00943; it would close the position at a loss the moment it filled
-[error    ] command_failed                 [apex.cli] command=backtest ts=2026-08-26T08:33:50.593554Z
-Traceback (most recent call last):
-  File "/home/peterson/newpro/src/apex/cli.py", line 1037, in main
-    return asyncio.run(asynchronous[args.command](args))
-           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.13/asyncio/runners.py", line 196, in run
-    return runner.run(main)
-           ~~~~~~~~~~^^^^^^
-  File "/usr/lib/python3.13/asyncio/runners.py", line 119, in run
-    return self._loop.run_until_complete(task)
-           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
-  File "/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
-    return future.result()
-           ~~~~~~~~~~~~~^^
-  File "/home/peterson/newpro/src/apex/cli.py", line 744, in cmd_backtest
-    result = await runner.run(warmup_bars=args.warmup)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/peterson/newpro/src/apex/backtest/runner.py", line 194, in run
-    result = await self.engine.run_cycle(session)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/peterson/newpro/src/apex/application/engine.py", line 281, in run_cycle
-    await self.portfolio.refresh()
-  File "/home/peterson/newpro/src/apex/application/portfolio.py", line 121, in refresh
-    self._positions = tuple(await self.broker.positions())
-                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/peterson/newpro/src/apex/adapters/brokers/simulated/broker.py", line 246, in positions
-    return [position.to_domain() for position in self._positions.values()]
-            ~~~~~~~~~~~~~~~~~~^^
-  File "/home/peterson/newpro/src/apex/adapters/brokers/simulated/broker.py", line 136, in to_domain
-    return Position(
-        position_id=self.position_id,
-    ...<10 lines>...
-        client_order_id=self.client_order_id,
-    )
-  File "<string>", line 16, in __init__
-  File "/home/peterson/newpro/src/apex/domain/order.py", line 369, in __post_init__
-    raise DomainError(
-    ...<2 lines>...
-    )
-apex.errors.DomainError: GBP_AUD short position at 2.01 cannot have take-profit 2.01 on the losing side
-error: GBP_AUD short position at 2.01 cannot have take-profit 2.01 on the losing side
 
-EXIT_CODE=1
+  GBP_AUD · 6000 H1 bars (stored) · rsi2
+  ────────────────────────────────────────────────────────────
+  0 trades over 300 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
+  buy & hold  return -7.51%, max drawdown 10.82%
+  cycles run          5100
+  signals generated   461
+  461 signals were generated and all were refused: missing_rate (330), poor_reward_risk (131)
+  refused by risk control:
+    missing_rate                 330
+    poor_reward_risk             131
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

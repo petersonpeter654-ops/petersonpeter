@@ -1,20 +1,17 @@
 
   EUR_CAD · 600 H1 bars (stored) · donchian
   ────────────────────────────────────────────────────────────
-  5 trades over 398 days
-return -6.91%, max drawdown 8.29%
-net -6905.5669199999932298 USD, costs 0 USD
-win rate 0.0%
-expectancy -1.258R per trade
+  0 trades over 398 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
   buy & hold  return 10.61%, max drawdown 6.00%, CAGR 9.69%, Calmar 1.62
-  strategy    Calmar -0.77
-  ! buy & hold returned 10.61% against the strategy's -6.91% — this run did not beat owning the instrument
+  ! buy & hold returned 10.61% against the strategy's 0.00% — this run did not beat owning the instrument
   cycles run          340
   signals generated   11
-  5 trades were taken
+  11 signals were generated and all were refused: missing_rate (11)
   refused by risk control:
-    duplicate_position           6
-  ! only 5 trades; below 30 the ratios below have confidence intervals wider than their values
+    missing_rate                 11
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
   ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
 
 

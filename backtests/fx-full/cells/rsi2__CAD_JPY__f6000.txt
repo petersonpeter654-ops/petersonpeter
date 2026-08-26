@@ -1,20 +1,18 @@
 
   CAD_JPY · 6000 H1 bars (stored) · rsi2
   ────────────────────────────────────────────────────────────
-  137 trades over 300 days
-return -2.79%, max drawdown 4.44%
-net -2785.85 USD, costs 0 USD
-win rate 64.2%
-expectancy -0.099R per trade
+  0 trades over 300 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
   buy & hold  return 1.36%, max drawdown 9.12%
-  ! buy & hold returned 1.36% against the strategy's -2.79% — this run did not beat owning the instrument
+  ! buy & hold returned 1.36% against the strategy's 0.00% — this run did not beat owning the instrument
   cycles run          5100
   signals generated   454
-  137 trades were taken
+  454 signals were generated and all were refused: missing_rate (340), poor_reward_risk (114)
   refused by risk control:
-    poor_reward_risk             169
-    duplicate_position           146
-    opposing_position            2
+    missing_rate                 340
+    poor_reward_risk             114
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
   ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
   ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
 

@@ -1,18 +1,17 @@
 
   GBP_CAD · 6000 H1 bars (stored) · regime
   ────────────────────────────────────────────────────────────
-  50 trades over 300 days
-return -13.23%, max drawdown 13.50%
-net -13234.7680199999790939 USD, costs 0 USD
-win rate 6.0%
-expectancy -0.486R per trade
+  0 trades over 300 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
   buy & hold  return 1.25%, max drawdown 4.68%
-  ! buy & hold returned 1.25% against the strategy's -13.23% — this run did not beat owning the instrument
+  ! buy & hold returned 1.25% against the strategy's 0.00% — this run did not beat owning the instrument
   cycles run          5100
   signals generated   2876
-  50 trades were taken
+  2876 signals were generated and all were refused: missing_rate (2876)
   refused by risk control:
-    duplicate_position           2826
+    missing_rate                 2876
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
   ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
   ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
 

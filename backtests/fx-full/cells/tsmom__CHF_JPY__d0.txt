@@ -1,20 +1,17 @@
 
   CHF_JPY · 600 H1 bars (stored) · tsmom
   ────────────────────────────────────────────────────────────
-  2 trades over 395 days
-return 5.70%, max drawdown 4.79%
-net 5703.542 USD, costs 0 USD
-win rate 50.0%
-expectancy 1.069R per trade
+  0 trades over 395 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
   buy & hold  return 15.46%, max drawdown 6.13%, CAGR 14.21%, Calmar 2.32
-  strategy    Calmar 1.10
-  ! buy & hold returned 15.46% against the strategy's 5.70% — this run did not beat owning the instrument
+  ! buy & hold returned 15.46% against the strategy's 0.00% — this run did not beat owning the instrument
   cycles run          340
   signals generated   340
-  2 trades were taken
+  340 signals were generated and all were refused: missing_rate (340)
   refused by risk control:
-    duplicate_position           338
-  ! only 2 trades; below 30 the ratios below have confidence intervals wider than their values
+    missing_rate                 340
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
   ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
 
 

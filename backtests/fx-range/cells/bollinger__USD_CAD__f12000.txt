@@ -1,0 +1,21 @@
+
+  USD_CAD · 6000 H1 bars (stored) · bollinger
+  ────────────────────────────────────────────────────────────
+  165 trades over 300 days
+return -1.56%, max drawdown 3.27%
+net -1562.237142242541871440273841 USD, costs 0E-28 USD
+win rate 51.5%
+expectancy -0.058R per trade
+  buy & hold  return -1.26%, max drawdown 5.07%
+  ! buy & hold returned -1.26% against the strategy's -1.56% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   194
+  165 trades were taken
+  refused by risk control:
+    duplicate_position           17
+    opposing_position            12
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

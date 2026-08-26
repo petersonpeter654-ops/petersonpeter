@@ -1,19 +1,17 @@
 
   GBP_AUD · 6000 H1 bars (stored) · patterns
   ────────────────────────────────────────────────────────────
-  2 trades over 300 days
-return -3.75%, max drawdown 4.52%
-net -3750.00 USD, costs 0 USD
-win rate 0.0%
-expectancy -1.333R per trade
+  0 trades over 300 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
   buy & hold  return 5.62%, max drawdown 5.28%
-  ! buy & hold returned 5.62% against the strategy's -3.75% — this run did not beat owning the instrument
+  ! buy & hold returned 5.62% against the strategy's 0.00% — this run did not beat owning the instrument
   cycles run          5100
-  signals generated   3
-  2 trades were taken
+  signals generated   135
+  135 signals were generated and all were refused: missing_rate (135)
   refused by risk control:
-    duplicate_position           1
-  ! only 2 trades; below 30 the ratios below have confidence intervals wider than their values
+    missing_rate                 135
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
   ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
   ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
 

@@ -1,19 +1,16 @@
 
   GBP_CAD · 600 H1 bars (stored) · donchian
   ────────────────────────────────────────────────────────────
-  2 trades over 396 days
-return -2.42%, max drawdown 2.95%
-net -2420.63912 USD, costs 0 USD
-win rate 0.0%
-expectancy -0.951R per trade
+  0 trades over 396 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
   buy & hold  return -11.00%, max drawdown 17.56%, CAGR -10.19%, Calmar -0.58
-  strategy    Calmar -0.76
   cycles run          340
   signals generated   5
-  2 trades were taken
+  5 signals were generated and all were refused: missing_rate (5)
   refused by risk control:
-    duplicate_position           3
-  ! only 2 trades; below 30 the ratios below have confidence intervals wider than their values
+    missing_rate                 5
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
   ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
 
 

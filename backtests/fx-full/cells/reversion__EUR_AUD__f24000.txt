@@ -1,17 +1,17 @@
 
   EUR_AUD · 6000 H1 bars (stored) · reversion
   ────────────────────────────────────────────────────────────
-  2 trades over 298 days
-return -1.38%, max drawdown 1.76%
-net -1384.58 USD, costs 0 USD
-win rate 0.0%
-expectancy -1.000R per trade
+  0 trades over 298 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
   buy & hold  return 1.53%, max drawdown 11.88%
-  ! buy & hold returned 1.53% against the strategy's -1.38% — this run did not beat owning the instrument
+  ! buy & hold returned 1.53% against the strategy's 0.00% — this run did not beat owning the instrument
   cycles run          5100
   signals generated   2
-  2 trades were taken
-  ! only 2 trades; below 30 the ratios below have confidence intervals wider than their values
+  2 signals were generated and all were refused: missing_rate (2)
+  refused by risk control:
+    missing_rate                 2
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
   ! the run covers 298 days, so there is no annualised return — extrapolating a short window multiplies its noise
   ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
 

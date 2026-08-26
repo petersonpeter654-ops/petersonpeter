@@ -1,20 +1,17 @@
 
   EUR_AUD · 600 H1 bars (stored) · tsmom
   ────────────────────────────────────────────────────────────
-  8 trades over 398 days
-return -5.61%, max drawdown 5.61%
-net -5609.5168700000000134 USD, costs 0 USD
-win rate 25.0%
-expectancy -0.274R per trade
+  0 trades over 398 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
   buy & hold  return 4.60%, max drawdown 5.60%, CAGR 4.21%, Calmar 0.75
-  strategy    Calmar -0.92
-  ! buy & hold returned 4.60% against the strategy's -5.61% — this run did not beat owning the instrument
+  ! buy & hold returned 4.60% against the strategy's 0.00% — this run did not beat owning the instrument
   cycles run          340
   signals generated   214
-  8 trades were taken
+  214 signals were generated and all were refused: missing_rate (214)
   refused by risk control:
-    duplicate_position           206
-  ! only 8 trades; below 30 the ratios below have confidence intervals wider than their values
+    missing_rate                 214
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
   ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
 
 

@@ -1,18 +1,17 @@
 
   EUR_AUD · 600 H1 bars (stored) · donchian
   ────────────────────────────────────────────────────────────
-  2 trades over 395 days
-return -3.98%, max drawdown 3.98%
-net -3977.76 USD, costs 0 USD
-win rate 0.0%
-expectancy -1.417R per trade
+  0 trades over 395 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
   buy & hold  return 0.23%, max drawdown 12.41%, CAGR 0.21%, Calmar 0.02
-  strategy    Calmar -0.93
-  ! buy & hold returned 0.23% against the strategy's -3.98% — this run did not beat owning the instrument
+  ! buy & hold returned 0.23% against the strategy's 0.00% — this run did not beat owning the instrument
   cycles run          340
   signals generated   2
-  2 trades were taken
-  ! only 2 trades; below 30 the ratios below have confidence intervals wider than their values
+  2 signals were generated and all were refused: missing_rate (2)
+  refused by risk control:
+    missing_rate                 2
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
   ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
 
 

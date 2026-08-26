@@ -1,20 +1,17 @@
 
   AUD_NZD · 600 H1 bars (stored) · tsmom
   ────────────────────────────────────────────────────────────
-  4 trades over 395 days
-return 0.57%, max drawdown 3.25%
-net 567.59218 USD, costs 0 USD
-win rate 50.0%
-expectancy 0.009R per trade
+  0 trades over 395 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
   buy & hold  return 4.97%, max drawdown 5.75%, CAGR 4.58%, Calmar 0.80
-  strategy    Calmar 0.16
-  ! buy & hold returned 4.97% against the strategy's 0.57% — this run did not beat owning the instrument
+  ! buy & hold returned 4.97% against the strategy's 0.00% — this run did not beat owning the instrument
   cycles run          340
   signals generated   192
-  4 trades were taken
+  192 signals were generated and all were refused: missing_rate (192)
   refused by risk control:
-    duplicate_position           188
-  ! only 4 trades; below 30 the ratios below have confidence intervals wider than their values
+    missing_rate                 192
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
   ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
 
 

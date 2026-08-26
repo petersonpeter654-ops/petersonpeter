@@ -1,19 +1,16 @@
 
   CAD_JPY · 600 H1 bars (stored) · tsmom
   ────────────────────────────────────────────────────────────
-  2 trades over 398 days
-return -0.62%, max drawdown 8.60%
-net -619.00 USD, costs 0 USD
-win rate 50.0%
-expectancy -0.226R per trade
+  0 trades over 398 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
   buy & hold  return -1.24%, max drawdown 12.96%, CAGR -1.13%, Calmar -0.09
-  strategy    Calmar -0.07
   cycles run          340
   signals generated   285
-  2 trades were taken
+  285 signals were generated and all were refused: missing_rate (285)
   refused by risk control:
-    duplicate_position           283
-  ! only 2 trades; below 30 the ratios below have confidence intervals wider than their values
+    missing_rate                 285
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
   ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
 
 

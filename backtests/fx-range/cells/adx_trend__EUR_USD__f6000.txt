@@ -1,0 +1,19 @@
+
+  EUR_USD · 6000 H1 bars (stored) · adx_trend
+  ────────────────────────────────────────────────────────────
+  19 trades over 300 days
+return -2.05%, max drawdown 3.09%
+net -2052.84281 USD, costs 0 USD
+win rate 36.8%
+expectancy -0.198R per trade
+  buy & hold  return 4.96%, max drawdown 9.03%
+  ! buy & hold returned 4.96% against the strategy's -2.05% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   19
+  19 trades were taken
+  ! only 19 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

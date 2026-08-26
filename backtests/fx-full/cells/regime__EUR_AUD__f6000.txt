@@ -1,18 +1,17 @@
 
   EUR_AUD · 6000 H1 bars (stored) · regime
   ────────────────────────────────────────────────────────────
-  67 trades over 300 days
-return -11.33%, max drawdown 17.22%
-net -11333.8766499999884715 USD, costs 0 USD
-win rate 6.0%
-expectancy -0.207R per trade
+  0 trades over 300 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
   buy & hold  return 8.97%, max drawdown 6.86%
-  ! buy & hold returned 8.97% against the strategy's -11.33% — this run did not beat owning the instrument
+  ! buy & hold returned 8.97% against the strategy's 0.00% — this run did not beat owning the instrument
   cycles run          5100
   signals generated   3378
-  67 trades were taken
+  3378 signals were generated and all were refused: missing_rate (3378)
   refused by risk control:
-    duplicate_position           3311
+    missing_rate                 3378
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
   ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
   ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
 

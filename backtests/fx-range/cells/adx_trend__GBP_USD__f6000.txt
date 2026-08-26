@@ -1,0 +1,18 @@
+
+  GBP_USD · 6000 H1 bars (stored) · adx_trend
+  ────────────────────────────────────────────────────────────
+  20 trades over 300 days
+return 1.88%, max drawdown 1.30%
+net 1876.19937 USD, costs 0 USD
+win rate 55.0%
+expectancy 0.190R per trade
+  buy & hold  return 1.73%, max drawdown 9.84%
+  cycles run          5100
+  signals generated   20
+  20 trades were taken
+  ! only 20 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,21 @@
+
+  USD_JPY · 6000 H1 bars (stored) · bollinger
+  ────────────────────────────────────────────────────────────
+  140 trades over 300 days
+return 2.59%, max drawdown 3.52%
+net 2590.994898543491052932675714 USD, costs 0E-30 USD
+win rate 53.6%
+expectancy 0.014R per trade
+  buy & hold  return 3.45%, max drawdown 11.75%
+  ! buy & hold returned 3.45% against the strategy's 2.59% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   165
+  140 trades were taken
+  refused by risk control:
+    opposing_position            13
+    duplicate_position           12
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

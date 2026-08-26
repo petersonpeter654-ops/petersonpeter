@@ -1,0 +1,21 @@
+
+  EUR_USD · 6000 H1 bars (stored) · macd
+  ────────────────────────────────────────────────────────────
+  216 trades over 300 days
+return -17.58%, max drawdown 19.23%
+net -17576.63646 USD, costs 0 USD
+win rate 38.0%
+expectancy -0.388R per trade
+  buy & hold  return 6.47%, max drawdown 4.67%
+  ! buy & hold returned 6.47% against the strategy's -17.58% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   397
+  216 trades were taken
+  refused by risk control:
+    opposing_position            129
+    duplicate_position           52
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

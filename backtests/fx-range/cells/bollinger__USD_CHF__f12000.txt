@@ -1,0 +1,20 @@
+
+  USD_CHF · 6000 H1 bars (stored) · bollinger
+  ────────────────────────────────────────────────────────────
+  155 trades over 300 days
+return -6.35%, max drawdown 8.00%
+net -6349.609797584627998035867397 USD, costs 0E-27 USD
+win rate 46.5%
+expectancy -0.137R per trade
+  buy & hold  return -8.18%, max drawdown 9.50%
+  cycles run          5100
+  signals generated   194
+  155 trades were taken
+  refused by risk control:
+    opposing_position            21
+    duplicate_position           18
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

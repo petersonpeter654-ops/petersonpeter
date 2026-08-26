@@ -587,6 +587,11 @@ async def cmd_backtest(args: argparse.Namespace) -> int:
     from apex.domain.strategies.liquidity import LiquiditySweep
     from apex.domain.strategies.pure_price_action import PurePriceAction
     from apex.domain.strategies.pure_price_action_v2 import PurePriceActionV2
+    from apex.domain.strategies.range_rules import (
+        AdxTrend,
+        BollingerReversion,
+        MacdCross,
+    )
     from apex.domain.strategies.regime_trend import RegimeTrend
     from apex.domain.strategies.rsi_pullback import Rsi2Pullback
     from apex.domain.strategies.smc import SmartMoneyReversal
@@ -681,6 +686,11 @@ async def cmd_backtest(args: argparse.Namespace) -> int:
         # From the literature rather than this book: twelve-month time-series
         # momentum (Moskowitz, Ooi & Pedersen 2012) and the classic Donchian
         # channel. Both trade daily bars.
+        # Shaped for a market that ranges rather than drifts: two
+        # counter-trend, all three taking both sides.
+        "bollinger": [BollingerReversion()],
+        "macd": [MacdCross()],
+        "adx_trend": [AdxTrend()],
         "tsmom": [TimeSeriesMomentum()],
         "donchian": [DonchianBreakout()],
         # Priority order, and the order matters. The engine evaluates strategies
@@ -955,6 +965,9 @@ def build_parser() -> argparse.ArgumentParser:
             "patterns2",
             "tsmom",
             "donchian",
+            "bollinger",
+            "macd",
+            "adx_trend",
         ],
     )
     backtest.add_argument(

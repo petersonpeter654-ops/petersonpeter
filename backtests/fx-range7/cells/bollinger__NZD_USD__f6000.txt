@@ -1,0 +1,21 @@
+
+  NZD_USD · 6000 H1 bars (stored) · bollinger
+  ────────────────────────────────────────────────────────────
+  158 trades over 300 days
+return -16.12%, max drawdown 16.15%
+net -16117.50856 USD, costs 0 USD
+win rate 46.2%
+expectancy -0.261R per trade
+  buy & hold  return -5.49%, max drawdown 13.55%
+  ! buy & hold returned -5.49% against the strategy's -16.12% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   179
+  158 trades were taken
+  refused by risk control:
+    duplicate_position           16
+    opposing_position            4
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

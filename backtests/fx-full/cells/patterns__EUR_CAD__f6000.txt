@@ -1,17 +1,17 @@
 
   EUR_CAD · 6000 H1 bars (stored) · patterns
   ────────────────────────────────────────────────────────────
-  1 trades over 300 days
-return -1.91%, max drawdown 1.91%
-net -1912.59 USD, costs 0 USD
-win rate 0.0%
-expectancy -1.500R per trade
+  0 trades over 300 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
   buy & hold  return 7.11%, max drawdown 4.11%
-  ! buy & hold returned 7.11% against the strategy's -1.91% — this run did not beat owning the instrument
+  ! buy & hold returned 7.11% against the strategy's 0.00% — this run did not beat owning the instrument
   cycles run          5100
-  signals generated   1
-  1 trades were taken
-  ! only 1 trades; below 30 the ratios below have confidence intervals wider than their values
+  signals generated   155
+  155 signals were generated and all were refused: missing_rate (155)
+  refused by risk control:
+    missing_rate                 155
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
   ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
   ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
 

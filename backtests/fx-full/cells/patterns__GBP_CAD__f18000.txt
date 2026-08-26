@@ -7,8 +7,10 @@ net 0 USD, costs 0 USD
   buy & hold  return 6.71%, max drawdown 5.57%
   ! buy & hold returned 6.71% against the strategy's 0.00% — this run did not beat owning the instrument
   cycles run          5100
-  signals generated   0
-  no signals were generated across 5100 cycles — the strategies found no setups
+  signals generated   144
+  144 signals were generated and all were refused: missing_rate (144)
+  refused by risk control:
+    missing_rate                 144
   ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
   ! the run covers 298 days, so there is no annualised return — extrapolating a short window multiplies its noise
   ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure

@@ -1,20 +1,17 @@
 
   GBP_AUD · 600 H1 bars (stored) · donchian
   ────────────────────────────────────────────────────────────
-  2 trades over 398 days
-return -2.24%, max drawdown 2.88%
-net -2238.70772 USD, costs 0 USD
-win rate 0.0%
-expectancy -0.979R per trade
+  0 trades over 398 days
+return 0.00%, max drawdown 0.00%
+net 0 USD, costs 0 USD
   buy & hold  return 8.78%, max drawdown 6.49%, CAGR 8.03%, Calmar 1.24
-  strategy    Calmar -0.71
-  ! buy & hold returned 8.78% against the strategy's -2.24% — this run did not beat owning the instrument
+  ! buy & hold returned 8.78% against the strategy's 0.00% — this run did not beat owning the instrument
   cycles run          340
   signals generated   6
-  2 trades were taken
+  6 signals were generated and all were refused: missing_rate (6)
   refused by risk control:
-    duplicate_position           4
-  ! only 2 trades; below 30 the ratios below have confidence intervals wider than their values
+    missing_rate                 6
+  ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
   ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
 
 

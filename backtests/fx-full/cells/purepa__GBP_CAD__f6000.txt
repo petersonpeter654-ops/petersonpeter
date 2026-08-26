@@ -1,22 +1,3 @@
-[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=pure_price_action symbol=GBP_CAD ts=2026-08-26T08:22:32.466388Z
-Traceback (most recent call last):
-  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
-    signal = strategy.evaluate(view)
-  File "/home/peterson/newpro/src/apex/domain/strategies/pure_price_action.py", line 173, in evaluate
-    return Signal(
-        instrument=view.instrument,
-    ...<12 lines>...
-        ),
-    )
-  File "<string>", line 16, in __init__
-  File "/home/peterson/newpro/src/apex/domain/signal.py", line 295, in __post_init__
-    self._validate_take_profits()
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-  File "/home/peterson/newpro/src/apex/domain/signal.py", line 326, in _validate_take_profits
-    raise DomainError(
-    ...<3 lines>...
-    )
-apex.errors.DomainError: GBP_CAD take-profit 1 at 1.85 is not further from entry than the previous one at 1.85; targets must be ordered from nearest to furthest
 
   GBP_CAD · 6000 H1 bars (stored) · purepa
   ────────────────────────────────────────────────────────────
@@ -26,8 +7,10 @@ net 0 USD, costs 0 USD
   buy & hold  return 3.82%, max drawdown 4.10%
   ! buy & hold returned 3.82% against the strategy's 0.00% — this run did not beat owning the instrument
   cycles run          5100
-  signals generated   0
-  no signals were generated; instruments were skipped: error (1)
+  signals generated   123
+  123 signals were generated and all were refused: missing_rate (123)
+  refused by risk control:
+    missing_rate                 123
   ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
   ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
   ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure

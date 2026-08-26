@@ -1,0 +1,21 @@
+
+  AUD_USD · 6000 H1 bars (stored) · bollinger
+  ────────────────────────────────────────────────────────────
+  152 trades over 300 days
+return -5.77%, max drawdown 9.45%
+net -5771.03339 USD, costs 0 USD
+win rate 46.1%
+expectancy -0.132R per trade
+  buy & hold  return -3.69%, max drawdown 14.27%
+  ! buy & hold returned -3.69% against the strategy's -5.77% — this run did not beat owning the instrument
+  cycles run          5100
+  signals generated   177
+  152 trades were taken
+  refused by risk control:
+    duplicate_position           16
+    opposing_position            9
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

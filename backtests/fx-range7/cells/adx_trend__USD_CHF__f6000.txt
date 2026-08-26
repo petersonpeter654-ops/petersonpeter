@@ -1,0 +1,20 @@
+
+  USD_CHF · 6000 H1 bars (stored) · adx_trend
+  ────────────────────────────────────────────────────────────
+  19 trades over 300 days
+return -2.36%, max drawdown 3.40%
+net -2360.222654918187907366907379 USD, costs 0E-27 USD
+win rate 42.1%
+expectancy -0.246R per trade
+  buy & hold  return -5.88%, max drawdown 14.28%
+  cycles run          5100
+  signals generated   20
+  19 trades were taken
+  refused by risk control:
+    opposing_position            1
+  ! only 19 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 300 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,67 +1,3 @@
-[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_reversal symbol=EUR_CAD ts=2026-08-26T08:19:41.664532Z
-Traceback (most recent call last):
-  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
-    signal = strategy.evaluate(view)
-  File "/home/peterson/newpro/src/apex/domain/strategies/smc.py", line 248, in evaluate
-    return Signal(
-        instrument=view.instrument,
-    ...<14 lines>...
-        ),
-    )
-  File "<string>", line 16, in __init__
-  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
-    raise DomainError(
-    ...<2 lines>...
-    )
-apex.errors.DomainError: EUR_CAD short signal has stop 1.45 at or below entry 1.45208; a short's stop must sit above its entry
-[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_reversal symbol=EUR_CAD ts=2026-08-26T08:19:41.695600Z
-Traceback (most recent call last):
-  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
-    signal = strategy.evaluate(view)
-  File "/home/peterson/newpro/src/apex/domain/strategies/smc.py", line 248, in evaluate
-    return Signal(
-        instrument=view.instrument,
-    ...<14 lines>...
-        ),
-    )
-  File "<string>", line 16, in __init__
-  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
-    raise DomainError(
-    ...<2 lines>...
-    )
-apex.errors.DomainError: EUR_CAD short signal has stop 1.45 at or below entry 1.45209; a short's stop must sit above its entry
-[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_reversal symbol=EUR_CAD ts=2026-08-26T08:19:41.725124Z
-Traceback (most recent call last):
-  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
-    signal = strategy.evaluate(view)
-  File "/home/peterson/newpro/src/apex/domain/strategies/smc.py", line 248, in evaluate
-    return Signal(
-        instrument=view.instrument,
-    ...<14 lines>...
-        ),
-    )
-  File "<string>", line 16, in __init__
-  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
-    raise DomainError(
-    ...<2 lines>...
-    )
-apex.errors.DomainError: EUR_CAD short signal has stop 1.45 at or below entry 1.45214; a short's stop must sit above its entry
-[error    ] strategy_failed                [apex.application.engine] engine=backtest strategy=smc_reversal symbol=EUR_CAD ts=2026-08-26T08:19:41.754804Z
-Traceback (most recent call last):
-  File "/home/peterson/newpro/src/apex/application/engine.py", line 518, in _collect_signals
-    signal = strategy.evaluate(view)
-  File "/home/peterson/newpro/src/apex/domain/strategies/smc.py", line 248, in evaluate
-    return Signal(
-        instrument=view.instrument,
-    ...<14 lines>...
-        ),
-    )
-  File "<string>", line 16, in __init__
-  File "/home/peterson/newpro/src/apex/domain/signal.py", line 290, in __post_init__
-    raise DomainError(
-    ...<2 lines>...
-    )
-apex.errors.DomainError: EUR_CAD short signal has stop 1.45 at or below entry 1.45212; a short's stop must sit above its entry
 
   EUR_CAD · 6000 H1 bars (stored) · smc
   ────────────────────────────────────────────────────────────
@@ -71,8 +7,10 @@ net 0 USD, costs 0 USD
   buy & hold  return 6.07%, max drawdown 6.22%
   ! buy & hold returned 6.07% against the strategy's 0.00% — this run did not beat owning the instrument
   cycles run          5100
-  signals generated   0
-  no signals were generated; instruments were skipped: error (4)
+  signals generated   6
+  6 signals were generated and all were refused: missing_rate (6)
+  refused by risk control:
+    missing_rate                 6
   ! only 0 trades; below 30 the ratios below have confidence intervals wider than their values
   ! the run covers 298 days, so there is no annualised return — extrapolating a short window multiplies its noise
   ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
