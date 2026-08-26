@@ -699,3 +699,59 @@ class TestAccounting:
     def test_a_non_positive_rate_is_refused(self) -> None:
         with pytest.raises(DomainError, match="must be positive"):
             FixedRates({("EUR", "USD"): Decimal(0)})
+
+
+class TestATargetBehindTheFill:
+    """A target is computed against the price the strategy saw, not the fill.
+
+    Spread and slippage move the fill, and on a pair quoted around 1.15 a close
+    target is a rounding step away from ending up behind it. The position then
+    refused to exist — `DomainError: short position at 1.15 cannot have
+    take-profit 1.15 on the losing side` — which ended 260 backtest cells
+    outright rather than skipping one trade.
+
+    The target is dropped rather than the trade refused, because by this point
+    the fill has happened: at a venue there would be a live position either way,
+    and a target on the losing side of it is worse than none.
+    """
+
+    def _broker(self, spread: Spread) -> SimulatedBroker:
+        return SimulatedBroker(
+            REGISTRY,
+            SimulatedClock(START),
+            starting_balance=Money(Decimal(10_000), "USD"),
+            slippage=NO_SLIP,
+            spreads={"EUR_USD": spread},
+        )
+
+    async def _open(self, broker: SimulatedBroker, target: str) -> None:
+        await broker.submit(
+            OrderRequest(
+                instrument=EURUSD,
+                side=OrderSide.BUY,
+                quantity=Decimal(10_000),
+                order_type=OrderType.MARKET,
+                stop_loss=Decimal("1.09000"),
+                take_profit=Decimal(target),
+            )
+        )
+        broker.on_bar(EURUSD, bar("1.10000", "1.10100", "1.09900", "1.10000"))
+
+    async def test_a_fill_through_the_target_opens_without_one(self) -> None:
+        # A wide spread pushes the buy fill above a target only two pips away.
+        broker = self._broker(Spread(basis_points=Decimal(50)))
+
+        await self._open(broker, "1.10020")
+
+        held = await broker.positions()
+        assert len(held) == 1
+        assert held[0].take_profit is None
+        assert held[0].stop_loss == Decimal("1.09000")
+
+    async def test_a_target_beyond_the_fill_is_kept(self) -> None:
+        broker = self._broker(Spread(basis_points=Decimal(1)))
+
+        await self._open(broker, "1.15000")
+
+        held = await broker.positions()
+        assert held[0].take_profit == Decimal("1.15000")

@@ -53,12 +53,15 @@ from apex.domain.types import (
     OrderType,
 )
 from apex.errors import BrokerConstraintError, DomainError, OrderRejectedError
+from apex.infra.logging import get_logger
 from apex.ports.broker import QuantityGrid
 from apex.ports.clock import Clock
 from apex.ports.rates import RateSource, convert
 
 __all__ = ["SimulatedBroker"]
 
+
+log = get_logger(__name__)
 
 class _OpenPosition:
     """Mutable bookkeeping for a position the simulator is carrying.
@@ -509,6 +512,29 @@ class SimulatedBroker:
             return
 
         direction = Direction.LONG if order.side is OrderSide.BUY else Direction.SHORT
+
+        # A target is computed against the price the STRATEGY saw. The fill
+        # happens at a different one — spread, then slippage — and on a pair
+        # quoted around 1.15 a close target is a rounding step away from being
+        # behind the fill. The position then refuses to exist at all, which
+        # ended 260 backtest cells outright rather than skipping one trade.
+        #
+        # The target is dropped rather than the trade refused, because by this
+        # point the fill has happened: at the venue there would be a live
+        # position either way, and inventing a target on the losing side of it
+        # would be worse than having none. Management still owns the exit.
+        target = order.take_profit
+        if target is not None and direction.sign * (target - price) <= 0:
+            log.info(
+                "target_behind_fill",
+                symbol=instrument.symbol,
+                direction=str(direction),
+                target=str(target),
+                fill=str(price),
+                detail="filled at or through the target; opened without one",
+            )
+            target = None
+
         position = _OpenPosition(
             position_id=f"pos-{next(self._ids):06d}",
             instrument=instrument,
@@ -517,7 +543,7 @@ class SimulatedBroker:
             entry_price=price,
             opened_at=timestamp,
             stop_loss=order.stop_loss,
-            take_profit=order.take_profit,
+            take_profit=target,
             commission=commission,
             # The engine tags every order with the strategy that proposed it,
             # so the position knows its own author. Leaving this empty made a

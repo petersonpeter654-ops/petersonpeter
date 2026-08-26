@@ -403,6 +403,21 @@ _FX_SPECS: Final = (
     ("GBP_JPY", "GBP", "JPY", "British Pound / Japanese Yen"),
     ("AUD_JPY", "AUD", "JPY", "Australian Dollar / Japanese Yen"),
     ("EUR_CHF", "EUR", "CHF", "Euro / Swiss Franc"),
+    # Crosses added 2026-08-26. Their absence was not a gap in coverage but a
+    # source of wrong answers: `apex backtest` synthesises an EQUITY for a
+    # symbol the registry does not know, so AUD/NZD at 1.15 was modelled as a
+    # share with one-cent ticks and a contract size of one. Every stop and
+    # target rounded onto a cent grid, which either raised
+    # `DomainError: ... on the losing side` and killed the run, or produced a
+    # cell whose numbers were about a share that does not exist. Seven of
+    # nineteen pairs in the forex sweep were measured that way.
+    ("CAD_JPY", "CAD", "JPY", "Canadian Dollar / Japanese Yen"),
+    ("CHF_JPY", "CHF", "JPY", "Swiss Franc / Japanese Yen"),
+    ("EUR_AUD", "EUR", "AUD", "Euro / Australian Dollar"),
+    ("GBP_AUD", "GBP", "AUD", "British Pound / Australian Dollar"),
+    ("AUD_NZD", "AUD", "NZD", "Australian Dollar / New Zealand Dollar"),
+    ("EUR_CAD", "EUR", "CAD", "Euro / Canadian Dollar"),
+    ("GBP_CAD", "GBP", "CAD", "British Pound / Canadian Dollar"),
 )
 
 
