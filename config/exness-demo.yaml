@@ -332,12 +332,25 @@ engines:
       # about the smallest account that can run the system, not about which coin
       # to trade. Its two open positions were closed at market to leave nothing
       # unmanaged.
-      # Removed 2026-08-25 once its closes were recorded. NOTE THE ORDER — an
-      # instrument taken out while it still has open records deadlocks the
-      # engine: the symbol map no longer resolves it, so its closing deals are
-      # skipped as unknown_instrument_in_fills, the records never close, and
-      # reconciliation halts at startup on a mismatch it cannot clear. Close the
-      # positions, let the ledger write them, THEN remove the symbol.
+      # RESTORED 2026-08-26. It was removed the day before to lower the account
+      # floor — 0.01 BTC is $807 of notional and needs ~$3,200 of equity to size
+      # proportionally, against ETH's ~$250 — and that trade-off does not apply
+      # to this account, which holds $10,600. Removing it cost the better
+      # instrument for no benefit here.
+      #
+      # BTC beats ETH on the same 2-of-5 windows with 40% more net and a far
+      # shallower worst case (-15.7% against -26.6%, and ETH's bad window was
+      # one where simply holding ETH returned +60.8%). It is also the instrument
+      # regime_trend was validated on: the 3-of-3 walk-forward and Calmar 1.30
+      # against buy-and-hold's 0.82 are BTC's numbers, not ETH's.
+      #
+      # If a small real account is funded later, take it out again — but note
+      # the ORDER, which cost an engine halt yesterday: close its positions, let
+      # the ledger record them, THEN remove the symbol. Removed first, the
+      # symbol map stops resolving it, its closing deals are skipped as
+      # unknown_instrument_in_fills, the records never close, and reconciliation
+      # halts at startup on a mismatch that only fill-recording could clear.
+      - BTC_USD
       # RESTORED 2026-08-24 on the user's instruction: wire every currency whose
       # testing came out positive. ETH clears that bar on net — regime+trend
       # made +$84,419 across the five held-out windows of backtests/percoin —
