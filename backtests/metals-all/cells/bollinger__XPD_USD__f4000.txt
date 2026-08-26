@@ -1,0 +1,22 @@
+
+  XPD_USD · 4000 H1 bars (stored) · bollinger
+  ────────────────────────────────────────────────────────────
+  101 trades over 190 days
+return -20.39%, max drawdown 25.28%
+net -20390.1787 USD, costs 0 USD
+win rate 47.5%
+expectancy -0.091R per trade
+  buy & hold  return 76.55%, max drawdown 18.43%
+  ! buy & hold returned 76.55% against the strategy's -20.39% — this run did not beat owning the instrument
+  cycles run          3100
+  signals generated   130
+  101 trades were taken
+  refused by risk control:
+    duplicate_position           20
+    opposing_position            9
+  ! the run covers 190 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 25.3%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

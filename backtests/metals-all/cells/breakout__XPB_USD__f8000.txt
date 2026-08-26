@@ -1,0 +1,21 @@
+
+  XPB_USD · 4000 H1 bars (stored) · breakout
+  ────────────────────────────────────────────────────────────
+  75 trades over 247 days
+return -2.71%, max drawdown 8.21%
+net -2706.9128 USD, costs 0 USD
+win rate 40.0%
+expectancy -0.075R per trade
+  buy & hold  return -1.40%, max drawdown 18.58%
+  ! buy & hold returned -1.40% against the strategy's -2.71% — this run did not beat owning the instrument
+  cycles run          3100
+  signals generated   105
+  75 trades were taken
+  refused by risk control:
+    duplicate_position           29
+    opposing_position            1
+  ! the run covers 247 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

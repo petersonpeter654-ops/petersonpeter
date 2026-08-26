@@ -1,0 +1,18 @@
+
+  XPT_USD · 4000 H1 bars (stored) · adx_trend
+  ────────────────────────────────────────────────────────────
+  12 trades over 190 days
+return 3.12%, max drawdown 6.62%
+net 3115.0691 USD, costs 0 USD
+win rate 58.3%
+expectancy 0.164R per trade
+  buy & hold  return -4.92%, max drawdown 47.02%
+  cycles run          3100
+  signals generated   12
+  12 trades were taken
+  ! only 12 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 190 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

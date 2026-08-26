@@ -1,0 +1,21 @@
+
+  XAL_USD · 4000 H1 bars (stored) · bollinger
+  ────────────────────────────────────────────────────────────
+  75 trades over 247 days
+return 9.77%, max drawdown 5.95%
+net 9772.3654 USD, costs 0 USD
+win rate 62.7%
+expectancy 0.150R per trade
+  buy & hold  return 17.66%, max drawdown 20.80%
+  ! buy & hold returned 17.66% against the strategy's 9.77% — this run did not beat owning the instrument
+  cycles run          3100
+  signals generated   85
+  75 trades were taken
+  refused by risk control:
+    duplicate_position           8
+    opposing_position            2
+  ! the run covers 247 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

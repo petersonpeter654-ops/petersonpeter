@@ -1,0 +1,21 @@
+
+  XAU_USD · 4000 H1 bars (stored) · adx_trend
+  ────────────────────────────────────────────────────────────
+  13 trades over 189 days
+return -4.09%, max drawdown 5.63%
+net -4085.09 USD, costs 0 USD
+win rate 30.8%
+expectancy -0.310R per trade
+  buy & hold  return 30.94%, max drawdown 10.98%
+  ! buy & hold returned 30.94% against the strategy's -4.09% — this run did not beat owning the instrument
+  cycles run          3100
+  signals generated   15
+  13 trades were taken
+  refused by risk control:
+    opposing_position            2
+  ! only 13 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 189 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

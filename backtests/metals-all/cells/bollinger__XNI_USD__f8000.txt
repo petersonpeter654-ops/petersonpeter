@@ -1,0 +1,20 @@
+
+  XNI_USD · 2959 H1 bars (stored) · bollinger
+  ────────────────────────────────────────────────────────────
+  58 trades over 272 days
+return -0.69%, max drawdown 10.23%
+net -692.1238 USD, costs 0 USD
+win rate 53.4%
+expectancy 0.016R per trade
+  buy & hold  return -45.95%, max drawdown 49.79%
+  cycles run          2059
+  signals generated   63
+  58 trades were taken
+  refused by risk control:
+    duplicate_position           4
+    opposing_position            1
+  ! the run covers 272 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

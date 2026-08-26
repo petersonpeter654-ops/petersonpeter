@@ -1,0 +1,22 @@
+
+  XPD_USD · 4000 H1 bars (stored) · trend
+  ────────────────────────────────────────────────────────────
+  26 trades over 193 days
+return -7.82%, max drawdown 12.05%
+net -7822.4024 USD, costs 0 USD
+win rate 42.3%
+expectancy -0.161R per trade
+  buy & hold  return 3.26%, max drawdown 27.68%
+  ! buy & hold returned 3.26% against the strategy's -7.82% — this run did not beat owning the instrument
+  cycles run          3100
+  signals generated   83
+  26 trades were taken
+  refused by risk control:
+    duplicate_position           50
+    opposing_position            7
+  ! only 26 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 193 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

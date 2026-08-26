@@ -1,0 +1,21 @@
+
+  XCU_USD · 4000 H1 bars (stored) · bollinger
+  ────────────────────────────────────────────────────────────
+  83 trades over 251 days
+return 10.21%, max drawdown 4.97%
+net 10209.8894 USD, costs 0 USD
+win rate 56.6%
+expectancy 0.082R per trade
+  buy & hold  return 32.02%, max drawdown 18.42%
+  ! buy & hold returned 32.02% against the strategy's 10.21% — this run did not beat owning the instrument
+  cycles run          3100
+  signals generated   96
+  83 trades were taken
+  refused by risk control:
+    duplicate_position           12
+    opposing_position            1
+  ! the run covers 251 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,22 @@
+
+  XPD_USD · 4000 H1 bars (stored) · macd
+  ────────────────────────────────────────────────────────────
+  129 trades over 190 days
+return -52.43%, max drawdown 58.83%
+net -52427.5176 USD, costs 0 USD
+win rate 37.2%
+expectancy -0.247R per trade
+  buy & hold  return 76.55%, max drawdown 18.43%
+  ! buy & hold returned 76.55% against the strategy's -52.43% — this run did not beat owning the instrument
+  cycles run          3100
+  signals generated   277
+  129 trades were taken
+  refused by risk control:
+    opposing_position            98
+    duplicate_position           50
+  ! the run covers 190 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 58.8%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

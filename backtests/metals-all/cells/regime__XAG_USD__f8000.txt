@@ -1,0 +1,22 @@
+
+  XAG_USD · 4000 H1 bars (stored) · regime
+  ────────────────────────────────────────────────────────────
+  23 trades over 191 days
+return -8.35%, max drawdown 20.03%
+net -8346.370 USD, costs 0 USD
+win rate 13.0%
+expectancy -0.162R per trade
+  buy & hold  return 17.05%, max drawdown 17.77%
+  ! buy & hold returned 17.05% against the strategy's -8.35% — this run did not beat owning the instrument
+  cycles run          3100
+  signals generated   1793
+  23 trades were taken
+  refused by risk control:
+    duplicate_position           1769
+  ! only 23 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 191 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! peak-to-trough drawdown reached 20.0%, which is the figure that decides whether a strategy is survivable in practice
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -126,6 +126,12 @@ class EngineKind(StrEnum):
     FOREX = "forex"
     STOCKS = "stocks"
     CRYPTO = "crypto"
+    METALS = "metals"
+    """Spot metals. Their own kind rather than forex, because they are quoted
+    like currency pairs and behave like neither: contract sizes differ by two
+    orders of magnitude between gold and copper, and the venue's minimum ticket
+    for gold is a large fraction of a small account while copper's is trivial.
+    Treating them as FX hid that."""
 
 
 class GapPolicy(StrEnum):

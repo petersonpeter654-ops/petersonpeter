@@ -1,0 +1,21 @@
+
+  XCU_USD · 4000 H1 bars (stored) · trend
+  ────────────────────────────────────────────────────────────
+  27 trades over 247 days
+return -0.14%, max drawdown 7.19%
+net -137.4853 USD, costs 0 USD
+win rate 44.4%
+expectancy -0.167R per trade
+  buy & hold  return 18.55%, max drawdown 18.45%
+  ! buy & hold returned 18.55% against the strategy's -0.14% — this run did not beat owning the instrument
+  cycles run          3100
+  signals generated   75
+  27 trades were taken
+  refused by risk control:
+    duplicate_position           48
+  ! only 27 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 247 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

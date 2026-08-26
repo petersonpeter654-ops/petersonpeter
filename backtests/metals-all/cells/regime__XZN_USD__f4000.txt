@@ -1,0 +1,20 @@
+
+  XZN_USD · 4000 H1 bars (stored) · regime
+  ────────────────────────────────────────────────────────────
+  39 trades over 247 days
+return -4.11%, max drawdown 13.46%
+net -4105.7951 USD, costs 0 USD
+win rate 15.4%
+expectancy -0.065R per trade
+  buy & hold  return 0.78%, max drawdown 20.55%
+  ! buy & hold returned 0.78% against the strategy's -4.11% — this run did not beat owning the instrument
+  cycles run          3100
+  signals generated   1803
+  39 trades were taken
+  refused by risk control:
+    duplicate_position           1764
+  ! the run covers 247 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

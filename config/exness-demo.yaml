@@ -293,6 +293,111 @@ engines:
       - id: donchian
         enabled: true
 
+  # ── METALS ────────────────────────────────────────────────────────────────
+  # DRY RUN. Added 2026-08-26 at the user's direction, and the evidence against
+  # it is on the record: 189 cells over nine metals produced 16 profitable
+  # strategy/metal pairs and exactly three that beat holding — two of those on
+  # ELEVEN trades against a benchmark that itself lost money. regime on gold is
+  # the best real number, +0.464R and +$41,077, and still returns 1.41 per unit
+  # of drawdown against holding gold's 2.31.
+  #
+  # Two facts about size decide the shape of this book, and they cut against
+  # each other:
+  #
+  #   XAUUSD  min lot 0.01 x contract 100 = $4,599   43% of this account
+  #   XAGUSD  min lot 0.01 x contract 5000 = $3,396  32%
+  #   XCUUSD / XALUSD / XZNUSD (contract 1)  $143 / $32 / $39   under 1.5%
+  #
+  # The metal with the best evidence is the one that barely fits, and the ones
+  # that fit easily are the ones that tested worst. `minimum_lot_risk_cap`
+  # resolves it honestly: gold's proportional size rounds below one lot, so the
+  # book takes the minimum only while a stop-out on it stays inside 25% of
+  # equity — and gold's stop sits about 12% away, so roughly 5%. Copper and
+  # aluminium size proportionally as normal. Positions therefore differ in size
+  # by design, bounded by what a loss costs rather than by what a position is
+  # worth.
+  metals:
+    kind: metals
+    enabled: true
+    dry_run: true
+    # Metals run nearly 24/5 like FX, not on an exchange session.
+    calendar: fx
+
+    # Slow on purpose: it shares one MT5 terminal with the two books that are
+    # actually trading, and metals decide on daily closes.
+    loop_interval_seconds: 600
+    heartbeat_timeout_seconds: 1800
+
+    broker:
+      kind: mt5
+      credentials_ref: EXNESS_DEMO
+      symbol_suffix: "m"
+      bridge:
+        host: localhost
+        port: 18814
+      request_timeout_seconds: 30
+      max_retries: 3
+      backoff_initial_seconds: 2
+      backoff_max_seconds: 64
+
+    # Gold and platinum because they carry the only positive expectancy worth
+    # the name; copper because it is the one industrial with positive net across
+    # every strategy; aluminium and zinc because they are affordable enough to
+    # size properly and were never tested before this week. Silver is excluded:
+    # -$29,536 across 1,049 trades and 0 of 3 windows. Palladium is excluded:
+    # -$268,585, the worst instrument tested anywhere this week.
+    instruments:
+      - XAU_USD
+      - XPT_USD
+      - XCU_USD
+      - XAL_USD
+      - XZN_USD
+
+    max_spread_ratio: 0.25
+
+    risk:
+      risk_per_trade_pct: 0.25
+      max_risk_per_trade_pct: 0.5
+      max_concurrent_positions: 2
+      max_positions_per_strategy: 1
+      max_positions_per_instrument: 1
+      max_positions_per_currency: 2
+      max_daily_drawdown_pct: 25.0
+      max_weekly_drawdown_pct: 60.0
+
+      # 0.15 x 2 slots is 0.30x of equity if both positions size proportionally.
+      # Gold will not: its minimum ticket is 0.43x, taken through the cap below
+      # rather than through this number.
+      target_exposure: 0.15
+      minimum_lot_risk_cap_pct: 25
+
+      max_total_exposure_pct: 1.0
+      correlation_threshold: 0.75
+      max_correlated_risk_pct: 0.5
+      consecutive_loss_trigger: 3
+      consecutive_loss_size_factor: 0.5
+      consecutive_loss_recovery_trades: 5
+
+      # Metals gap over the weekend like FX, and gold gaps on news besides.
+      gap_policy: widen_stop
+      gap_stop_multiplier: 1.5
+
+      pdt_enabled: false
+      pdt_max_day_trades: 3
+      min_reward_risk: 1.5
+      min_score: 0.0
+
+    # The two with positive expectancy on metals, in the order they earned:
+    # regime +0.192R across both metal groups, trend +0.063R on precious and
+    # the only other rule with a positive net anywhere. The counter-trend rules
+    # are left out — bollinger and adx_trend ranked last on both groups, and
+    # their only wins were eleven trades on lead.
+    strategies:
+      - id: regime_trend
+        enabled: true
+      - id: trend_pullback
+        enabled: true
+
   crypto:
     kind: crypto
     enabled: true

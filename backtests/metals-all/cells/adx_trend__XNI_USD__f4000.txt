@@ -1,0 +1,18 @@
+
+  XNI_USD · 4000 H1 bars (stored) · adx_trend
+  ────────────────────────────────────────────────────────────
+  11 trades over 406 days
+return 5.05%, max drawdown 4.87%
+net 5045.1402 USD, costs 0 USD
+win rate 54.5%
+expectancy 0.130R per trade
+  buy & hold  return -4.79%, max drawdown 35.28%, CAGR -4.32%, Calmar -0.12
+  strategy    Calmar 0.93
+  cycles run          3100
+  signals generated   11
+  11 trades were taken
+  ! only 11 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

@@ -1,0 +1,20 @@
+
+  XPD_USD · 4000 H1 bars (stored) · bollinger
+  ────────────────────────────────────────────────────────────
+  101 trades over 190 days
+return 40.02%, max drawdown 10.60%
+net 40024.9584 USD, costs 0 USD
+win rate 58.4%
+expectancy 0.141R per trade
+  buy & hold  return -20.28%, max drawdown 45.88%
+  cycles run          3100
+  signals generated   117
+  101 trades were taken
+  refused by risk control:
+    duplicate_position           8
+    opposing_position            8
+  ! the run covers 190 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

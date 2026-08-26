@@ -1,0 +1,19 @@
+
+  XNI_USD · 4000 H1 bars (stored) · adx_trend
+  ────────────────────────────────────────────────────────────
+  17 trades over 306 days
+return -13.05%, max drawdown 16.20%
+net -13045.5257 USD, costs 0 USD
+win rate 23.5%
+expectancy -0.467R per trade
+  buy & hold  return 11.42%, max drawdown 18.94%
+  ! buy & hold returned 11.42% against the strategy's -13.05% — this run did not beat owning the instrument
+  cycles run          3100
+  signals generated   17
+  17 trades were taken
+  ! only 17 trades; below 30 the ratios below have confidence intervals wider than their values
+  ! the run covers 306 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0

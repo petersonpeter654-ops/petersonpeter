@@ -1,0 +1,21 @@
+
+  XAU_USD · 4000 H1 bars (stored) · bollinger
+  ────────────────────────────────────────────────────────────
+  91 trades over 191 days
+return -6.47%, max drawdown 9.75%
+net -6469.24 USD, costs 0 USD
+win rate 47.3%
+expectancy -0.139R per trade
+  buy & hold  return 33.95%, max drawdown 8.79%
+  ! buy & hold returned 33.95% against the strategy's -6.47% — this run did not beat owning the instrument
+  cycles run          3100
+  signals generated   114
+  91 trades were taken
+  refused by risk control:
+    opposing_position            12
+    duplicate_position           11
+  ! the run covers 191 days, so there is no annualised return — extrapolating a short window multiplies its noise
+  ! no commission or financing modelled — spread only. Add a commission model before treating any result as a net figure
+
+
+EXIT_CODE=0
