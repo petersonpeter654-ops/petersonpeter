@@ -12,11 +12,20 @@ backtest and production is which adapters were constructed — there is no
   step.
 * :mod:`~apex.backtest.report` — performance measurement that refuses to
   produce a figure the data cannot support.
+* :mod:`~apex.backtest.permutation` — the null a result has to beat: the same
+  bars in a different order, which keeps every property except the one a trend
+  rule trades on.
 """
 
 from __future__ import annotations
 
 from apex.backtest.feed import ReplayFeed, resample
+from apex.backtest.permutation import (
+    MINIMUM_PERMUTATIONS,
+    PermutationTest,
+    permutation_test,
+    permute,
+)
 from apex.backtest.report import (
     Benchmark,
     EquityPoint,
@@ -27,13 +36,17 @@ from apex.backtest.report import (
 from apex.backtest.runner import BacktestResult, BacktestRunner
 
 __all__ = [
+    "MINIMUM_PERMUTATIONS",
     "BacktestResult",
     "BacktestRunner",
     "Benchmark",
     "EquityPoint",
     "PerformanceReport",
+    "PermutationTest",
     "ReplayFeed",
     "build_report",
     "buy_and_hold",
+    "permutation_test",
+    "permute",
     "resample",
 ]

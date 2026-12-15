@@ -16,91 +16,11 @@
  * who has not decided.
  */
 
-/* ── Tokens ──────────────────────────────────────────────────────────────── */
-
-:root {
-  color-scheme: dark;
-
-  /* Backgrounds, from furthest back to closest. */
-  --bg: #0b0f14;
-  --surface: #121820;
-  --surface-2: #18202b;
-  --surface-3: #1f2937;
-  --line: #26303d;
-  --line-strong: #384759;
-
-  /* Text, in descending order of how much it wants your attention. */
-  --text: #e6edf5;
-  --text-2: #a9b6c6;
-  --text-3: #75849a;
-
-  --accent: #4c8dff;
-  --accent-ink: #ffffff;
-  --accent-soft: rgba(76, 141, 255, 0.14);
-
-  --ok: #35c48b;
-  --ok-soft: rgba(53, 196, 139, 0.14);
-  --warn: #e0a244;
-  --warn-soft: rgba(224, 162, 68, 0.14);
-  --danger: #f2635f;
-  --danger-ink: #ffffff;
-  --danger-soft: rgba(242, 99, 95, 0.14);
-  --muted-soft: rgba(160, 175, 195, 0.12);
-
-  --long: #35c48b;
-  --short: #f2635f;
-
-  --space-1: 0.25rem;
-  --space-2: 0.5rem;
-  --space-3: 0.75rem;
-  --space-4: 1rem;
-  --space-5: 1.5rem;
-  --space-6: 2rem;
-
-  --radius: 10px;
-  --radius-sm: 6px;
-  --radius-pill: 999px;
-
-  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.28);
-
-  --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
-    Arial, sans-serif;
-  --mono: ui-monospace, "SF Mono", "JetBrains Mono", "Cascadia Mono", Menlo, Consolas,
-    monospace;
-
-  --header-height: 3.25rem;
-}
-
-:root[data-theme="light"] {
-  color-scheme: light;
-
-  --bg: #f4f6f9;
-  --surface: #ffffff;
-  --surface-2: #f7f9fc;
-  --surface-3: #eef2f7;
-  --line: #dde4ed;
-  --line-strong: #c3cedb;
-
-  --text: #101720;
-  --text-2: #46566a;
-  --text-3: #6b7c92;
-
-  --accent: #1d6ff2;
-  --accent-soft: rgba(29, 111, 242, 0.1);
-
-  --ok: #12855c;
-  --ok-soft: rgba(18, 133, 92, 0.12);
-  --warn: #9a6511;
-  --warn-soft: rgba(154, 101, 17, 0.12);
-  --danger: #c8302c;
-  --danger-soft: rgba(200, 48, 44, 0.12);
-  --muted-soft: rgba(70, 86, 106, 0.1);
-
-  --long: #12855c;
-  --short: #c8302c;
-
-  --shadow: 0 1px 2px rgba(16, 23, 32, 0.06), 0 8px 24px rgba(16, 23, 32, 0.08);
-}
+/* Both imports are up here because CSS requires @import before any rule;
+ * lower down the browser simply drops them. The admin skin imports the
+ * same two files, which is what keeps the two surfaces one product. */
+@import url("tokens.css");
+@import url("header.css");
 
 /* ── Reset ───────────────────────────────────────────────────────────────── */
 
@@ -168,92 +88,6 @@ a:hover {
     animation-duration: 0.001ms !important;
     transition-duration: 0.001ms !important;
   }
-}
-
-/* ── Header ──────────────────────────────────────────────────────────────── */
-
-.bar {
-  position: sticky;
-  top: 0;
-  z-index: 20;
-  display: flex;
-  align-items: center;
-  gap: var(--space-4);
-  height: var(--header-height);
-  padding: 0 var(--space-4);
-  background: color-mix(in srgb, var(--surface) 88%, transparent);
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--line);
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  color: var(--text);
-}
-
-.brand:hover {
-  text-decoration: none;
-}
-
-.brand::before {
-  content: "";
-  width: 0.5rem;
-  height: 0.5rem;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 0 3px var(--accent-soft);
-}
-
-nav {
-  display: flex;
-  gap: var(--space-1);
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-
-nav::-webkit-scrollbar {
-  display: none;
-}
-
-nav a {
-  padding: var(--space-1) var(--space-3);
-  border-radius: var(--radius-pill);
-  color: var(--text-2);
-  font-size: 0.875rem;
-  font-weight: 500;
-  white-space: nowrap;
-}
-
-nav a:hover {
-  background: var(--surface-3);
-  color: var(--text);
-  text-decoration: none;
-}
-
-nav a[aria-current="page"] {
-  background: var(--accent-soft);
-  color: var(--accent);
-}
-
-.bar .spacer {
-  flex: 1;
-}
-
-.bar .who {
-  color: var(--text-3);
-  font-size: 0.8125rem;
-  white-space: nowrap;
-}
-
-.inline {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-  margin: 0;
 }
 
 /* ── Layout ──────────────────────────────────────────────────────────────── */
@@ -619,19 +453,6 @@ button.danger:hover:not(:disabled) {
   filter: brightness(1.06);
 }
 
-button.link {
-  padding: 0;
-  border: 0;
-  background: none;
-  color: var(--text-3);
-  font-size: 0.8125rem;
-}
-
-button.link:hover {
-  background: none;
-  color: var(--text);
-  text-decoration: underline;
-}
 
 .actions {
   display: flex;

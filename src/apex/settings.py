@@ -111,6 +111,12 @@ DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 Django warns on every model without it."""
 
 INSTALLED_APPS = [
+    # apex.web is FIRST, and the order is load-bearing. Templates are searched
+    # in this order, so this is what lets web/templates/admin/base_site.html
+    # override the one django.contrib.admin ships — which is how the admin comes
+    # to wear the console's header instead of Django's. Move it back below the
+    # contrib apps and the admin silently reverts to looking like Django.
+    "apex.web",
     # The admin and the session framework are the reason the contrib apps are
     # here at all. They bring their own tables — sessions, content types,
     # permissions, the admin log — which is a real cost in a schema that was
@@ -123,7 +129,6 @@ INSTALLED_APPS = [
     "django.contrib.messages",
     "django.contrib.staticfiles",
     "apex.storage",
-    "apex.web",
 ]
 
 AUTH_USER_MODEL = "apex.UserRow"

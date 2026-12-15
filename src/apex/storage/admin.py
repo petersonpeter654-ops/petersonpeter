@@ -36,6 +36,16 @@ from apex.storage.models import (
 )
 
 
+# The names Django puts in the <title>, the login page and the breadcrumb root.
+# Set here rather than in a template so that the login page — the one page that
+# renders before any of this system's own chrome is available — still says what
+# it is. "Django site admin" on a page asking for the credentials to a trading
+# account is the kind of detail that makes an operator hesitate.
+admin.site.site_title = "Apex"
+admin.site.site_header = "Apex"
+admin.site.index_title = "Database"
+
+
 class ReadOnly(admin.ModelAdmin[Any]):
     """A record of what happened, displayed and not editable.
 

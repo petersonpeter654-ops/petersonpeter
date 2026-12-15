@@ -1,0 +1,57 @@
+{% extends "admin/base.html" %}
+{% load static %}
+
+{% comment %}
+  The admin, mounted inside the console rather than beside it.
+
+  Django's own header is hidden in apex-admin.css and the dashboard's bar is
+  rendered here in its place, so the nav is the same nav on every page and
+  "Admin" is a section rather than a departure. The bar is intentionally the
+  same markup as web/base.html: one shape, styled once.
+
+  Django's colour toggle is dropped and the console's is used instead. Both
+  write `data-theme` on <html>, so leaving both in place would give two controls
+  disagreeing about one attribute — and Django's writes a different storage key,
+  so the choice would not survive the walk back to the dashboard.
+{% endcomment %}
+
+{% block title %}{{ title }} · Admin · Apex{% endblock %}
+
+{% block dark-mode-vars %}
+  <link rel="stylesheet" href="{% static 'admin/css/dark_mode.css' %}">
+{% endblock %}
+
+{% block extrastyle %}
+  {{ block.super }}
+  <link rel="stylesheet" href="{% static 'css/apex-admin.css' %}">
+  <script src="{% static 'js/app.js' %}" defer></script>
+{% endblock %}
+
+{% block branding %}{% endblock %}
+{% block usertools %}{% endblock %}
+
+{% block header %}
+  {{ block.super }}
+  <header class="bar">
+    <a class="brand" href="{% url 'overview' %}">APEX</a>
+    {% if user.is_authenticated %}
+    <nav aria-label="Sections">
+      <a href="{% url 'overview' %}">Overview</a>
+      <a href="{% url 'positions' %}">Positions</a>
+      <a href="{% url 'trades' %}">Trades</a>
+      <a href="{% url 'strategies' %}">Strategies</a>
+      <a href="{% url 'signals' %}">Signals</a>
+      <a href="{% url 'equity' %}">Equity</a>
+      {% if user.can_operate %}<a href="{% url 'control' %}">Control</a>{% endif %}
+      {% if user.is_staff %}<a href="/admin/" aria-current="page">Admin</a>{% endif %}
+    </nav>
+    <span class="spacer"></span>
+    <span class="who">{{ user.display_name|default:user.email }}</span>
+    <button type="button" class="link" data-theme-toggle>Light</button>
+    <form method="post" action="{% url 'logout' %}" class="inline">
+      {% csrf_token %}
+      <button class="link" type="submit">Sign out</button>
+    </form>
+    {% endif %}
+  </header>
+{% endblock %}

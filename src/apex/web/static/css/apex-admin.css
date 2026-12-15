@@ -1,0 +1,222 @@
+/* Apex — the admin site, wearing the console's clothes.
+ *
+ * The admin is a section of this dashboard, not a separate product bolted to
+ * the side of it. Someone who clicks "Admin" from the Positions page should not
+ * feel they have left.
+ *
+ * Django 6's admin is written against CSS custom properties, so almost all of
+ * this is a remapping rather than a fight: its variables are pointed at the
+ * tokens in tokens.css, and the theme then follows the console's toggle for
+ * free, because those tokens already switch on `data-theme`.
+ *
+ * The selector list below is not decoration. Django's base.css declares its
+ * palette on `html[data-theme="light"], :root` and dark_mode.css redeclares it
+ * on `html[data-theme="dark"]`. A bare `:root` here loses to the first on
+ * specificity, so each of those selectors is matched exactly and this file is
+ * loaded last, where source order settles the tie.
+ */
+
+@import url("tokens.css");
+@import url("header.css");
+
+:root,
+html[data-theme="light"],
+html[data-theme="dark"] {
+  /* Identity. Django's `--primary` is the colour of headings, selected rows
+   * and anything it wants read first. */
+  /* `--accent` is deliberately absent. It is the one name both palettes use,
+   * and tokens.css already wins it in every theme by loading later at equal
+   * specificity. Restating it here as `--accent: var(--accent)` would be a
+   * cycle, which CSS resolves by discarding the value — taking the console's
+   * blue down with it on every admin page. */
+  --primary: var(--accent);
+  --secondary: var(--surface-2);
+  --primary-fg: var(--accent-ink);
+
+  /* Body. */
+  --body-fg: var(--text);
+  --body-bg: var(--bg);
+  --body-quiet-color: var(--text-3);
+  --body-medium-color: var(--text-2);
+  --body-loud-color: var(--text);
+
+  /* The admin's own header is hidden — the console's bar stands in its place —
+   * but these still reach the login page, which keeps it. */
+  --header-color: var(--text-2);
+  --header-branding-color: var(--text);
+  --header-bg: var(--surface);
+  --header-link-color: var(--text);
+
+  --breadcrumbs-fg: var(--text-3);
+  --breadcrumbs-link-fg: var(--text-2);
+  --breadcrumbs-bg: var(--surface);
+
+  --link-fg: var(--accent);
+  --link-hover-color: var(--accent);
+  --link-selected-fg: var(--accent);
+
+  --hairline-color: var(--line);
+  --border-color: var(--line);
+
+  --error-fg: var(--danger);
+
+  /* Messages carry a word as well as a colour — about one man in twelve cannot
+   * separate this red from this green, which is why the console's palette is
+   * built the way it is and why these stay tinted rather than saturated. */
+  --message-debug-bg: var(--muted-soft);
+  --message-info-bg: var(--accent-soft);
+  --message-success-bg: var(--ok-soft);
+  --message-warning-bg: var(--warn-soft);
+  --message-error-bg: var(--danger-soft);
+
+  --darkened-bg: var(--surface-2);
+  --selected-bg: var(--surface-3);
+  --selected-row: var(--accent-soft);
+
+  --button-fg: var(--accent-ink);
+  --button-bg: var(--accent);
+  --button-hover-bg: color-mix(in srgb, var(--accent) 84%, black);
+  --default-button-bg: var(--accent);
+  --default-button-hover-bg: color-mix(in srgb, var(--accent) 84%, black);
+  --close-button-bg: var(--surface-3);
+  --close-button-hover-bg: var(--line-strong);
+
+  /* Delete stays red in both themes and keeps its own word beside it. It is
+   * the one control here that cannot be undone. */
+  --delete-button-bg: var(--danger);
+  --delete-button-hover-bg: color-mix(in srgb, var(--danger) 84%, black);
+
+  --object-tools-fg: var(--text);
+  --object-tools-bg: var(--surface-3);
+  --object-tools-hover-bg: var(--line-strong);
+
+  --font-family-primary: var(--sans);
+  --font-family-monospace: var(--mono);
+}
+
+/* ── The console's header, on an admin page ──────────────────────────────── */
+
+/* Django's own header is replaced rather than restyled: the markup this file
+ * ships with carries the console's bar, so the admin's version would be a
+ * second, differently-shaped one directly beneath it. */
+#header {
+  display: none;
+}
+
+/* Numbers line up column to column here for the same reason they do on the
+ * dashboard: a ragged price column turns comparing two rows into reading. */
+body {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Chrome ──────────────────────────────────────────────────────────────── */
+
+div.breadcrumbs {
+  border-bottom: 1px solid var(--line);
+  padding: var(--space-3) var(--space-4);
+  font-size: 0.8125rem;
+}
+
+#content {
+  padding: var(--space-5) var(--space-4) var(--space-6);
+}
+
+/* The console caps its own width so a table does not stretch to a 34" panel
+ * and become unreadable across. The login page is excluded: Django centres a
+ * fixed-width card there and widening its container pulls the card off centre. */
+body:not(.login) #container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.module,
+#changelist,
+#content-related .module {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.module > h2,
+.module caption,
+#changelist .toolbar,
+fieldset .collapse-toggle {
+  background: var(--surface-2);
+  color: var(--text-2);
+  border-bottom: 1px solid var(--line);
+  font-size: 0.8125rem;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+#changelist table thead th {
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--line);
+}
+
+#changelist table tbody td,
+#changelist table tbody th {
+  border-bottom: 1px solid var(--line);
+}
+
+#changelist table tbody tr:hover > * {
+  background: var(--surface-2);
+}
+
+/* ── Controls ────────────────────────────────────────────────────────────── */
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="url"],
+input[type="number"],
+input[type="search"],
+textarea,
+select,
+.vTextField {
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  padding: var(--space-2) var(--space-3);
+}
+
+.button,
+input[type="submit"],
+input[type="button"],
+.submit-row input,
+a.button {
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  font-weight: 560;
+}
+
+.submit-row {
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: var(--space-3);
+}
+
+/* A read-only admin is the whole safety model here: history is displayed and
+ * not editable. Say so visually rather than leaving a form that looks live. */
+.readonly {
+  color: var(--text-2);
+}
+
+#footer {
+  color: var(--text-3);
+  padding: var(--space-4);
+}
+
+/* ── The login page ──────────────────────────────────────────────────────── */
+
+/* Nobody is signed in yet, so the bar renders with the brand and nothing else.
+ * That is the point: the sign-in page should look like this system's sign-in
+ * page and not like a Django installation someone left exposed. Django's own
+ * header stays hidden here as everywhere; the bar has already replaced it. */
+body.login #content {
+  padding-top: var(--space-6);
+}

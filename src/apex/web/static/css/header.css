@@ -1,0 +1,111 @@
+/* Apex — the console header.
+ *
+ * Split out of app.css for the same reason as tokens.css: the admin renders
+ * this exact bar, and a second copy of it would drift into a second, slightly
+ * different header on half the site.
+ *
+ * The nav rules are scoped to `.bar nav` rather than bare `nav`. On the
+ * dashboard that is the only nav there is, so nothing changes; in the admin
+ * there are also breadcrumb and sidebar navs, and unscoped rules would lay a
+ * pill-shaped horizontal menu over both.
+ */
+
+/* ── Header ──────────────────────────────────────────────────────────────── */
+
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  height: var(--header-height);
+  padding: 0 var(--space-4);
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--text);
+}
+
+.brand:hover {
+  text-decoration: none;
+}
+
+.brand::before {
+  content: "";
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.bar nav {
+  display: flex;
+  gap: var(--space-1);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.bar nav::-webkit-scrollbar {
+  display: none;
+}
+
+.bar nav a {
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-pill);
+  color: var(--text-2);
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.bar nav a:hover {
+  background: var(--surface-3);
+  color: var(--text);
+  text-decoration: none;
+}
+
+.bar nav a[aria-current="page"] {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.bar .spacer {
+  flex: 1;
+}
+
+.bar .who {
+  color: var(--text-3);
+  font-size: 0.8125rem;
+  white-space: nowrap;
+}
+
+.inline {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+}
+
+button.link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-3);
+  font-size: 0.8125rem;
+}
+
+button.link:hover {
+  background: none;
+  color: var(--text);
+  text-decoration: underline;
+}

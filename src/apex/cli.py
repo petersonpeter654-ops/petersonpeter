@@ -569,12 +569,30 @@ async def cmd_backtest(args: argparse.Namespace) -> int:
     config = load(args.config)
     configure_logging(level=config.logging.level, json_output=config.logging.json_output)
 
-    from apex.adapters.brokers.simulated import SimulatedBroker, SlippageModel, Spread
+    from random import Random
+
+    from apex.adapters.brokers.simulated import (
+        BasisPointsCommission,
+        NoCommission,
+        SimulatedBroker,
+        SlippageModel,
+        Spread,
+    )
     from apex.adapters.calendars import CryptoCalendar
+    from apex.adapters.cross_rates import DbCrossRates
     from apex.adapters.rates import SeriesRates
     from apex.application.engine import Engine, EngineConfig
     from apex.application.trade_manager import ManagementPolicy, TradeManager
-    from apex.backtest import BacktestRunner, ReplayFeed, buy_and_hold, resample
+    from apex.backtest import (
+        MINIMUM_PERMUTATIONS,
+        BacktestResult,
+        BacktestRunner,
+        ReplayFeed,
+        buy_and_hold,
+        permutation_test,
+        permute,
+        resample,
+    )
     from apex.domain.instrument import default_registry
     from apex.domain.money import Money
     from apex.domain.risk import RiskLimits, RiskManager
@@ -587,6 +605,7 @@ async def cmd_backtest(args: argparse.Namespace) -> int:
     from apex.domain.strategies.liquidity import LiquiditySweep
     from apex.domain.strategies.pure_price_action import PurePriceAction
     from apex.domain.strategies.pure_price_action_v2 import PurePriceActionV2
+    from apex.domain.strategies.random_forest import RandomForestSignals
     from apex.domain.strategies.range_rules import (
         AdxTrend,
         BollingerReversion,
@@ -621,6 +640,17 @@ async def cmd_backtest(args: argparse.Namespace) -> int:
     # Which stored series to replay. Everything longer is resampled from it.
     source = Timeframe.parse(args.source_timeframe)
 
+    # Checked before any work: each permutation costs a full backtest, and a
+    # count too low to express a useful p-value should not be discovered an
+    # hour later by the statistic refusing to compute.
+    if args.permutations and args.permutations < MINIMUM_PERMUTATIONS:
+        print(
+            f"--permutations {args.permutations} can report no p-value below "
+            f"{1 / (args.permutations + 1):.2f}. Use at least {MINIMUM_PERMUTATIONS} "
+            "for p<0.05, or 99 for p<0.01."
+        )
+        return 1
+
     if args.source == "db":
         from apex.storage.repositories import BarRepository
 
@@ -646,33 +676,6 @@ async def cmd_backtest(args: argparse.Namespace) -> int:
     else:
         bars = _synthetic_series(instrument.symbol, args.bars, seed=args.seed)
 
-    start = bars.first.timestamp
-    clock = SimulatedClock(start)
-    # Two of the three strategies read a higher timeframe for context. The feed
-    # refuses to fabricate one it was not given, so it is built here — from the
-    # same H1 bars, which keeps the two consistent by construction.
-    # The source, plus every longer timeframe resampled from it. Built from the
-    # same bars, which keeps them consistent by construction. A strategy that
-    # declares a timeframe the feed does not carry raises rather than quietly
-    # reading nothing — so replaying from D1 makes an H1 strategy fail loudly
-    # instead of silently finding no setups.
-    series = {source: bars}
-    for longer in (Timeframe.H4, Timeframe.D1):
-        if longer.seconds > source.seconds:
-            series[longer] = resample(bars, longer)
-    feed = ReplayFeed({instrument.symbol: series}, clock)
-    # One rate source, shared. The engine converts risk with it and the broker
-    # converts realised P&L with it; two sources would let a trade be sized
-    # against one rate and settled against another.
-    rates = SeriesRates(instrument.base_currency, instrument.quote_currency, bars)
-    broker = SimulatedBroker(
-        registry,
-        clock,
-        rates=rates,
-        starting_balance=Money(Decimal(args.balance), "USD"),
-        spreads={instrument.symbol: Spread(basis_points=Decimal(str(args.spread_bps)))},
-        slippage=SlippageModel(volatility_multiple=Decimal("0.05")),
-    )
     available: dict[str, list[Strategy]] = {
         "trend": [TrendPullback()],
         "breakout": [Breakout()],
@@ -704,54 +707,120 @@ async def cmd_backtest(args: argparse.Namespace) -> int:
         "smc2": [SmcV2()],
         "crt2": [CrtV2()],
         "patterns2": [ChartPatternsV2()],
+        "rf": [RandomForestSignals()],
         "all": [TrendPullback(), Breakout(), MeanReversion()],
     }
     strategies = available[args.strategy]
 
-    engine = Engine(
-        # Derived, not fixed: a strategy whose warmup exceeds the history fetched
-        # each cycle silently never fires, which looks identical to a strategy
-        # that found no setups. The slow regime filter needs 800 bars and a
-        # hardcoded 400 gave it zero signals across 31,100 cycles.
-        EngineConfig(
-            name="backtest",
-            instruments=(instrument,),
-            history_bars=_history_needed(strategies, source),
-        ),
-        broker=broker,
-        data=feed,
-        calendar=CryptoCalendar(),
-        clock=clock,
-        # The instrument's own series carries its rate, which is what a
-        # JPY-quoted pair needs to express risk in a USD account.
-        rates=rates,
-        risk=RiskManager(
-            RiskLimits(
-                min_score=args.min_score,
-                min_reward_risk=Decimal(str(args.min_reward)),
-                max_drawdown=Decimal(str(args.max_drawdown)),
-                target_exposure=(
-                    Decimal(str(args.target_exposure))
-                    if args.target_exposure is not None
-                    else None
-                ),
-            )
-        ),
-        strategies=strategies,
-        # A strategy that declares its own exit is not managed toward one. The
-        # default policy moves the stop to breakeven at 1R and then trails it
-        # two ATR behind, which fires long before a slow regime actually ends —
-        # measured as 37 of 39 exits being the stop rather than the rule.
-        trade_manager=TradeManager(
-            ManagementPolicy(breakeven_at_r=None, trail_atr_multiple=None)
-            if any(isinstance(s, ExitAware) for s in strategies)
-            else ManagementPolicy()
-        ),
-    )
-    runner = BacktestRunner(
-        engine, broker=broker, feed=feed, clock=clock, base_timeframe=source
-    )
-    result = await runner.run(warmup_bars=args.warmup)
+    # Everything from the bars onward, as one callable. The permutation null is
+    # only evidence if it is produced by the same machinery as the real run, so
+    # there is one construction path and both go through it.
+    async def _replay(replay_bars: BarSeries, *, quiet: bool = False) -> BacktestResult:
+        start = replay_bars.first.timestamp
+        clock = SimulatedClock(start)
+        # Two of the three strategies read a higher timeframe for context. The feed
+        # refuses to fabricate one it was not given, so it is built here — from the
+        # same H1 bars, which keeps the two consistent by construction.
+        # The source, plus every longer timeframe resampled from it. Built from the
+        # same bars, which keeps them consistent by construction. A strategy that
+        # declares a timeframe the feed does not carry raises rather than quietly
+        # reading nothing — so replaying from D1 makes an H1 strategy fail loudly
+        # instead of silently finding no setups.
+        series = {source: replay_bars}
+        for longer in (Timeframe.H4, Timeframe.D1):
+            if longer.seconds > source.seconds:
+                series[longer] = resample(replay_bars, longer)
+        feed = ReplayFeed({instrument.symbol: series}, clock)
+        # One rate source, shared. The engine converts risk with it and the broker
+        # converts realised P&L with it; two sources would let a trade be sized
+        # against one rate and settled against another.
+        # SeriesRates reads the conversion off the instrument's own price, which is
+        # only defined when one leg is the account currency. A cross has neither, so
+        # its missing leg is read from stored majors instead of being assumed.
+        if "USD" in (instrument.base_currency, instrument.quote_currency):
+            rates = SeriesRates(instrument.base_currency, instrument.quote_currency, replay_bars)
+        else:
+            rates = DbCrossRates(timeframe=source.name)
+            if not quiet:
+                print(f"  cross pair: conversion legs from stored majors ({rates})")
+        broker = SimulatedBroker(
+            registry,
+            clock,
+            rates=rates,
+            starting_balance=Money(Decimal(args.balance), "USD"),
+            spreads={instrument.symbol: Spread(basis_points=Decimal(str(args.spread_bps)))},
+            # Spread alone understates a venue that also bills per fill, and the
+            # report says so on every run that leaves this at zero. Charged per
+            # side on notional, which is the crypto exchange convention.
+            commission=(
+                NoCommission()
+                if not args.commission_bps
+                else BasisPointsCommission(Decimal(str(args.commission_bps)))
+            ),
+            slippage=SlippageModel(volatility_multiple=Decimal("0.05")),
+        )
+
+        engine = Engine(
+            # Derived, not fixed: a strategy whose warmup exceeds the history fetched
+            # each cycle silently never fires, which looks identical to a strategy
+            # that found no setups. The slow regime filter needs 800 bars and a
+            # hardcoded 400 gave it zero signals across 31,100 cycles.
+            EngineConfig(
+                name="backtest",
+                instruments=(instrument,),
+                history_bars=_history_needed(strategies, source),
+            ),
+            broker=broker,
+            data=feed,
+            calendar=CryptoCalendar(),
+            clock=clock,
+            # The instrument's own series carries its rate, which is what a
+            # JPY-quoted pair needs to express risk in a USD account.
+            rates=rates,
+            risk=RiskManager(
+                RiskLimits(
+                    min_score=args.min_score,
+                    min_reward_risk=Decimal(str(args.min_reward)),
+                    minimum_lot_risk_cap=(
+                        None
+                        if args.min_lot_risk_cap is None
+                        else Decimal(str(args.min_lot_risk_cap))
+                    ),
+                    max_drawdown=Decimal(str(args.max_drawdown)),
+                    target_exposure=(
+                        Decimal(str(args.target_exposure))
+                        if args.target_exposure is not None
+                        else None
+                    ),
+                )
+            ),
+            strategies=strategies,
+            # A strategy that declares its own exit is not managed toward one. The
+            # default policy moves the stop to breakeven at 1R and then trails it
+            # two ATR behind, which fires long before a slow regime actually ends —
+            # measured as 37 of 39 exits being the stop rather than the rule.
+            trade_manager=TradeManager(
+                ManagementPolicy(breakeven_at_r=None, trail_atr_multiple=None)
+                if any(isinstance(s, ExitAware) for s in strategies)
+                else ManagementPolicy()
+            ),
+        )
+        runner = BacktestRunner(
+            engine, broker=broker, feed=feed, clock=clock, base_timeframe=source
+        )
+        return await runner.run(warmup_bars=args.warmup)
+
+    result = await _replay(bars)
+
+    null: list[Decimal] = []
+    if args.permutations:
+        # Seeded off --seed so a p-value is reproducible. Run before the
+        # database closes: a cross pair reads its conversion legs from stored
+        # majors on every replay, permuted ones included.
+        shuffler = Random(args.seed)
+        for _ in range(args.permutations):
+            shuffled = await _replay(permute(bars, shuffler), quiet=True)
+            null.append(shuffled.report.total_return)
 
     if database is not None:
         await database.close()
@@ -780,6 +849,24 @@ async def cmd_backtest(args: argparse.Namespace) -> int:
                 f"  ! buy & hold returned {benchmark.total_return:.2%} against the "
                 f"strategy's {result.report.total_return:.2%} — this run did not beat "
                 "owning the instrument"
+            )
+    if null:
+        # Beating buy-and-hold says the trading was worth doing; beating this
+        # says the trading was reading the market at all. A rule with no edge
+        # clears the first about as often as the drift allows and the second
+        # one time in twenty.
+        outcome = permutation_test(result.report.total_return, null)
+        print(f"  {outcome.summary()}")
+        if not outcome.is_significant:
+            print(
+                f"  ! {outcome.p_value:.1%} of shuffled runs did this well or better — "
+                "this result is not distinguishable from luck on its own data"
+            )
+        if outcome.null_mean > 0:
+            print(
+                f"  ! the null averages {outcome.null_mean:+.2%} on unpredictable bars; "
+                "a costed strategy should lose there, so check the harness before "
+                "reading the p-value"
             )
     print(f"  cycles run          {result.cycles}")
     print(f"  signals generated   {result.signals}")
@@ -927,10 +1014,20 @@ def build_parser() -> argparse.ArgumentParser:
         type=float,
         default=2.0,
         help=(
-            "half-spread charged on every entry and exit, in basis points. The "
-            "default is optimistic: EURUSDm on the Exness demo quotes about 8 "
-            "points, which is ~6.9bp, and a strategy taking small targets lives "
-            "or dies on this number."
+            "full spread across a round trip, in basis points of price: bars "
+            "are mid, a buy fills at mid + half and a sell at mid - half. "
+            "CORRECTED 2026-08-30 -- this previously read \"EURUSDm quotes "
+            "about 8 points, which is ~6.9bp\", which divided pips where it "
+            "should have divided points. Eight MT5 points is 0.8 pips = "
+            "0.00008, and on EURUSD at 1.16 that is 0.69bp, not 6.9. "
+            "Confirmed against the live demo feed: EURUSDm quotes 0.8 pips. "
+            "The 2.0 default is therefore about 3x the real major spread -- "
+            "conservative, which is the right direction, but it was described "
+            "as optimistic and it is not. Anyone who took the 6.9 figure from "
+            "this text and passed it in charged TEN times the true spread. "
+            "NOTE this is one constant for the whole run and cannot express "
+            "hour-of-day widening, which is what decides any strategy trading "
+            "the 17:00 New York rollover."
         ),
     )
     backtest.add_argument(
@@ -968,7 +1065,44 @@ def build_parser() -> argparse.ArgumentParser:
             "bollinger",
             "macd",
             "adx_trend",
+            "rf",
         ],
+    )
+    backtest.add_argument(
+        "--commission-bps",
+        type=float,
+        default=0.0,
+        metavar="BPS",
+        help=(
+            "commission per side, in basis points of notional, charged on top of "
+            "the spread. Zero by default, which is correct for a venue that bills "
+            "entirely through the spread and wrong for one that does not — the "
+            "report flags every run that leaves it there. 10 is a typical crypto "
+            "taker fee"
+        ),
+    )
+    backtest.add_argument(
+        "--permutations",
+        type=int,
+        default=0,
+        metavar="N",
+        help=(
+            "score the run against N replays of its own bars in shuffled order. "
+            "The shuffle keeps the return distribution, the volatility and the "
+            "calendar and destroys only the sequence, so a strategy that still "
+            "scores was never reading a trend. 19 is the fewest that can reach "
+            "p<0.05; 99 for p<0.01. Costs one full backtest per permutation"
+        ),
+    )
+    backtest.add_argument(
+        "--min-lot-risk-cap",
+        type=float,
+        default=None,
+        help=(
+            "let an account too small for its target size take the venue's "
+            "minimum lot, while a stop-out on that lot costs no more than this "
+            "fraction of equity. Off by default"
+        ),
     )
     backtest.add_argument(
         "--source-timeframe",
